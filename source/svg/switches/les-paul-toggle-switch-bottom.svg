@@ -1,63 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="520" viewBox="0 0 300 520" role="img" aria-labelledby="lp-title lp-description">
-  <title id="lp-title">Les Paul prepínač — priamy pohľad zospodu</title>
-  <desc id="lp-description">Priamy pohľad zospodu podľa dodanej skice, bez perspektívy, montážneho krúžku a vodičov. Úzke obdĺžnikové hnedé telo s rovnobežnými izolačnými vrstvami. Dlhý kovový zemniaci kontakt prechádza stredom a vyčnieva hore. Štyri spodné kontaktné pliešky sa rozbiehajú do troch pripájacích miest; dva stredné sa zbiehajú do spoločného očka. Priehľadné pozadie a otvory očiek. Body pripojenia: terminal-ground (150, 48), terminal-left (51, 481), terminal-common (150, 481), terminal-right (249, 481).</desc>
-  <defs>
-    <linearGradient id="lp-phenolic" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#9b6429"/><stop offset="0.18" stop-color="#d59e4a"/><stop offset="0.5" stop-color="#bc8334"/><stop offset="0.8" stop-color="#d49b46"/><stop offset="1" stop-color="#996127"/>
-    </linearGradient>
-    <linearGradient id="lp-wafer" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#b47b2f"/><stop offset="0.4" stop-color="#dbab58"/><stop offset="1" stop-color="#b17b31"/>
-    </linearGradient>
-    <linearGradient id="lp-steel" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#909b9b"/><stop offset="0.25" stop-color="#dce1d8"/><stop offset="0.5" stop-color="#f0f1e5"/><stop offset="0.76" stop-color="#c1cac3"/><stop offset="1" stop-color="#8d999a"/>
-    </linearGradient>
-    <linearGradient id="lp-leaf" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#8a989b"/><stop offset="0.4" stop-color="#e2e8df"/><stop offset="1" stop-color="#a3b0af"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Four straight contact leaves, fanned out below the insulating stack. -->
-  <g fill="url(#lp-leaf)" stroke="#7c898a" stroke-width="1.2" stroke-linejoin="round">
-    <path id="contact-leaf-left" d="M94 378 H103 L62 469 L52 473 Z"/>
-    <path id="contact-leaf-center-left" d="M118 378 H127 L154 474 L145 477 Z"/>
-    <path id="contact-leaf-center-right" d="M173 378 H182 L155 477 L146 474 Z"/>
-    <path id="contact-leaf-right" d="M197 378 H206 L248 473 L238 469 Z"/>
-  </g>
-  <g fill="none" stroke="#f4f7ed" stroke-opacity="0.7" stroke-width="1.2">
-    <path d="M98 395 L59 465 M123 395 L147 465 M177 395 L153 465 M202 395 L241 465"/>
-  </g>
-
-  <!-- Rectangular wafer stack: strictly parallel edges, no perspective. -->
-  <g id="insulating-stack">
-    <rect x="79" y="153" width="142" height="241" rx="1.5" fill="url(#lp-phenolic)" stroke="#92642e" stroke-width="1.8"/>
-    <g fill="url(#lp-wafer)" stroke="#b38948" stroke-width="0.8">
-      <rect x="82" y="155" width="18" height="237"/>
-      <rect x="106" y="155" width="18" height="237"/>
-      <rect x="130" y="155" width="14" height="237"/>
-      <rect x="156" y="155" width="14" height="237"/>
-      <rect x="176" y="155" width="18" height="237"/>
-      <rect x="200" y="155" width="18" height="237"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 300 520" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;">
+    <g>
+        <g>
+            <path id="contact-leaf-left" d="M94,378L103,378L62,469L52,473L94,378Z" style="fill:url(#_Linear1);fill-rule:nonzero;stroke:rgb(124,137,138);stroke-width:1.2px;"/>
+            <path id="contact-leaf-center-left" d="M118,378L127,378L154,474L145,477L118,378Z" style="fill:url(#_Linear2);fill-rule:nonzero;stroke:rgb(124,137,138);stroke-width:1.2px;"/>
+            <path id="contact-leaf-center-right" d="M173,378L182,378L155,477L146,474L173,378Z" style="fill:url(#_Linear3);fill-rule:nonzero;stroke:rgb(124,137,138);stroke-width:1.2px;"/>
+            <path id="contact-leaf-right" d="M197,378L206,378L248,473L238,469L197,378Z" style="fill:url(#_Linear4);fill-rule:nonzero;stroke:rgb(124,137,138);stroke-width:1.2px;"/>
+        </g>
+        <g>
+            <path d="M98,395L59,465M123,395L147,465M177,395L153,465M202,395L241,465" style="fill:none;fill-rule:nonzero;stroke:rgb(244,247,237);stroke-opacity:0.7;stroke-width:1.2px;stroke-linejoin:miter;"/>
+        </g>
+        <g id="insulating-stack">
+            <path d="M219.5,153C220.328,153 221,153.672 221,154.5L221,392.5C221,393.328 220.328,394 219.5,394L80.5,394C79.672,394 79,393.328 79,392.5L79,154.5C79,153.672 79.672,153 80.5,153L219.5,153Z" style="fill:url(#_Linear5);stroke:rgb(146,100,46);stroke-width:1.8px;stroke-linejoin:miter;"/>
+            <g>
+                <rect x="82" y="155" width="18" height="237" style="fill:url(#_Linear6);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+                <rect x="106" y="155" width="18" height="237" style="fill:url(#_Linear7);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+                <rect x="130" y="155" width="14" height="237" style="fill:url(#_Linear8);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+                <rect x="156" y="155" width="14" height="237" style="fill:url(#_Linear9);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+                <rect x="176" y="155" width="18" height="237" style="fill:url(#_Linear10);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+                <rect x="200" y="155" width="18" height="237" style="fill:url(#_Linear11);stroke:rgb(179,137,72);stroke-width:0.8px;stroke-linejoin:miter;"/>
+            </g>
+            <g>
+                <rect x="100" y="154" width="5" height="239" style="fill:rgb(166,167,138);stroke:rgb(136,141,121);stroke-width:0.65px;stroke-linejoin:miter;"/>
+                <rect x="124" y="154" width="5" height="239" style="fill:rgb(166,167,138);stroke:rgb(136,141,121);stroke-width:0.65px;stroke-linejoin:miter;"/>
+                <rect x="171" y="154" width="5" height="239" style="fill:rgb(166,167,138);stroke:rgb(136,141,121);stroke-width:0.65px;stroke-linejoin:miter;"/>
+                <rect x="195" y="154" width="5" height="239" style="fill:rgb(166,167,138);stroke:rgb(136,141,121);stroke-width:0.65px;stroke-linejoin:miter;"/>
+            </g>
+            <g>
+                <path d="M84,158L84,389M108,158L108,389M132,158L132,389M158,158L158,389M178,158L178,389M202,158L202,389" style="fill:none;fill-rule:nonzero;stroke:rgb(241,206,134);stroke-opacity:0.5;stroke-width:1px;stroke-linejoin:miter;"/>
+                <path d="M82,155L218,155" style="fill:none;fill-rule:nonzero;stroke:rgb(241,206,134);stroke-opacity:0.5;stroke-width:1px;stroke-linejoin:miter;"/>
+            </g>
+        </g>
+        <path id="terminal-ground" d="M140,394L140,43C140,36.333 143.333,33 150,33C156.667,33 160,36.333 160,43L160,394L140,394ZM144,45L144,51C144,54.292 146.708,57 150,57C153.292,57 156,54.292 156,51L156,45C156,41.708 153.292,39 150,39C146.708,39 144,41.708 144,45Z" style="fill:url(#_Linear12);stroke:rgb(139,149,144);stroke-width:1.3px;"/>
+        <path d="M143,68L143,389" style="fill:none;fill-rule:nonzero;stroke:rgb(255,254,240);stroke-opacity:0.65;stroke-width:1.4px;stroke-linejoin:miter;"/>
+        <g>
+            <path id="terminal-left" d="M40,477C40,471.667 42.667,469 48,469L54,469C59.333,469 62,471.667 62,477L62,485C62,490.333 59.333,493 54,493L48,493C42.667,493 40,490.333 40,485L40,477ZM45,479L45,483C45,486.292 47.708,489 51,489C54.292,489 57,486.292 57,483L57,479C57,475.708 54.292,473 51,473C47.708,473 45,475.708 45,479Z" style="fill:url(#_Linear13);stroke:rgb(120,137,139);stroke-width:1.3px;stroke-linejoin:miter;"/>
+            <path id="terminal-common" d="M139,477C139,471.667 141.667,469 147,469L153,469C158.333,469 161,471.667 161,477L161,485C161,490.333 158.333,493 153,493L147,493C141.667,493 139,490.333 139,485L139,477ZM144,479L144,483C144,486.292 146.708,489 150,489C153.292,489 156,486.292 156,483L156,479C156,475.708 153.292,473 150,473C146.708,473 144,475.708 144,479Z" style="fill:url(#_Linear14);stroke:rgb(120,137,139);stroke-width:1.3px;stroke-linejoin:miter;"/>
+            <path id="terminal-right" d="M238,477C238,471.667 240.667,469 246,469L252,469C257.333,469 260,471.667 260,477L260,485C260,490.333 257.333,493 252,493L246,493C240.667,493 238,490.333 238,485L238,477ZM243,479L243,483C243,486.292 245.708,489 249,489C252.292,489 255,486.292 255,483L255,479C255,475.708 252.292,473 249,473C245.708,473 243,475.708 243,479Z" style="fill:url(#_Linear15);stroke:rgb(120,137,139);stroke-width:1.3px;stroke-linejoin:miter;"/>
+        </g>
     </g>
-    <g fill="#a6a78a" stroke="#888d79" stroke-width="0.65">
-      <rect x="100" y="154" width="5" height="239"/>
-      <rect x="124" y="154" width="5" height="239"/>
-      <rect x="171" y="154" width="5" height="239"/>
-      <rect x="195" y="154" width="5" height="239"/>
+    <g opacity="0">
+        <g id="pin-ground" transform="matrix(1,0,0,1,18.305738,-260.217802)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
+        <g id="pin-lead" transform="matrix(1,0,0,1,-84.658803,194.818673)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
+        <g id="pin-out" transform="matrix(1,0,0,1,18.581587,196.238953)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
+        <g id="pin-rythm" transform="matrix(1,0,0,1,117.802792,196.482885)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
     </g>
-    <g fill="none" stroke="#f1ce86" stroke-opacity="0.5" stroke-width="1">
-      <path d="M84 158 V389 M108 158 V389 M132 158 V389 M158 158 V389 M178 158 V389 M202 158 V389"/>
-      <path d="M82 155 H218"/>
-    </g>
-  </g>
-
-  <!-- Long frame/ground strip runs down the center, as in the supplied sketch. -->
-  <path id="terminal-ground" d="M140 394 V43 Q140 33 150 33 Q160 33 160 43 V394 Z M144 45 V51 A6 6 0 0 0 156 51 V45 A6 6 0 0 0 144 45 Z" fill="url(#lp-steel)" fill-rule="evenodd" stroke="#8b9590" stroke-width="1.3" stroke-linejoin="round"/>
-  <path d="M143 68 V389" fill="none" stroke="#fffef0" stroke-opacity="0.65" stroke-width="1.4"/>
-
-  <!-- Three exposed solder eyes. The center eye joins the two inner leaves. -->
-  <g fill="url(#lp-steel)" fill-rule="evenodd" stroke="#78898b" stroke-width="1.3">
-    <path id="terminal-left" d="M40 477 Q40 469 48 469 H54 Q62 469 62 477 V485 Q62 493 54 493 H48 Q40 493 40 485 Z M45 479 V483 A6 6 0 0 0 57 483 V479 A6 6 0 0 0 45 479 Z"/>
-    <path id="terminal-common" d="M139 477 Q139 469 147 469 H153 Q161 469 161 477 V485 Q161 493 153 493 H147 Q139 493 139 485 Z M144 479 V483 A6 6 0 0 0 156 483 V479 A6 6 0 0 0 144 479 Z"/>
-    <path id="terminal-right" d="M238 477 Q238 469 246 469 H252 Q260 469 260 477 V485 Q260 493 252 493 H246 Q238 493 238 485 Z M243 479 V483 A6 6 0 0 0 255 483 V479 A6 6 0 0 0 243 479 Z"/>
-  </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(51,0,0,51,52,378)"><stop offset="0" style="stop-color:rgb(138,152,155);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(226,232,223);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(163,176,175);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(36,0,0,36,118,378)"><stop offset="0" style="stop-color:rgb(138,152,155);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(226,232,223);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(163,176,175);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(36,0,0,36,146,378)"><stop offset="0" style="stop-color:rgb(138,152,155);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(226,232,223);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(163,176,175);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(51,0,0,51,197,378)"><stop offset="0" style="stop-color:rgb(138,152,155);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(226,232,223);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(163,176,175);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(142,0,0,142,79,153)"><stop offset="0" style="stop-color:rgb(155,100,41);stop-opacity:1"/><stop offset="0.18" style="stop-color:rgb(213,158,74);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(188,131,52);stop-opacity:1"/><stop offset="0.8" style="stop-color:rgb(212,155,70);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(153,97,39);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear6" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18,0,0,18,82,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear7" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18,0,0,18,106,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear8" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14,0,0,14,130,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear9" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(14,0,0,14,156,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear10" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18,0,0,18,176,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear11" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18,0,0,18,200,155)"><stop offset="0" style="stop-color:rgb(180,123,47);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(219,171,88);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(177,123,49);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear12" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(20,0,0,20,140,33)"><stop offset="0" style="stop-color:rgb(144,155,155);stop-opacity:1"/><stop offset="0.25" style="stop-color:rgb(220,225,216);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(240,241,229);stop-opacity:1"/><stop offset="0.76" style="stop-color:rgb(193,202,195);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(141,153,154);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear13" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(22,0,0,22,40,469)"><stop offset="0" style="stop-color:rgb(144,155,155);stop-opacity:1"/><stop offset="0.25" style="stop-color:rgb(220,225,216);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(240,241,229);stop-opacity:1"/><stop offset="0.76" style="stop-color:rgb(193,202,195);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(141,153,154);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear14" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(22,0,0,22,139,469)"><stop offset="0" style="stop-color:rgb(144,155,155);stop-opacity:1"/><stop offset="0.25" style="stop-color:rgb(220,225,216);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(240,241,229);stop-opacity:1"/><stop offset="0.76" style="stop-color:rgb(193,202,195);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(141,153,154);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear15" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(22,0,0,22,238,469)"><stop offset="0" style="stop-color:rgb(144,155,155);stop-opacity:1"/><stop offset="0.25" style="stop-color:rgb(220,225,216);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(240,241,229);stop-opacity:1"/><stop offset="0.76" style="stop-color:rgb(193,202,195);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(141,153,154);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>
