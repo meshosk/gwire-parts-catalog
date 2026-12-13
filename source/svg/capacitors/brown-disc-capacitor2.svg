@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 320 320" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;">
+    <g>
+        <path id="terminal-1" d="M130,155L130,292" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:9px;"/>
+        <path d="M130,155L130,292" style="fill:none;fill-rule:nonzero;stroke:url(#_Linear1);stroke-width:6px;"/>
+        <path id="terminal-2" d="M190,155L190,292" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:9px;"/>
+        <path d="M190,155L190,292" style="fill:none;fill-rule:nonzero;stroke:url(#_Linear2);stroke-width:6px;"/>
+    </g>
+    <g>
+        <path d="M103,103C103,69 126,44 160,44C194,44 217,69 217,103C217,124 204,136 200,147L196,161C192,166.333 188,165.667 184,159C178,146 171,146 160,146C149,146 142,146 136,159C132,165.667 128,166.333 124,161L120,147C116,136 103,124 103,103Z" style="fill:url(#_Linear3);fill-rule:nonzero;stroke:rgb(137,86,51);stroke-width:2.3px;stroke-linejoin:round;"/>
+        <path d="M114,89C119.333,68.333 132.333,57 153,55" style="fill:none;fill-rule:nonzero;stroke:rgb(236,196,154);stroke-opacity:0.6;stroke-width:2.5px;stroke-linejoin:round;"/>
+    </g>
+    <g opacity="0">
+        <g id="pin-a" transform="matrix(1,0,0,1,-1.664841,-1.963308)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
+        <g id="pin-b" transform="matrix(1,0,0,1,57.490416,-2.163198)">
+            <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,130,-21080)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,190,-21080)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(85.5,120.555556,-120.555556,85.5,103,44)"><stop offset="0" style="stop-color:rgb(197,145,97);stop-opacity:1"/><stop offset="0.55" style="stop-color:rgb(175,120,76);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(145,92,57);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

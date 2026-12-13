@@ -1,25 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="resistor-title resistor-description">
-  <title id="resistor-title">Axiálny rezistor bez pásikov</title>
-  <desc id="resistor-description">Béžové telo rezistora s dvoma striebornými vývodmi, bez farebných pásikov a bez viditeľného textu. Stred tela je voľný na doplnenie hodnoty. Priehľadné pozadie. Body pripojenia: (20, 80), (420, 80). Odporúčané miesto pre centrovaný text: (220, 80).</desc>
-  <defs>
-    <linearGradient id="resistor-body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ead6ac"/>
-      <stop offset="0.35" stop-color="#f2e2c2"/>
-      <stop offset="0.7" stop-color="#ddc398"/>
-      <stop offset="1" stop-color="#bda17a"/>
-    </linearGradient>
-    <linearGradient id="resistor-wire" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#92999d"/>
-      <stop offset="0.42" stop-color="#f1f3f2"/>
-      <stop offset="1" stop-color="#9ca3a7"/>
-    </linearGradient>
-  </defs>
-  <g fill="none" stroke-linecap="round">
-    <path id="terminal-1" d="M20 80 H130" stroke="#5c6266" stroke-width="8"/>
-    <path id="terminal-2" d="M310 80 H420" stroke="#5c6266" stroke-width="8"/>
-    <path d="M20 80 H130 M310 80 H420" stroke="url(#resistor-wire)" stroke-width="5.5"/>
-  </g>
-  <!-- Slightly flared ends give the unmarked body a familiar resistor silhouette. -->
-  <path d="M132 44 C120 44 114 54 114 66 V94 C114 106 120 116 132 116 H146 C158 116 160 108 174 108 H266 C280 108 282 116 294 116 H308 C320 116 326 106 326 94 V66 C326 54 320 44 308 44 H294 C282 44 280 52 266 52 H174 C160 52 158 44 146 44Z" fill="url(#resistor-body)" stroke="#897252" stroke-width="2.4" stroke-linejoin="round"/>
-  <path d="M127 60 Q128 55 135 55 H145 Q158 63 174 63 H266 Q282 63 295 55 H305" fill="none" stroke="#fff4dc" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 422 87" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;">
+    <g transform="matrix(1,0,0,1,-11,-36)">
+        <path id="terminal-1" d="M20,80L130,80" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:8px;"/>
+        <path id="terminal-2" d="M310,80L420,80" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:8px;"/>
+        <path d="M20,80L130,80M310,80L420,80" style="fill:none;fill-rule:nonzero;stroke:url(#_Linear1);stroke-width:5.5px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-11,-36)">
+        <path d="M132,44C120,44 114,54 114,66L114,94C114,106 120,116 132,116L146,116C158,116 160,108 174,108L266,108C280,108 282,116 294,116L308,116C320,116 326,106 326,94L326,66C326,54 320,44 308,44L294,44C282,44 280,52 266,52L174,52C160,52 158,44 146,44L132,44Z" style="fill:url(#_Linear2);fill-rule:nonzero;stroke:rgb(137,114,82);stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:round;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-11,-36)">
+        <path d="M127,60C127.667,56.667 130.333,55 135,55L145,55C153.667,60.333 163.333,63 174,63L266,63C276.667,63 286.333,60.333 295,55L305,55" style="fill:none;fill-rule:nonzero;stroke:rgb(255,244,220);stroke-opacity:0.65;stroke-width:2.5px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-11,-249.105747)">
+        <g opacity="0">
+            <g id="pin-a" transform="matrix(1,0,0,1,-113.0768,-2.555234)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-b" transform="matrix(1,0,0,1,286.233591,-1.372039)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,-7980,80)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,72,-72,0,114,44)"><stop offset="0" style="stop-color:rgb(234,214,172);stop-opacity:1"/><stop offset="0.35" style="stop-color:rgb(242,226,194);stop-opacity:1"/><stop offset="0.7" style="stop-color:rgb(221,195,152);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(189,161,122);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>

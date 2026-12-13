@@ -1,65 +1,94 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="three-pin-strat-title three-pin-strat-description">
-  <title id="three-pin-strat-title">Krémový single-coil snímač s tromi kontaktmi — pohľad zhora</title>
-  <desc id="three-pin-strat-description">Single-coil snímač podľa referenčnej fotografie: krémový kryt bez potlače, šesť sivých pólových nástavcov, dva montážne otvory a jantárová základňa s tromi samostatnými pocínovanými kontaktmi. Priehľadné pozadie. Body pripojenia zľava doprava: (200, 129), (240, 129), (280, 129). Poradie kontaktov neurčuje ich elektrickú funkciu.</desc>
-  <defs>
-    <linearGradient id="three-pin-strat-white" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff8e1"/>
-      <stop offset="0.7" stop-color="#eee3bf"/>
-      <stop offset="1" stop-color="#d4c59d"/>
-    </linearGradient>
-    <linearGradient id="three-pin-strat-fiber" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d7a02d"/>
-      <stop offset="1" stop-color="#bd7c15"/>
-    </linearGradient>
-    <linearGradient id="three-pin-strat-pole-metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#b9b49e"/>
-      <stop offset="0.5" stop-color="#97927e"/>
-      <stop offset="1" stop-color="#817c69"/>
-    </linearGradient>
-    <g id="three-pin-strat-pole">
-      <circle r="10.7" fill="url(#three-pin-strat-pole-metal)" stroke="#4b4944" stroke-width="1.5"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 124 459" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(0,-1,1,0,-23.676378,470.258354)">
+        <g>
+            <g>
+                <path d="M38,44L442,44C455.166,44 466,54.834 466,68C466,83 456,94 441,98L320,134C266.667,148 213.333,148 160,134L39,98C24,94 14,83 14,68C14,54.834 24.834,44 38,44ZM44,68C44,64.708 41.292,62 38,62C34.708,62 32,64.708 32,68C32,71.292 34.708,74 38,74C41.292,74 44,71.292 44,68ZM448,68C448,64.708 445.292,62 442,62C438.708,62 436,64.708 436,68C436,71.292 438.708,74 442,74C445.292,74 448,71.292 448,68Z" style="fill:url(#_Linear1);stroke:rgb(141,100,30);stroke-width:2px;"/>
+                <path d="M71,105L164,131C214.667,143.667 265.333,143.667 316,131L409,105" style="fill:none;fill-rule:nonzero;stroke:rgb(235,189,89);stroke-width:1px;"/>
+                <path d="M38,46L442,46C454.069,46 464,55.931 464,68C464,80.069 454.069,90 442,90L38,90C25.931,90 16,80.069 16,68C16,55.931 25.931,46 38,46ZM44,68C44,64.708 41.292,62 38,62C34.708,62 32,64.708 32,68C32,71.292 34.708,74 38,74C41.292,74 44,71.292 44,68ZM448,68C448,64.708 445.292,62 442,62C438.708,62 436,64.708 436,68C436,71.292 438.708,74 442,74C445.292,74 448,71.292 448,68Z" style="fill:url(#_Linear2);stroke:rgb(182,167,126);stroke-width:1.5px;"/>
+                <path d="M376,27C398.629,27 417,45.371 417,68C417,90.629 398.629,109 376,109L104,109C81.371,109 63,90.629 63,68C63,45.371 81.371,27 104,27L376,27Z" style="fill:url(#_Linear3);stroke:rgb(185,170,128);stroke-width:1.5px;"/>
+                <path d="M105,30L375,30C395.846,30 413,47.154 413,68" style="fill:none;fill-rule:nonzero;stroke:rgb(255,248,225);stroke-width:2px;"/>
+                <path d="M68,78C72.667,96 85,105.333 105,106L375,106C391.667,106 403.333,99.333 410,86" style="fill:none;fill-rule:nonzero;stroke:rgb(202,188,148);stroke-width:1px;"/>
+                <g id="three-pin-strat-pole" transform="matrix(1,0,0,1,125,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear4);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g id="three-pin-strat-pole1" affinity:id="three-pin-strat-pole" transform="matrix(1,0,0,1,171,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear5);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g id="three-pin-strat-pole2" affinity:id="three-pin-strat-pole" transform="matrix(1,0,0,1,217,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear6);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g id="three-pin-strat-pole3" affinity:id="three-pin-strat-pole" transform="matrix(1,0,0,1,263,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear7);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g id="three-pin-strat-pole4" affinity:id="three-pin-strat-pole" transform="matrix(1,0,0,1,309,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear8);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g id="three-pin-strat-pole5" affinity:id="three-pin-strat-pole" transform="matrix(1,0,0,1,355,68)">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear9);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,200,129)">
+                    <path d="M-9,-13L9,-13L10,11L-10,11L-9,-13Z" style="fill:url(#_Linear10);fill-rule:nonzero;stroke:rgb(115,107,78);stroke-width:1.4px;stroke-linejoin:round;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,200,129)">
+                    <ellipse cx="0" cy="0" rx="3.5" ry="4.3" style="fill:rgb(102,93,66);stroke:rgb(244,239,218);stroke-width:1.2px;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,200,129)">
+                    <path d="M-5,-9L-6,6" style="fill:none;fill-rule:nonzero;stroke:rgb(249,246,230);stroke-width:1.2px;stroke-linecap:round;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,240,129)">
+                    <path d="M-9,-13L9,-13L10,11L-10,11L-9,-13Z" style="fill:url(#_Linear11);fill-rule:nonzero;stroke:rgb(115,107,78);stroke-width:1.4px;stroke-linejoin:round;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,240,129)">
+                    <ellipse cx="0" cy="0" rx="3.5" ry="4.3" style="fill:rgb(102,93,66);stroke:rgb(244,239,218);stroke-width:1.2px;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,240,129)">
+                    <path d="M-5,-9L-6,6" style="fill:none;fill-rule:nonzero;stroke:rgb(249,246,230);stroke-width:1.2px;stroke-linecap:round;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,280,129)">
+                    <path d="M-9,-13L9,-13L10,11L-10,11L-9,-13Z" style="fill:url(#_Linear12);fill-rule:nonzero;stroke:rgb(115,107,78);stroke-width:1.4px;stroke-linejoin:round;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,280,129)">
+                    <ellipse cx="0" cy="0" rx="3.5" ry="4.3" style="fill:rgb(102,93,66);stroke:rgb(244,239,218);stroke-width:1.2px;"/>
+                </g>
+                <g transform="matrix(1,0,0,1,280,129)">
+                    <path d="M-5,-9L-6,6" style="fill:none;fill-rule:nonzero;stroke:rgb(249,246,230);stroke-width:1.2px;stroke-linecap:round;"/>
+                </g>
+            </g>
+        </g>
+        <g id="terminal-1">
+        </g>
+        <g id="terminal-2">
+        </g>
+        <g id="terminal-3">
+        </g>
     </g>
-  </defs>
-  <!-- Amber base broadens below the cream cover, following the reference. -->
-  <path d="M38,44 H442 A24,24 0 0 1 466,68 C466,83 456,94 441,98 L320,134 Q240,155 160,134 L39,98 C24,94 14,83 14,68 A24,24 0 0 1 38,44 Z
-           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z
-           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z"
-        fill="url(#three-pin-strat-fiber)" fill-rule="evenodd" stroke="#8d641e" stroke-width="2"/>
-  <path d="M71,105 L164,131 Q240,150 316,131 L409,105" fill="none" stroke="#ebbd59" stroke-width="1"/>
-  <!-- Cream cover with integral mounting ears and open mounting holes. -->
-  <path d="M38,46 H442 A22,22 0 0 1 464,68 A22,22 0 0 1 442,90 H38 A22,22 0 0 1 16,68 A22,22 0 0 1 38,46 Z
-           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z
-           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z"
-        fill="url(#three-pin-strat-white)" fill-rule="evenodd" stroke="#b6a77e" stroke-width="1.5"/>
-  <rect x="63" y="27" width="354" height="82" rx="41" fill="url(#three-pin-strat-white)" stroke="#b9aa80" stroke-width="1.5"/>
-  <path d="M105,30 H375 A38,38 0 0 1 413,68" fill="none" stroke="#fff8e1" stroke-width="2"/>
-  <path d="M68,78 Q75,105 105,106 H375 Q400,106 410,86" fill="none" stroke="#cabc94" stroke-width="1"/>
-  <g transform="translate(125 68)"><use href="#three-pin-strat-pole"/></g>
-  <g transform="translate(171 68)"><use href="#three-pin-strat-pole"/></g>
-  <g transform="translate(217 68)"><use href="#three-pin-strat-pole"/></g>
-  <g transform="translate(263 68)"><use href="#three-pin-strat-pole"/></g>
-  <g transform="translate(309 68)"><use href="#three-pin-strat-pole"/></g>
-  <g transform="translate(355 68)"><use href="#three-pin-strat-pole"/></g>
-  <!-- Three separate solder terminals; no conductors or text are embedded. -->
-  <defs>
-    <linearGradient id="three-pin-strat-tin" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#858a82"/><stop offset="0.45" stop-color="#f0eee0"/><stop offset="1" stop-color="#a1a397"/>
-    </linearGradient>
-  </defs>
-  <g id="terminal-1" transform="translate(200 129)">
-    <path d="M-9 -13 H9 L10 11 H-10Z" fill="url(#three-pin-strat-tin)" stroke="#736b4e" stroke-width="1.4" stroke-linejoin="round"/>
-    <ellipse rx="3.5" ry="4.3" fill="#665d42" stroke="#f4efda" stroke-width="1.2"/>
-    <path d="M-5 -9 L-6 6" fill="none" stroke="#f9f6e6" stroke-width="1.2" stroke-linecap="round"/>
-  </g>
-  <g id="terminal-2" transform="translate(240 129)">
-    <path d="M-9 -13 H9 L10 11 H-10Z" fill="url(#three-pin-strat-tin)" stroke="#736b4e" stroke-width="1.4" stroke-linejoin="round"/>
-    <ellipse rx="3.5" ry="4.3" fill="#665d42" stroke="#f4efda" stroke-width="1.2"/>
-    <path d="M-5 -9 L-6 6" fill="none" stroke="#f9f6e6" stroke-width="1.2" stroke-linecap="round"/>
-  </g>
-  <g id="terminal-3" transform="translate(280 129)">
-    <path d="M-9 -13 H9 L10 11 H-10Z" fill="url(#three-pin-strat-tin)" stroke="#736b4e" stroke-width="1.4" stroke-linejoin="round"/>
-    <ellipse rx="3.5" ry="4.3" fill="#665d42" stroke="#f4efda" stroke-width="1.2"/>
-    <path d="M-5 -9 L-6 6" fill="none" stroke="#f9f6e6" stroke-width="1.2" stroke-linecap="round"/>
-  </g>
+    <g transform="matrix(1,0,0,1,-99.584788,-140.193049)">
+        <g opacity="0">
+            <g id="pin-ground" transform="matrix(1,0,0,1,78.257366,115.492231)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-coil-start" transform="matrix(1,0,0,1,77.513101,35.288085)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-coil-finish" transform="matrix(1,0,0,1,77.303789,75.732729)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,100.5,-100.5,0,14,44)"><stop offset="0" style="stop-color:rgb(215,160,45);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(189,124,21);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,44,-44,0,16,46)"><stop offset="0" style="stop-color:rgb(255,248,225);stop-opacity:1"/><stop offset="0.7" style="stop-color:rgb(238,227,191);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(212,197,157);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,82,-82,0,63,27)"><stop offset="0" style="stop-color:rgb(255,248,225);stop-opacity:1"/><stop offset="0.7" style="stop-color:rgb(238,227,191);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(212,197,157);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear6" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear7" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear8" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear9" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(185,180,158);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(151,146,126);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(129,124,105);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear10" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(20,0,0,20,-10,-13)"><stop offset="0" style="stop-color:rgb(133,138,130);stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(240,238,224);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(161,163,151);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear11" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(20,0,0,20,-10,-13)"><stop offset="0" style="stop-color:rgb(133,138,130);stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(240,238,224);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(161,163,151);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear12" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(20,0,0,20,-10,-13)"><stop offset="0" style="stop-color:rgb(133,138,130);stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(240,238,224);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(161,163,151);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>

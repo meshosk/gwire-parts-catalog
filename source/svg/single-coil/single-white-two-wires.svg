@@ -1,51 +1,79 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="strat-title strat-description">
-  <title id="strat-title">Stratocaster single-coil pickup — top view</title>
-  <desc id="strat-description">White pickup cover and white mounting ears with six flat exposed pole pieces. The black fiber base widens along the lower side, as seen from directly above. Transparent background.</desc>
-  <defs>
-    <linearGradient id="strat-white" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.7" stop-color="#f6f5f0"/>
-      <stop offset="1" stop-color="#deddd6"/>
-    </linearGradient>
-    <linearGradient id="strat-fiber" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#16171a"/>
-      <stop offset="1" stop-color="#303135"/>
-    </linearGradient>
-    <linearGradient id="strat-pole-metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e7e5dd"/>
-      <stop offset="0.5" stop-color="#c1c0b8"/>
-      <stop offset="1" stop-color="#aaa9a3"/>
-    </linearGradient>
-    <g id="strat-pole">
-      <circle r="10.7" fill="url(#strat-pole-metal)" stroke="#4b4944" stroke-width="1.5"/>
-      <path d="M-6,-6 L5,5 M-7,-2 L2,7 M-2,-7 L7,2" fill="none" stroke="#f3f0e7" stroke-opacity="0.5" stroke-width="0.65"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 124 457" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(0,-1,1,0,-24.857702,468.186341)">
+        <path d="M38,44L442,44C455.166,44 466,54.834 466,68C466,83 456,94 441,98L320,134C266.667,148 213.333,148 160,134L39,98C24,94 14,83 14,68C14,54.834 24.834,44 38,44ZM44,68C44,64.708 41.292,62 38,62C34.708,62 32,64.708 32,68C32,71.292 34.708,74 38,74C41.292,74 44,71.292 44,68ZM448,68C448,64.708 445.292,62 442,62C438.708,62 436,64.708 436,68C436,71.292 438.708,74 442,74C445.292,74 448,71.292 448,68Z" style="fill:url(#_Linear1);stroke:rgb(17,18,21);stroke-width:2px;"/>
+        <path d="M71,105L164,131C214.667,143.667 265.333,143.667 316,131L409,105" style="fill:none;fill-rule:nonzero;stroke:rgb(85,86,90);stroke-width:1px;"/>
+        <path d="M38,46L442,46C454.069,46 464,55.931 464,68C464,80.069 454.069,90 442,90L38,90C25.931,90 16,80.069 16,68C16,55.931 25.931,46 38,46ZM44,68C44,64.708 41.292,62 38,62C34.708,62 32,64.708 32,68C32,71.292 34.708,74 38,74C41.292,74 44,71.292 44,68ZM448,68C448,64.708 445.292,62 442,62C438.708,62 436,64.708 436,68C436,71.292 438.708,74 442,74C445.292,74 448,71.292 448,68Z" style="fill:url(#_Linear2);stroke:rgb(187,185,176);stroke-width:1.5px;"/>
+        <g>
+            <path d="M376,27C398.629,27 417,45.371 417,68C417,90.629 398.629,109 376,109L104,109C81.371,109 63,90.629 63,68C63,45.371 81.371,27 104,27L376,27Z" style="fill:url(#_Linear3);stroke:rgb(185,183,175);stroke-width:1.5px;"/>
+            <path d="M105,30L375,30C395.846,30 413,47.154 413,68" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:2px;"/>
+            <path d="M68,78C72.667,96 85,105.333 105,106L375,106C391.667,106 403.333,99.333 410,86" style="fill:none;fill-rule:nonzero;stroke:rgb(206,204,195);stroke-width:1px;"/>
+            <g transform="matrix(1,0,0,1,125,68)">
+                <g id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear4);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,171,68)">
+                <g id="strat-pole1" affinity:id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear5);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,217,68)">
+                <g id="strat-pole2" affinity:id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear6);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,263,68)">
+                <g id="strat-pole3" affinity:id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear7);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,309,68)">
+                <g id="strat-pole4" affinity:id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear8);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,355,68)">
+                <g id="strat-pole5" affinity:id="strat-pole">
+                    <circle cx="0" cy="0" r="10.7" style="fill:url(#_Linear9);stroke:rgb(75,73,68);stroke-width:1.5px;"/>
+                    <path d="M-6,-6L5,5M-7,-2L2,7M-2,-7L7,2" style="fill:none;fill-rule:nonzero;stroke:rgb(243,240,231);stroke-opacity:0.5;stroke-width:0.65px;"/>
+                </g>
+            </g>
+            <g>
+                <circle cx="221" cy="131" r="3.4" style="fill:rgb(183,152,88);stroke:rgb(23,24,26);stroke-width:1px;"/>
+                <circle cx="259" cy="131" r="3.4" style="fill:rgb(183,152,88);stroke:rgb(23,24,26);stroke-width:1px;"/>
+            </g>
+            <g>
+                <circle cx="221" cy="131" r="1.5" style="fill:rgb(214,210,197);"/>
+                <circle cx="259" cy="131" r="1.5" style="fill:rgb(214,210,197);"/>
+            </g>
+        </g>
     </g>
-  </defs>
-  <!-- Asymmetric fiber flatwork, broadening below the cover. -->
-  <path d="M38,44 H442 A24,24 0 0 1 466,68 C466,83 456,94 441,98 L320,134 Q240,155 160,134 L39,98 C24,94 14,83 14,68 A24,24 0 0 1 38,44 Z
-           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z
-           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z"
-        fill="url(#strat-fiber)" fill-rule="evenodd" stroke="#111215" stroke-width="2"/>
-  <path d="M71,105 L164,131 Q240,150 316,131 L409,105" fill="none" stroke="#55565a" stroke-width="1"/>
-  <!-- Mounting ears are part of the white cover flange, not black tabs. -->
-  <path d="M38,46 H442 A22,22 0 0 1 464,68 A22,22 0 0 1 442,90 H38 A22,22 0 0 1 16,68 A22,22 0 0 1 38,46 Z
-           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z
-           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z"
-        fill="url(#strat-white)" fill-rule="evenodd" stroke="#bbb9b0" stroke-width="1.5"/>
-  <rect x="63" y="27" width="354" height="82" rx="41" fill="url(#strat-white)" stroke="#b9b7af" stroke-width="1.5"/>
-  <path d="M105,30 H375 A38,38 0 0 1 413,68" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <path d="M68,78 Q75,105 105,106 H375 Q400,106 410,86" fill="none" stroke="#ceccc3" stroke-width="1"/>
-  <g transform="translate(125 68)"><use href="#strat-pole"/></g>
-  <g transform="translate(171 68)"><use href="#strat-pole"/></g>
-  <g transform="translate(217 68)"><use href="#strat-pole"/></g>
-  <g transform="translate(263 68)"><use href="#strat-pole"/></g>
-  <g transform="translate(309 68)"><use href="#strat-pole"/></g>
-  <g transform="translate(355 68)"><use href="#strat-pole"/></g>
-  <!-- Small connection eyelets in the exposed flatwork. -->
-  <g fill="#b79858" stroke="#17181a" stroke-width="1">
-    <circle cx="221" cy="131" r="3.4"/>
-    <circle cx="259" cy="131" r="3.4"/>
-  </g>
-  <g fill="#d6d2c5"><circle cx="221" cy="131" r="1.5"/><circle cx="259" cy="131" r="1.5"/></g>
+    <g transform="matrix(1,0,0,1,-99.584788,0)">
+        <g opacity="0">
+            <g id="pin-coil-start" transform="matrix(1,0,0,1,72.524174,-47.305409)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-coil-finish" transform="matrix(1,0,0,1,72.936181,-85.646494)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,100.5,-100.5,0,14,44)"><stop offset="0" style="stop-color:rgb(22,23,26);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(48,49,53);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,44,-44,0,16,46)"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="0.7" style="stop-color:rgb(246,245,240);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(222,221,214);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,82,-82,0,63,27)"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="0.7" style="stop-color:rgb(246,245,240);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(222,221,214);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear6" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear7" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear8" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear9" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(21.4,21.4,-21.4,21.4,-10.7,-10.7)"><stop offset="0" style="stop-color:rgb(231,229,221);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(193,192,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(170,169,163);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>

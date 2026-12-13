@@ -1,42 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="160" viewBox="0 0 480 160" role="img" aria-labelledby="tele-title tele-description">
-  <title id="tele-title">Telecaster neck single-coil pickup — top view</title>
-  <desc id="tele-description">Closed chrome pickup cover with a dark reflective face and a bright metal rim. A black fiber mounting base extends at both ends and broadens along the lower side. No exposed pole pieces. Transparent background.</desc>
-  <defs>
-    <linearGradient id="tele-fiber" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#15181d"/>
-      <stop offset="1" stop-color="#2c3037"/>
-    </linearGradient>
-    <linearGradient id="tele-rim" x1="0" y1="0" x2="0.15" y2="1">
-      <stop offset="0" stop-color="#edf3f7"/>
-      <stop offset="0.18" stop-color="#929eaa"/>
-      <stop offset="0.42" stop-color="#f9fcff"/>
-      <stop offset="0.65" stop-color="#555e68"/>
-      <stop offset="0.83" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#9ca8b2"/>
-    </linearGradient>
-    <linearGradient id="tele-face" x1="0" y1="0" x2="0.35" y2="1">
-      <stop offset="0" stop-color="#858e9c"/>
-      <stop offset="0.46" stop-color="#707b8b"/>
-      <stop offset="0.78" stop-color="#626b79"/>
-      <stop offset="1" stop-color="#515a66"/>
-    </linearGradient>
-  </defs>
-  <!-- Continuous black flatwork, including the mounting ears. -->
-  <path d="M47,43 H433 A24,24 0 0 1 457,67 C457,82 448,93 432,97 L310,131 Q240,149 170,131 L48,97 C32,93 23,82 23,67 A24,24 0 0 1 47,43 Z
-           M52.5,67 A5.5,5.5 0 1 0 41.5,67 A5.5,5.5 0 1 0 52.5,67 Z
-           M438.5,67 A5.5,5.5 0 1 0 427.5,67 A5.5,5.5 0 1 0 438.5,67 Z"
-        fill="url(#tele-fiber)" fill-rule="evenodd" stroke="#111419" stroke-width="2"/>
-  <path d="M81,105 L174,128 Q240,144 306,128 L399,105" fill="none" stroke="#464c56" stroke-width="1"/>
-  <!-- A narrow chrome lip surrounds the unbroken reflective top. -->
-  <rect x="76" y="29" width="328" height="78" rx="39" fill="url(#tele-rim)" stroke="#313942" stroke-width="1.8"/>
-  <rect x="81" y="34" width="318" height="68" rx="34" fill="url(#tele-face)" stroke="#d5dde3" stroke-width="1.1"/>
-  <path d="M83,62 A32,32 0 0 1 115,36 H365 Q390,36 397,60" fill="none" stroke="#edf2f7" stroke-opacity="0.8" stroke-width="1.2"/>
-  <path d="M88,84 Q97,102 115,103 H365 Q389,103 397,84" fill="none" stroke="#ffffff" stroke-width="1.7"/>
-  <path d="M114,100 H366" fill="none" stroke="#202731" stroke-width="1.1"/>
-  <g fill="#ae965f" stroke="#15181d" stroke-width="1">
-    <circle cx="224" cy="128" r="3"/>
-    <circle cx="256" cy="128" r="3"/>
-  </g>
-  <g fill="#d8d7d0"><circle cx="224" cy="128" r="1.3"/><circle cx="256" cy="128" r="1.3"/></g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 121 441" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(0,-1,1,0,-23.558811,460.231798)">
+        <path d="M47,43L433,43C446.166,43 457,53.834 457,67C457,82 448,93 432,97L310,131C263.333,143 216.667,143 170,131L48,97C32,93 23,82 23,67C23,53.834 33.834,43 47,43ZM52.5,67C52.5,63.983 50.017,61.5 47,61.5C43.983,61.5 41.5,63.983 41.5,67C41.5,70.017 43.983,72.5 47,72.5C50.017,72.5 52.5,70.017 52.5,67ZM438.5,67C438.5,63.983 436.017,61.5 433,61.5C429.983,61.5 427.5,63.983 427.5,67C427.5,70.017 429.983,72.5 433,72.5C436.017,72.5 438.5,70.017 438.5,67Z" style="fill:url(#_Linear1);stroke:rgb(17,20,25);stroke-width:2px;"/>
+        <path d="M81,105L174,128C218,138.667 262,138.667 306,128L399,105" style="fill:none;fill-rule:nonzero;stroke:rgb(70,76,86);stroke-width:1px;"/>
+        <path d="M365,29C386.525,29 404,46.475 404,68C404,89.525 386.525,107 365,107L115,107C93.475,107 76,89.525 76,68C76,46.475 93.475,29 115,29L365,29Z" style="fill:url(#_Linear2);stroke:rgb(49,57,66);stroke-width:1.8px;"/>
+        <path d="M365,34C383.765,34 399,49.235 399,68C399,86.765 383.765,102 365,102L115,102C96.235,102 81,86.765 81,68C81,49.235 96.235,34 115,34L365,34Z" style="fill:url(#_Linear3);stroke:rgb(213,221,227);stroke-width:1.1px;"/>
+        <path d="M83,62C85.906,46.764 99.492,35.725 115,36L365,36C381.667,36 392.333,44 397,60" style="fill:none;fill-rule:nonzero;stroke:rgb(237,242,247);stroke-opacity:0.8;stroke-width:1.2px;"/>
+        <path d="M88,84C94,96 103,102.333 115,103L365,103C381,103 391.667,96.667 397,84" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:1.7px;"/>
+        <path d="M114,100L366,100" style="fill:none;fill-rule:nonzero;stroke:rgb(32,39,49);stroke-width:1.1px;"/>
+        <g>
+            <circle cx="224" cy="128" r="3" style="fill:rgb(174,150,95);stroke:rgb(21,24,29);stroke-width:1px;"/>
+            <circle cx="256" cy="128" r="3" style="fill:rgb(174,150,95);stroke:rgb(21,24,29);stroke-width:1px;"/>
+        </g>
+        <g>
+            <circle cx="224" cy="128" r="1.3" style="fill:rgb(216,215,208);"/>
+            <circle cx="256" cy="128" r="1.3" style="fill:rgb(216,215,208);"/>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,-99.584788,0)">
+        <g opacity="0">
+            <g id="pin-coil-start" transform="matrix(1,0,0,1,71.524174,-59.305409)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-coil-finish" transform="matrix(1,0,0,1,71.936181,-90.646494)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,97,-97,0,23,43)"><stop offset="0" style="stop-color:rgb(21,24,29);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(44,48,55);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(49.2,78,-78,49.2,76,29)"><stop offset="0" style="stop-color:rgb(237,243,247);stop-opacity:1"/><stop offset="0.18" style="stop-color:rgb(146,158,170);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(249,252,255);stop-opacity:1"/><stop offset="0.65" style="stop-color:rgb(85,94,104);stop-opacity:1"/><stop offset="0.83" style="stop-color:white;stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,168,178);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(111.3,68,-68,111.3,81,34)"><stop offset="0" style="stop-color:rgb(133,142,156);stop-opacity:1"/><stop offset="0.46" style="stop-color:rgb(112,123,139);stop-opacity:1"/><stop offset="0.78" style="stop-color:rgb(98,107,121);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(81,90,102);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>
