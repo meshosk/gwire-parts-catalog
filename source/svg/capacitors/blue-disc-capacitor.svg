@@ -12,6 +12,18 @@
         <path d="M101,94C107,64 123.667,48.333 151,47" style="fill:none;fill-rule:nonzero;stroke:rgb(154,221,250);stroke-opacity:0.65;stroke-width:3px;stroke-linejoin:round;"/>
         <path d="M119,166C123.667,168.667 128,171.667 132,175M188,175C192,171.667 196.333,168.667 201,166" style="fill:none;fill-rule:nonzero;stroke:rgb(0,124,185);stroke-opacity:0.65;stroke-width:2px;stroke-linejoin:round;"/>
     </g>
+    <g transform="matrix(1,0,0,1,-89.402523,-35.117374)">
+        <g opacity="0">
+            <g id="pin-a" transform="matrix(1,0,0,1,-1.664841,-1.963308)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g transform="matrix(1,0,0,1,70.499105,-2.402264)">
+                <g id="pin-b">
+                    <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+                </g>
+            </g>
+        </g>
+    </g>
     <defs>
         <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,124,-19910)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
         <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,196,-19910)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>

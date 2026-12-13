@@ -1,18 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="cap-title cap-description">
-  <title id="cap-title">Oranžový diskový kondenzátor bez potlače</title>
-  <desc id="cap-description">Štylizovaná súčiastka pre gitarové schémy zapojenia podľa dodanej fotografie. Telo bez potlače a bez viditeľných textov, pripravené na doplnenie hodnoty. Priehľadné pozadie. Body pripojenia: (112, 292), (208, 292).</desc>
-  <defs>
-    <linearGradient id="cap-body" x1="0" y1="0" x2="0.75" y2="1">
-      <stop offset="0" stop-color="#e58f53"/><stop offset="0.55" stop-color="#d47a40"/><stop offset="1" stop-color="#b86635"/>
-    </linearGradient>
-    <linearGradient id="cap-wire" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#92999d"/><stop offset="0.42" stop-color="#f1f3f2"/><stop offset="1" stop-color="#9ca3a7"/>
-    </linearGradient>
-  </defs>
-  <g><path id="terminal-1" d="M112 198 V292" fill="none" stroke="#5c6266" stroke-width="9" stroke-linecap="round"/><path d="M112 198 V292" fill="none" stroke="url(#cap-wire)" stroke-width="6" stroke-linecap="round"/>
-<path id="terminal-2" d="M208 198 V292" fill="none" stroke="#5c6266" stroke-width="9" stroke-linecap="round"/><path d="M208 198 V292" fill="none" stroke="url(#cap-wire)" stroke-width="6" stroke-linecap="round"/></g>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z" fill="url(#cap-body)" stroke="#a65d32" stroke-width="2.4"/>
-    <path d="M77 92 Q89 43 146 36" fill="none" stroke="#f3b98e" stroke-opacity="0.65" stroke-width="3"/>
-</g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 203 279" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;">
+    <g>
+        <g id="terminal-1" transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M112,198L112,292" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:9px;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M112,198L112,292" style="fill:none;fill-rule:nonzero;stroke:url(#_Linear1);stroke-width:6px;"/>
+        </g>
+        <g id="terminal-2" transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M208,198L208,292" style="fill:none;fill-rule:nonzero;stroke:rgb(92,98,102);stroke-width:9px;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M208,198L208,292" style="fill:none;fill-rule:nonzero;stroke:url(#_Linear2);stroke-width:6px;"/>
+        </g>
+    </g>
+    <g>
+        <g transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M65,111C65,59 106,25 160,25C214,25 255,59 255,111C255,150 234,171 219,181C213.667,185.667 212,193.333 214,204C210,209.333 206,208.667 202,202C192,186 181,191 160,191C139,191 128,186 118,202C114,208.667 110,209.333 106,204C108,193.333 106.333,185.667 101,181C86,171 65,150 65,111Z" style="fill:url(#_Linear3);fill-rule:nonzero;stroke:rgb(166,93,50);stroke-width:2.4px;stroke-linejoin:round;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,-59.67312,-22.396184)">
+            <path d="M77,92C85,59.333 108,40.667 146,36" style="fill:none;fill-rule:nonzero;stroke:rgb(243,185,142);stroke-opacity:0.65;stroke-width:3px;stroke-linejoin:round;"/>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,-77.752525,-26.243233)">
+        <g opacity="0">
+            <g id="pin-a" transform="matrix(1,0,0,1,-2.587961,0.236468)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+            <g id="pin-b" transform="matrix(1,0,0,1,93.608542,0.714187)">
+                <circle cx="132.172" cy="295.169" r="6.466" style="fill:rgb(24,7,213);"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,112,-18414)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.000002,0,0,0.000002,208,-18414)"><stop offset="0" style="stop-color:rgb(146,153,157);stop-opacity:1"/><stop offset="0.42" style="stop-color:rgb(241,243,242);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(156,163,167);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(142.5,182.555556,-182.555556,142.5,65,25)"><stop offset="0" style="stop-color:rgb(229,143,83);stop-opacity:1"/><stop offset="0.55" style="stop-color:rgb(212,122,64);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(184,102,53);stop-opacity:1"/></linearGradient>
+    </defs>
 </svg>
