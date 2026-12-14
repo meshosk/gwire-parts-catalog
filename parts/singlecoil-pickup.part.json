@@ -56,7 +56,7 @@
         "resistance": 6000,
         "inductance": 2.5,
         "name": "Coil",
-        "showValue": true,
+        "showValue": false,
         "valuePosition": {
           "x": 139.9668,
           "y": 256.30273

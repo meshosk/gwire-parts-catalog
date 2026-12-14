@@ -54,8 +54,8 @@
         "name": "Resistor",
         "showValue": true,
         "valuePosition": {
-          "x": 73.62891,
-          "y": 56.83203
+          "x": 73.625,
+          "y": 13.9609375
         }
       }
     ]
