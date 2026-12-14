@@ -8,96 +8,103 @@
         "label": "State",
         "states": {
           "$id": "4",
-          "$values": [
-            {
-              "$id": "5",
-              "label": "State 1",
-              "connectionGroups": {
-                "$id": "6",
-                "$values": [
-                  {
-                    "$id": "7",
-                    "connectedPints": {
-                      "$id": "8",
-                      "$values": [
-                        {
-                          "$id": "9",
-                          "label": "North finish",
-                          "localPosition": {
-                            "x": 436.70703,
-                            "y": 220.98047
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "10",
-                            "$values": []
-                          }
-                        },
-                        {
-                          "$id": "11",
-                          "label": "North start",
-                          "localPosition": {
-                            "x": 437.41016,
-                            "y": 175.97266
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "12",
-                            "$values": []
-                          }
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "$id": "13",
-                    "connectedPints": {
-                      "$id": "14",
-                      "$values": [
-                        {
-                          "$id": "15",
-                          "label": "South start",
-                          "localPosition": {
-                            "x": 436.51562,
-                            "y": 306.15234
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "16",
-                            "$values": []
-                          }
-                        },
-                        {
-                          "$id": "17",
-                          "label": "South  finish",
-                          "localPosition": {
-                            "x": 437.34375,
-                            "y": 264.60547
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "18",
-                            "$values": []
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            }
-          ]
+          "$values": []
         },
-        "activeState": {
-          "$ref": "5"
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "coil",
+        "point1": {
+          "$id": "7",
+          "label": "North start",
+          "localPosition": {
+            "x": 437.41016,
+            "y": 175.97266
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "9",
+          "label": "North finish",
+          "localPosition": {
+            "x": 436.70703,
+            "y": 220.98047
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "North",
+        "resistance": 4000,
+        "inductance": 2,
+        "name": "North coil",
+        "showValue": false,
+        "valuePosition": {
+          "x": 437.0586,
+          "y": 198.47656
+        }
+      },
+      {
+        "$id": "11",
+        "$type": "coil",
+        "point1": {
+          "$id": "12",
+          "label": "South start",
+          "localPosition": {
+            "x": 436.51562,
+            "y": 306.15234
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "13",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "14",
+          "label": "South  finish",
+          "localPosition": {
+            "x": 437.34375,
+            "y": 264.60547
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "15",
+            "$values": []
+          }
+        },
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "South",
+        "resistance": 4000,
+        "inductance": 2,
+        "name": "South coil",
+        "showValue": false,
+        "valuePosition": {
+          "x": 436.9297,
+          "y": 285.3789
         }
       }
     ]
@@ -106,7 +113,7 @@
   "width": 465,
   "height": 515,
   "tags": {
-    "$id": "19",
+    "$id": "16",
     "$values": [
       "pickup",
       "gibson",
@@ -114,7 +121,7 @@
       "5 cable"
     ]
   },
-  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"480\" viewBox=\"180 -20 440 480\" role=\"img\" aria-labelledby=\"gh-title gh-description\">\n  <title id=\"gh-title\">Gibson humbucker s kovovým krytom a piatimi vodičmi</title>\n  <desc id=\"gh-description\">Štylizovaný horný pohľad podľa referenčnej fotografie: lesklý niklový kryt, šesť nastaviteľných skrutiek v zvislom rade naľavo a dve montážne ušká. Telo je otočené o 90 stupňov; geometria vodičov zostáva nezmenená. Z pravého dolného boku vychádza krátky kábel s piatimi samostatne vyvedenými koncami podľa dodanej farebnej schémy. Červený North Start, biely North Finish, zelený South Finish, čierny South Start a holé tienenie. Vodiče nie sú navzájom spojené. Body pripojenia: terminal-red (600, 145), terminal-white (600, 185), terminal-green (600, 225), terminal-black (600, 265), terminal-shield (600, 305). Priehľadné pozadie a montážne otvory.</desc>\n  <defs>\n    <linearGradient id=\"gh-cover\" x1=\"0\" y1=\"0\" x2=\"0.8\" y2=\"1\">\n      <stop stop-color=\"#eeeae0\"/><stop offset=\"0.12\" stop-color=\"#c9c6bf\"/><stop offset=\"0.36\" stop-color=\"#a4a3a1\"/><stop offset=\"0.62\" stop-color=\"#b9b8b2\"/><stop offset=\"0.84\" stop-color=\"#d0cfc8\"/><stop offset=\"1\" stop-color=\"#8f9497\"/>\n    </linearGradient>\n    <linearGradient id=\"gh-rim\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop stop-color=\"#f8f7ee\"/><stop offset=\"0.12\" stop-color=\"#c6cbc9\"/><stop offset=\"0.3\" stop-color=\"#f0f2ed\"/><stop offset=\"0.57\" stop-color=\"#8c9495\"/><stop offset=\"0.83\" stop-color=\"#505d63\"/><stop offset=\"0.93\" stop-color=\"#f0f0e8\"/><stop offset=\"1\" stop-color=\"#a5adae\"/>\n    </linearGradient>\n    <linearGradient id=\"gh-bottom-edge\" x1=\"0\" y1=\"0\" x2=\"0.1\" y2=\"1\">\n      <stop stop-color=\"#484b4c\"/><stop offset=\"0.25\" stop-color=\"#d5d7d1\"/><stop offset=\"0.65\" stop-color=\"#b8bcb9\"/><stop offset=\"1\" stop-color=\"#ecece4\"/>\n    </linearGradient>\n    <linearGradient id=\"gh-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0.7\">\n      <stop stop-color=\"#9d9e94\"/><stop offset=\"0.28\" stop-color=\"#e9e6d8\"/><stop offset=\"0.53\" stop-color=\"#b3b6ae\"/><stop offset=\"0.77\" stop-color=\"#faf9ef\"/><stop offset=\"1\" stop-color=\"#959f9e\"/>\n    </linearGradient>\n    <radialGradient id=\"gh-screw\" cx=\"0.3\" cy=\"0.24\" r=\"0.85\">\n      <stop stop-color=\"#ffffff\"/><stop offset=\"0.35\" stop-color=\"#ecede6\"/><stop offset=\"0.67\" stop-color=\"#a5afaf\"/><stop offset=\"0.87\" stop-color=\"#f6f6ed\"/><stop offset=\"1\" stop-color=\"#747f83\"/>\n    </radialGradient>\n    <g id=\"gh-pole-screw\">\n      <circle r=\"18\" fill=\"#7c8384\" stroke=\"#d8dcd5\" stroke-width=\"1.2\"/>\n      <circle r=\"15.8\" fill=\"url(#gh-screw)\" stroke=\"#5e6b70\" stroke-width=\"0.8\"/>\n      <path d=\"M-2.7-14.5 H2.7 V14.5 H-2.7 Z\" fill=\"#465055\"/>\n      <path d=\"M-2.7-13 V13\" fill=\"none\" stroke=\"#f2f3e9\" stroke-width=\"1.2\"/>\n      <path d=\"M-11-7 A13 13 0 0 1 9-10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>\n    </g>\n  </defs>\n\n  <!-- Four insulated conductors and an independent bare shield, left unjoined. -->\n  <g id=\"pickup-leads\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <g stroke=\"#622829\" stroke-width=\"8\">\n      <path d=\"M484 232 C523 232 511 145 548 145 H584\"/>\n    </g>\n    <path id=\"wire-red\" d=\"M484 232 C523 232 511 145 548 145 H584\" stroke=\"#c83c3f\" stroke-width=\"6\"/>\n    <path d=\"M539 148 Q544 145 553 145 H582\" stroke=\"#ef8480\" stroke-width=\"1.3\"/>\n    <path d=\"M484 232 C521 232 519 185 550 185 H584\" stroke=\"#8a9290\" stroke-width=\"8\"/>\n    <path id=\"wire-white\" d=\"M484 232 C521 232 519 185 550 185 H584\" stroke=\"#f0f0e7\" stroke-width=\"6\"/>\n    <path d=\"M484 232 C518 232 524 225 551 225 H584\" stroke=\"#295a40\" stroke-width=\"8\"/>\n    <path id=\"wire-green\" d=\"M484 232 C518 232 524 225 551 225 H584\" stroke=\"#46905b\" stroke-width=\"6\"/>\n    <path d=\"M546 224 H582\" stroke=\"#86bb89\" stroke-width=\"1.2\"/>\n    <path d=\"M484 232 C521 232 522 265 550 265 H584\" stroke=\"#4c5559\" stroke-width=\"8\"/>\n    <path id=\"wire-black\" d=\"M484 232 C521 232 522 265 550 265 H584\" stroke=\"#20272b\" stroke-width=\"6\"/>\n    <path d=\"M548 264 H581\" stroke=\"#687277\" stroke-width=\"1.1\"/>\n    <path id=\"wire-shield\" d=\"M484 232 C522 232 514 305 551 305 H600\" stroke=\"#899797\" stroke-width=\"5.5\"/>\n    <path d=\"M484 231 C522 231 514 304 551 304 H600\" stroke=\"#d7ded4\" stroke-width=\"2.5\"/>\n    <g stroke=\"#788887\" stroke-width=\"1\">\n      <path d=\"M551 302 L555 307 M558 302 L562 307 M565 302 L569 307 M572 302 L576 307 M579 302 L583 307\"/>\n    </g>\n    <!-- Exposed tinned ends are the wire attachment points. -->\n    <g stroke=\"#7b888b\" stroke-width=\"5.5\">\n      <path id=\"terminal-red\" d=\"M584 145 H600\"/>\n      <path id=\"terminal-white\" d=\"M584 185 H600\"/>\n      <path id=\"terminal-green\" d=\"M584 225 H600\"/>\n      <path id=\"terminal-black\" d=\"M584 265 H600\"/>\n      <path id=\"terminal-shield\" d=\"M584 305 H600\"/>\n    </g>\n    <path d=\"M585 144 H600 M585 184 H600 M585 224 H600 M585 264 H600 M585 304 H600\" stroke=\"#e3e9df\" stroke-width=\"2\"/>\n    <!-- The common outer jacket hides the origins of the separate wires. -->\n    <path d=\"M435 225 C457 225 465 231 490 232\" stroke=\"#171e22\" stroke-width=\"15\"/>\n    <path d=\"M443 222 C461 222 470 229 486 229\" stroke=\"#667175\" stroke-width=\"2.2\"/>\n  </g>\n\n  <!-- Rotate the pickup body only; all wire paths remain in their original coordinates. -->\n  <g id=\"pickup-body\" transform=\"translate(320 220) rotate(-90) translate(-262 -154)\">\n  <!-- Baseplate mounting ears, with transparent screw holes. -->\n  <g id=\"mounting-ears\" fill=\"url(#gh-metal)\" fill-rule=\"evenodd\" stroke=\"#8b9593\" stroke-width=\"1.5\">\n    <path d=\"M44 128 H89 V180 H44 Q36 180 36 172 V136 Q36 128 44 128 Z M45 150 V158 A6 6 0 0 0 57 158 V150 A6 6 0 0 0 45 150 Z\"/>\n    <path d=\"M435 128 H480 Q488 128 488 136 V172 Q488 180 480 180 H435 Z M467 150 V158 A6 6 0 0 0 479 158 V150 A6 6 0 0 0 467 150 Z\"/>\n  </g>\n\n  <!-- The bottom lip remains visible beneath the gently rounded nickel cover. -->\n  <rect x=\"69\" y=\"49\" width=\"386\" height=\"220\" rx=\"17\" fill=\"url(#gh-bottom-edge)\" stroke=\"#a2aaa7\" stroke-width=\"1.2\"/>\n  <rect x=\"70\" y=\"39\" width=\"384\" height=\"219\" rx=\"16\" fill=\"url(#gh-rim)\" stroke=\"#7d8583\" stroke-width=\"1.4\"/>\n  <rect x=\"77\" y=\"44\" width=\"370\" height=\"204\" rx=\"11\" fill=\"url(#gh-cover)\" stroke=\"#626c6f\" stroke-width=\"1.3\"/>\n  <path d=\"M84 48 Q79 48 79 58 V234 M85 46 H434 Q443 46 443 55\" fill=\"none\" stroke=\"#fffef3\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M81 242 Q85 246 96 246 H431 Q444 246 445 234\" fill=\"none\" stroke=\"#3f4a50\" stroke-width=\"2\"/>\n  <path d=\"M86 250 H436\" fill=\"none\" stroke=\"#fcf9ec\" stroke-opacity=\"0.75\" stroke-width=\"1.5\"/>\n  <path d=\"M451 62 V234\" fill=\"none\" stroke=\"#f6f4e8\" stroke-width=\"1.6\"/>\n  <path d=\"M81 260 H441\" fill=\"none\" stroke=\"#e7e7df\" stroke-opacity=\"0.75\" stroke-width=\"1.5\"/>\n\n  <!-- Six individually slotted pole screws in the single exposed row. -->\n  <g id=\"pole-screws\">\n    <use href=\"#gh-pole-screw\" transform=\"translate(112 88) rotate(-12)\"/>\n    <use href=\"#gh-pole-screw\" transform=\"translate(172 88) rotate(3)\"/>\n    <use href=\"#gh-pole-screw\" transform=\"translate(232 88) rotate(88)\"/>\n    <use href=\"#gh-pole-screw\" transform=\"translate(292 88) rotate(-54)\"/>\n    <use href=\"#gh-pole-screw\" transform=\"translate(352 88) rotate(76)\"/>\n    <use href=\"#gh-pole-screw\" transform=\"translate(412 88) rotate(-19)\"/>\n  </g>\n  </g>\n</svg>\n",
+  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022440\u0022 height=\u0022480\u0022 viewBox=\u0022180 -20 440 480\u0022 role=\u0022img\u0022 aria-labelledby=\u0022gh-title gh-description\u0022\u003E\n  \u003Ctitle id=\u0022gh-title\u0022\u003EGibson humbucker s kovov\u00FDm krytom a piatimi vodi\u010Dmi\u003C/title\u003E\n  \u003Cdesc id=\u0022gh-description\u0022\u003E\u0160tylizovan\u00FD horn\u00FD poh\u013Ead pod\u013Ea referen\u010Dnej fotografie: leskl\u00FD niklov\u00FD kryt, \u0161es\u0165 nastavite\u013En\u00FDch skrutiek v zvislom rade na\u013Eavo a dve mont\u00E1\u017Ene u\u0161k\u00E1. Telo je oto\u010Den\u00E9 o 90 stup\u0148ov; geometria vodi\u010Dov zost\u00E1va nezmenen\u00E1. Z prav\u00E9ho doln\u00E9ho boku vych\u00E1dza kr\u00E1tky k\u00E1bel s piatimi samostatne vyveden\u00FDmi koncami pod\u013Ea dodanej farebnej sch\u00E9my. \u010Cerven\u00FD North Start, biely North Finish, zelen\u00FD South Finish, \u010Dierny South Start a hol\u00E9 tienenie. Vodi\u010De nie s\u00FA navz\u00E1jom spojen\u00E9. Body pripojenia: terminal-red (600, 145), terminal-white (600, 185), terminal-green (600, 225), terminal-black (600, 265), terminal-shield (600, 305). Prieh\u013Eadn\u00E9 pozadie a mont\u00E1\u017Ene otvory.\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022gh-cover\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.8\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop stop-color=\u0022#eeeae0\u0022/\u003E\u003Cstop offset=\u00220.12\u0022 stop-color=\u0022#c9c6bf\u0022/\u003E\u003Cstop offset=\u00220.36\u0022 stop-color=\u0022#a4a3a1\u0022/\u003E\u003Cstop offset=\u00220.62\u0022 stop-color=\u0022#b9b8b2\u0022/\u003E\u003Cstop offset=\u00220.84\u0022 stop-color=\u0022#d0cfc8\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#8f9497\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022gh-rim\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop stop-color=\u0022#f8f7ee\u0022/\u003E\u003Cstop offset=\u00220.12\u0022 stop-color=\u0022#c6cbc9\u0022/\u003E\u003Cstop offset=\u00220.3\u0022 stop-color=\u0022#f0f2ed\u0022/\u003E\u003Cstop offset=\u00220.57\u0022 stop-color=\u0022#8c9495\u0022/\u003E\u003Cstop offset=\u00220.83\u0022 stop-color=\u0022#505d63\u0022/\u003E\u003Cstop offset=\u00220.93\u0022 stop-color=\u0022#f0f0e8\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#a5adae\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022gh-bottom-edge\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.1\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop stop-color=\u0022#484b4c\u0022/\u003E\u003Cstop offset=\u00220.25\u0022 stop-color=\u0022#d5d7d1\u0022/\u003E\u003Cstop offset=\u00220.65\u0022 stop-color=\u0022#b8bcb9\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#ecece4\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022gh-metal\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220.7\u0022\u003E\n      \u003Cstop stop-color=\u0022#9d9e94\u0022/\u003E\u003Cstop offset=\u00220.28\u0022 stop-color=\u0022#e9e6d8\u0022/\u003E\u003Cstop offset=\u00220.53\u0022 stop-color=\u0022#b3b6ae\u0022/\u003E\u003Cstop offset=\u00220.77\u0022 stop-color=\u0022#faf9ef\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#959f9e\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003CradialGradient id=\u0022gh-screw\u0022 cx=\u00220.3\u0022 cy=\u00220.24\u0022 r=\u00220.85\u0022\u003E\n      \u003Cstop stop-color=\u0022#ffffff\u0022/\u003E\u003Cstop offset=\u00220.35\u0022 stop-color=\u0022#ecede6\u0022/\u003E\u003Cstop offset=\u00220.67\u0022 stop-color=\u0022#a5afaf\u0022/\u003E\u003Cstop offset=\u00220.87\u0022 stop-color=\u0022#f6f6ed\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#747f83\u0022/\u003E\n    \u003C/radialGradient\u003E\n    \u003Cg id=\u0022gh-pole-screw\u0022\u003E\n      \u003Ccircle r=\u002218\u0022 fill=\u0022#7c8384\u0022 stroke=\u0022#d8dcd5\u0022 stroke-width=\u00221.2\u0022/\u003E\n      \u003Ccircle r=\u002215.8\u0022 fill=\u0022url(#gh-screw)\u0022 stroke=\u0022#5e6b70\u0022 stroke-width=\u00220.8\u0022/\u003E\n      \u003Cpath d=\u0022M-2.7-14.5 H2.7 V14.5 H-2.7 Z\u0022 fill=\u0022#465055\u0022/\u003E\n      \u003Cpath d=\u0022M-2.7-13 V13\u0022 fill=\u0022none\u0022 stroke=\u0022#f2f3e9\u0022 stroke-width=\u00221.2\u0022/\u003E\n      \u003Cpath d=\u0022M-11-7 A13 13 0 0 1 9-10\u0022 fill=\u0022none\u0022 stroke=\u0022#ffffff\u0022 stroke-width=\u00221.5\u0022 stroke-linecap=\u0022round\u0022/\u003E\n    \u003C/g\u003E\n  \u003C/defs\u003E\n\n  \u003C!-- Four insulated conductors and an independent bare shield, left unjoined. --\u003E\n  \u003Cg id=\u0022pickup-leads\u0022 fill=\u0022none\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cg stroke=\u0022#622829\u0022 stroke-width=\u00228\u0022\u003E\n      \u003Cpath d=\u0022M484 232 C523 232 511 145 548 145 H584\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cpath id=\u0022wire-red\u0022 d=\u0022M484 232 C523 232 511 145 548 145 H584\u0022 stroke=\u0022#c83c3f\u0022 stroke-width=\u00226\u0022/\u003E\n    \u003Cpath d=\u0022M539 148 Q544 145 553 145 H582\u0022 stroke=\u0022#ef8480\u0022 stroke-width=\u00221.3\u0022/\u003E\n    \u003Cpath d=\u0022M484 232 C521 232 519 185 550 185 H584\u0022 stroke=\u0022#8a9290\u0022 stroke-width=\u00228\u0022/\u003E\n    \u003Cpath id=\u0022wire-white\u0022 d=\u0022M484 232 C521 232 519 185 550 185 H584\u0022 stroke=\u0022#f0f0e7\u0022 stroke-width=\u00226\u0022/\u003E\n    \u003Cpath d=\u0022M484 232 C518 232 524 225 551 225 H584\u0022 stroke=\u0022#295a40\u0022 stroke-width=\u00228\u0022/\u003E\n    \u003Cpath id=\u0022wire-green\u0022 d=\u0022M484 232 C518 232 524 225 551 225 H584\u0022 stroke=\u0022#46905b\u0022 stroke-width=\u00226\u0022/\u003E\n    \u003Cpath d=\u0022M546 224 H582\u0022 stroke=\u0022#86bb89\u0022 stroke-width=\u00221.2\u0022/\u003E\n    \u003Cpath d=\u0022M484 232 C521 232 522 265 550 265 H584\u0022 stroke=\u0022#4c5559\u0022 stroke-width=\u00228\u0022/\u003E\n    \u003Cpath id=\u0022wire-black\u0022 d=\u0022M484 232 C521 232 522 265 550 265 H584\u0022 stroke=\u0022#20272b\u0022 stroke-width=\u00226\u0022/\u003E\n    \u003Cpath d=\u0022M548 264 H581\u0022 stroke=\u0022#687277\u0022 stroke-width=\u00221.1\u0022/\u003E\n    \u003Cpath id=\u0022wire-shield\u0022 d=\u0022M484 232 C522 232 514 305 551 305 H600\u0022 stroke=\u0022#899797\u0022 stroke-width=\u00225.5\u0022/\u003E\n    \u003Cpath d=\u0022M484 231 C522 231 514 304 551 304 H600\u0022 stroke=\u0022#d7ded4\u0022 stroke-width=\u00222.5\u0022/\u003E\n    \u003Cg stroke=\u0022#788887\u0022 stroke-width=\u00221\u0022\u003E\n      \u003Cpath d=\u0022M551 302 L555 307 M558 302 L562 307 M565 302 L569 307 M572 302 L576 307 M579 302 L583 307\u0022/\u003E\n    \u003C/g\u003E\n    \u003C!-- Exposed tinned ends are the wire attachment points. --\u003E\n    \u003Cg stroke=\u0022#7b888b\u0022 stroke-width=\u00225.5\u0022\u003E\n      \u003Cpath id=\u0022terminal-red\u0022 d=\u0022M584 145 H600\u0022/\u003E\n      \u003Cpath id=\u0022terminal-white\u0022 d=\u0022M584 185 H600\u0022/\u003E\n      \u003Cpath id=\u0022terminal-green\u0022 d=\u0022M584 225 H600\u0022/\u003E\n      \u003Cpath id=\u0022terminal-black\u0022 d=\u0022M584 265 H600\u0022/\u003E\n      \u003Cpath id=\u0022terminal-shield\u0022 d=\u0022M584 305 H600\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cpath d=\u0022M585 144 H600 M585 184 H600 M585 224 H600 M585 264 H600 M585 304 H600\u0022 stroke=\u0022#e3e9df\u0022 stroke-width=\u00222\u0022/\u003E\n    \u003C!-- The common outer jacket hides the origins of the separate wires. --\u003E\n    \u003Cpath d=\u0022M435 225 C457 225 465 231 490 232\u0022 stroke=\u0022#171e22\u0022 stroke-width=\u002215\u0022/\u003E\n    \u003Cpath d=\u0022M443 222 C461 222 470 229 486 229\u0022 stroke=\u0022#667175\u0022 stroke-width=\u00222.2\u0022/\u003E\n  \u003C/g\u003E\n\n  \u003C!-- Rotate the pickup body only; all wire paths remain in their original coordinates. --\u003E\n  \u003Cg id=\u0022pickup-body\u0022 transform=\u0022translate(320 220) rotate(-90) translate(-262 -154)\u0022\u003E\n  \u003C!-- Baseplate mounting ears, with transparent screw holes. --\u003E\n  \u003Cg id=\u0022mounting-ears\u0022 fill=\u0022url(#gh-metal)\u0022 fill-rule=\u0022evenodd\u0022 stroke=\u0022#8b9593\u0022 stroke-width=\u00221.5\u0022\u003E\n    \u003Cpath d=\u0022M44 128 H89 V180 H44 Q36 180 36 172 V136 Q36 128 44 128 Z M45 150 V158 A6 6 0 0 0 57 158 V150 A6 6 0 0 0 45 150 Z\u0022/\u003E\n    \u003Cpath d=\u0022M435 128 H480 Q488 128 488 136 V172 Q488 180 480 180 H435 Z M467 150 V158 A6 6 0 0 0 479 158 V150 A6 6 0 0 0 467 150 Z\u0022/\u003E\n  \u003C/g\u003E\n\n  \u003C!-- The bottom lip remains visible beneath the gently rounded nickel cover. --\u003E\n  \u003Crect x=\u002269\u0022 y=\u002249\u0022 width=\u0022386\u0022 height=\u0022220\u0022 rx=\u002217\u0022 fill=\u0022url(#gh-bottom-edge)\u0022 stroke=\u0022#a2aaa7\u0022 stroke-width=\u00221.2\u0022/\u003E\n  \u003Crect x=\u002270\u0022 y=\u002239\u0022 width=\u0022384\u0022 height=\u0022219\u0022 rx=\u002216\u0022 fill=\u0022url(#gh-rim)\u0022 stroke=\u0022#7d8583\u0022 stroke-width=\u00221.4\u0022/\u003E\n  \u003Crect x=\u002277\u0022 y=\u002244\u0022 width=\u0022370\u0022 height=\u0022204\u0022 rx=\u002211\u0022 fill=\u0022url(#gh-cover)\u0022 stroke=\u0022#626c6f\u0022 stroke-width=\u00221.3\u0022/\u003E\n  \u003Cpath d=\u0022M84 48 Q79 48 79 58 V234 M85 46 H434 Q443 46 443 55\u0022 fill=\u0022none\u0022 stroke=\u0022#fffef3\u0022 stroke-width=\u00222\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003Cpath d=\u0022M81 242 Q85 246 96 246 H431 Q444 246 445 234\u0022 fill=\u0022none\u0022 stroke=\u0022#3f4a50\u0022 stroke-width=\u00222\u0022/\u003E\n  \u003Cpath d=\u0022M86 250 H436\u0022 fill=\u0022none\u0022 stroke=\u0022#fcf9ec\u0022 stroke-opacity=\u00220.75\u0022 stroke-width=\u00221.5\u0022/\u003E\n  \u003Cpath d=\u0022M451 62 V234\u0022 fill=\u0022none\u0022 stroke=\u0022#f6f4e8\u0022 stroke-width=\u00221.6\u0022/\u003E\n  \u003Cpath d=\u0022M81 260 H441\u0022 fill=\u0022none\u0022 stroke=\u0022#e7e7df\u0022 stroke-opacity=\u00220.75\u0022 stroke-width=\u00221.5\u0022/\u003E\n\n  \u003C!-- Six individually slotted pole screws in the single exposed row. --\u003E\n  \u003Cg id=\u0022pole-screws\u0022\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(112 88) rotate(-12)\u0022/\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(172 88) rotate(3)\u0022/\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(232 88) rotate(88)\u0022/\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(292 88) rotate(-54)\u0022/\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(352 88) rotate(76)\u0022/\u003E\n    \u003Cuse href=\u0022#gh-pole-screw\u0022 transform=\u0022translate(412 88) rotate(-19)\u0022/\u003E\n  \u003C/g\u003E\n  \u003C/g\u003E\n\u003C/svg\u003E\n",
   "customTextValue": null,
   "valuePosition": {
     "x": 120,
@@ -131,24 +138,24 @@
   },
   "classType": "CircuitPart",
   "name": "Gibson humbucker pickup",
-  "description": "Gibson like humbucker - cables: red+white, green+black and ground for shield.",
+  "description": "Gibson like humbucker - cables: red\u002Bwhite, green\u002Bblack and ground for shield.",
   "points": {
-    "$id": "20",
+    "$id": "17",
     "$values": [
       {
         "$ref": "9"
       },
       {
-        "$ref": "11"
+        "$ref": "7"
       },
       {
-        "$ref": "17"
+        "$ref": "14"
       },
       {
-        "$ref": "15"
+        "$ref": "12"
       },
       {
-        "$id": "21",
+        "$id": "18",
         "label": "Ground",
         "localPosition": {
           "x": 438.64453,
@@ -158,7 +165,7 @@
           "$ref": "1"
         },
         "connectionPoints": {
-          "$id": "22",
+          "$id": "19",
           "$values": []
         }
       }
