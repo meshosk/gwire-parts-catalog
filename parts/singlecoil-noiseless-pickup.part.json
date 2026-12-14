@@ -8,67 +8,67 @@
         "label": "State",
         "states": {
           "$id": "4",
-          "$values": [
-            {
-              "$id": "5",
-              "label": "State 1",
-              "connectionGroups": {
-                "$id": "6",
-                "$values": [
-                  {
-                    "$id": "7",
-                    "connectedPints": {
-                      "$id": "8",
-                      "$values": [
-                        {
-                          "$id": "9",
-                          "label": "Ground",
-                          "localPosition": {
-                            "x": 139.19922,
-                            "y": 257.38672
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "10",
-                            "$values": []
-                          }
-                        },
-                        {
-                          "$id": "11",
-                          "label": "Source",
-                          "localPosition": {
-                            "x": 138.23047,
-                            "y": 212.48047
-                          },
-                          "owner": {
-                            "$ref": "1"
-                          },
-                          "connectionPoints": {
-                            "$id": "12",
-                            "$values": []
-                          }
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            }
-          ]
+          "$values": []
         },
-        "activeState": {
-          "$ref": "5"
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "coil",
+        "point1": {
+          "$id": "7",
+          "label": "Source",
+          "localPosition": {
+            "x": 138.23047,
+            "y": 212.48047
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "9",
+          "label": "Ground",
+          "localPosition": {
+            "x": 139.19922,
+            "y": 257.38672
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "North",
+        "resistance": 6000,
+        "inductance": 2.5,
+        "name": "Coil",
+        "showValue": true,
+        "valuePosition": {
+          "x": 138.71484,
+          "y": 234.9336
         }
       }
     ]
   },
-  "id": "811a3317-f90b-49a3-b6ff-2d630657856e",
+  "id": "c783db3f-29dd-4351-9d35-c81fd2bc04c7",
   "width": 173,
   "height": 515,
   "tags": {
-    "$id": "13",
+    "$id": "11",
     "$values": [
       "single coil",
       "pickup",
@@ -77,7 +77,7 @@
       "noiseless"
     ]
   },
-  "svgMarkup": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"160\" viewBox=\"0 0 480 160\" role=\"img\" aria-labelledby=\"three-pin-strat-title three-pin-strat-description\">\n  <title id=\"three-pin-strat-title\">Krémový single-coil snímač s tromi kontaktmi — pohľad zhora</title>\n  <desc id=\"three-pin-strat-description\">Single-coil snímač podľa referenčnej fotografie: krémový kryt bez potlače, šesť sivých pólových nástavcov, dva montážne otvory a jantárová základňa s tromi samostatnými pocínovanými kontaktmi. Priehľadné pozadie. Body pripojenia zľava doprava: (200, 129), (240, 129), (280, 129). Poradie kontaktov neurčuje ich elektrickú funkciu.</desc>\n  <defs>\n    <linearGradient id=\"three-pin-strat-white\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#fff8e1\"/>\n      <stop offset=\"0.7\" stop-color=\"#eee3bf\"/>\n      <stop offset=\"1\" stop-color=\"#d4c59d\"/>\n    </linearGradient>\n    <linearGradient id=\"three-pin-strat-fiber\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#d7a02d\"/>\n      <stop offset=\"1\" stop-color=\"#bd7c15\"/>\n    </linearGradient>\n    <linearGradient id=\"three-pin-strat-pole-metal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#b9b49e\"/>\n      <stop offset=\"0.5\" stop-color=\"#97927e\"/>\n      <stop offset=\"1\" stop-color=\"#817c69\"/>\n    </linearGradient>\n    <g id=\"three-pin-strat-pole\">\n      <circle r=\"10.7\" fill=\"url(#three-pin-strat-pole-metal)\" stroke=\"#4b4944\" stroke-width=\"1.5\"/>\n    </g>\n  </defs>\n  <!-- Amber base broadens below the cream cover, following the reference. -->\n  <path d=\"M38,44 H442 A24,24 0 0 1 466,68 C466,83 456,94 441,98 L320,134 Q240,155 160,134 L39,98 C24,94 14,83 14,68 A24,24 0 0 1 38,44 Z\n           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z\n           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z\"\n        fill=\"url(#three-pin-strat-fiber)\" fill-rule=\"evenodd\" stroke=\"#8d641e\" stroke-width=\"2\"/>\n  <path d=\"M71,105 L164,131 Q240,150 316,131 L409,105\" fill=\"none\" stroke=\"#ebbd59\" stroke-width=\"1\"/>\n  <!-- Cream cover with integral mounting ears and open mounting holes. -->\n  <path d=\"M38,46 H442 A22,22 0 0 1 464,68 A22,22 0 0 1 442,90 H38 A22,22 0 0 1 16,68 A22,22 0 0 1 38,46 Z\n           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z\n           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z\"\n        fill=\"url(#three-pin-strat-white)\" fill-rule=\"evenodd\" stroke=\"#b6a77e\" stroke-width=\"1.5\"/>\n  <rect x=\"63\" y=\"27\" width=\"354\" height=\"82\" rx=\"41\" fill=\"url(#three-pin-strat-white)\" stroke=\"#b9aa80\" stroke-width=\"1.5\"/>\n  <path d=\"M105,30 H375 A38,38 0 0 1 413,68\" fill=\"none\" stroke=\"#fff8e1\" stroke-width=\"2\"/>\n  <path d=\"M68,78 Q75,105 105,106 H375 Q400,106 410,86\" fill=\"none\" stroke=\"#cabc94\" stroke-width=\"1\"/>\n  <g transform=\"translate(125 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <g transform=\"translate(171 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <g transform=\"translate(217 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <g transform=\"translate(263 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <g transform=\"translate(309 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <g transform=\"translate(355 68)\"><use href=\"#three-pin-strat-pole\"/></g>\n  <!-- Three separate solder terminals; no conductors or text are embedded. -->\n  <defs>\n    <linearGradient id=\"three-pin-strat-tin\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n      <stop stop-color=\"#858a82\"/><stop offset=\"0.45\" stop-color=\"#f0eee0\"/><stop offset=\"1\" stop-color=\"#a1a397\"/>\n    </linearGradient>\n  </defs>\n  <g id=\"terminal-1\" transform=\"translate(200 129)\">\n    <path d=\"M-9 -13 H9 L10 11 H-10Z\" fill=\"url(#three-pin-strat-tin)\" stroke=\"#736b4e\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>\n    <ellipse rx=\"3.5\" ry=\"4.3\" fill=\"#665d42\" stroke=\"#f4efda\" stroke-width=\"1.2\"/>\n    <path d=\"M-5 -9 L-6 6\" fill=\"none\" stroke=\"#f9f6e6\" stroke-width=\"1.2\" stroke-linecap=\"round\"/>\n  </g>\n  <g id=\"terminal-2\" transform=\"translate(240 129)\">\n    <path d=\"M-9 -13 H9 L10 11 H-10Z\" fill=\"url(#three-pin-strat-tin)\" stroke=\"#736b4e\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>\n    <ellipse rx=\"3.5\" ry=\"4.3\" fill=\"#665d42\" stroke=\"#f4efda\" stroke-width=\"1.2\"/>\n    <path d=\"M-5 -9 L-6 6\" fill=\"none\" stroke=\"#f9f6e6\" stroke-width=\"1.2\" stroke-linecap=\"round\"/>\n  </g>\n  <g id=\"terminal-3\" transform=\"translate(280 129)\">\n    <path d=\"M-9 -13 H9 L10 11 H-10Z\" fill=\"url(#three-pin-strat-tin)\" stroke=\"#736b4e\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>\n    <ellipse rx=\"3.5\" ry=\"4.3\" fill=\"#665d42\" stroke=\"#f4efda\" stroke-width=\"1.2\"/>\n    <path d=\"M-5 -9 L-6 6\" fill=\"none\" stroke=\"#f9f6e6\" stroke-width=\"1.2\" stroke-linecap=\"round\"/>\n  </g>\n</svg>\n",
+  "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022?\u003E\n\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022480\u0022 height=\u0022160\u0022 viewBox=\u00220 0 480 160\u0022 role=\u0022img\u0022 aria-labelledby=\u0022three-pin-strat-title three-pin-strat-description\u0022\u003E\n  \u003Ctitle id=\u0022three-pin-strat-title\u0022\u003EKr\u00E9mov\u00FD single-coil sn\u00EDma\u010D s tromi kontaktmi \u2014 poh\u013Ead zhora\u003C/title\u003E\n  \u003Cdesc id=\u0022three-pin-strat-description\u0022\u003ESingle-coil sn\u00EDma\u010D pod\u013Ea referen\u010Dnej fotografie: kr\u00E9mov\u00FD kryt bez potla\u010De, \u0161es\u0165 siv\u00FDch p\u00F3lov\u00FDch n\u00E1stavcov, dva mont\u00E1\u017Ene otvory a jant\u00E1rov\u00E1 z\u00E1klad\u0148a s tromi samostatn\u00FDmi poc\u00EDnovan\u00FDmi kontaktmi. Prieh\u013Eadn\u00E9 pozadie. Body pripojenia z\u013Eava doprava: (200, 129), (240, 129), (280, 129). Poradie kontaktov neur\u010Duje ich elektrick\u00FA funkciu.\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022three-pin-strat-white\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#fff8e1\u0022/\u003E\n      \u003Cstop offset=\u00220.7\u0022 stop-color=\u0022#eee3bf\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#d4c59d\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022three-pin-strat-fiber\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#d7a02d\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#bd7c15\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022three-pin-strat-pole-metal\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#b9b49e\u0022/\u003E\n      \u003Cstop offset=\u00220.5\u0022 stop-color=\u0022#97927e\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#817c69\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003Cg id=\u0022three-pin-strat-pole\u0022\u003E\n      \u003Ccircle r=\u002210.7\u0022 fill=\u0022url(#three-pin-strat-pole-metal)\u0022 stroke=\u0022#4b4944\u0022 stroke-width=\u00221.5\u0022/\u003E\n    \u003C/g\u003E\n  \u003C/defs\u003E\n  \u003C!-- Amber base broadens below the cream cover, following the reference. --\u003E\n  \u003Cpath d=\u0022M38,44 H442 A24,24 0 0 1 466,68 C466,83 456,94 441,98 L320,134 Q240,155 160,134 L39,98 C24,94 14,83 14,68 A24,24 0 0 1 38,44 Z\n           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z\n           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z\u0022\n        fill=\u0022url(#three-pin-strat-fiber)\u0022 fill-rule=\u0022evenodd\u0022 stroke=\u0022#8d641e\u0022 stroke-width=\u00222\u0022/\u003E\n  \u003Cpath d=\u0022M71,105 L164,131 Q240,150 316,131 L409,105\u0022 fill=\u0022none\u0022 stroke=\u0022#ebbd59\u0022 stroke-width=\u00221\u0022/\u003E\n  \u003C!-- Cream cover with integral mounting ears and open mounting holes. --\u003E\n  \u003Cpath d=\u0022M38,46 H442 A22,22 0 0 1 464,68 A22,22 0 0 1 442,90 H38 A22,22 0 0 1 16,68 A22,22 0 0 1 38,46 Z\n           M44,68 A6,6 0 1 0 32,68 A6,6 0 1 0 44,68 Z\n           M448,68 A6,6 0 1 0 436,68 A6,6 0 1 0 448,68 Z\u0022\n        fill=\u0022url(#three-pin-strat-white)\u0022 fill-rule=\u0022evenodd\u0022 stroke=\u0022#b6a77e\u0022 stroke-width=\u00221.5\u0022/\u003E\n  \u003Crect x=\u002263\u0022 y=\u002227\u0022 width=\u0022354\u0022 height=\u002282\u0022 rx=\u002241\u0022 fill=\u0022url(#three-pin-strat-white)\u0022 stroke=\u0022#b9aa80\u0022 stroke-width=\u00221.5\u0022/\u003E\n  \u003Cpath d=\u0022M105,30 H375 A38,38 0 0 1 413,68\u0022 fill=\u0022none\u0022 stroke=\u0022#fff8e1\u0022 stroke-width=\u00222\u0022/\u003E\n  \u003Cpath d=\u0022M68,78 Q75,105 105,106 H375 Q400,106 410,86\u0022 fill=\u0022none\u0022 stroke=\u0022#cabc94\u0022 stroke-width=\u00221\u0022/\u003E\n  \u003Cg transform=\u0022translate(125 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003Cg transform=\u0022translate(171 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003Cg transform=\u0022translate(217 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003Cg transform=\u0022translate(263 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003Cg transform=\u0022translate(309 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003Cg transform=\u0022translate(355 68)\u0022\u003E\u003Cuse href=\u0022#three-pin-strat-pole\u0022/\u003E\u003C/g\u003E\n  \u003C!-- Three separate solder terminals; no conductors or text are embedded. --\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022three-pin-strat-tin\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\n      \u003Cstop stop-color=\u0022#858a82\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 stop-color=\u0022#f0eee0\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#a1a397\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg id=\u0022terminal-1\u0022 transform=\u0022translate(200 129)\u0022\u003E\n    \u003Cpath d=\u0022M-9 -13 H9 L10 11 H-10Z\u0022 fill=\u0022url(#three-pin-strat-tin)\u0022 stroke=\u0022#736b4e\u0022 stroke-width=\u00221.4\u0022 stroke-linejoin=\u0022round\u0022/\u003E\n    \u003Cellipse rx=\u00223.5\u0022 ry=\u00224.3\u0022 fill=\u0022#665d42\u0022 stroke=\u0022#f4efda\u0022 stroke-width=\u00221.2\u0022/\u003E\n    \u003Cpath d=\u0022M-5 -9 L-6 6\u0022 fill=\u0022none\u0022 stroke=\u0022#f9f6e6\u0022 stroke-width=\u00221.2\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003C/g\u003E\n  \u003Cg id=\u0022terminal-2\u0022 transform=\u0022translate(240 129)\u0022\u003E\n    \u003Cpath d=\u0022M-9 -13 H9 L10 11 H-10Z\u0022 fill=\u0022url(#three-pin-strat-tin)\u0022 stroke=\u0022#736b4e\u0022 stroke-width=\u00221.4\u0022 stroke-linejoin=\u0022round\u0022/\u003E\n    \u003Cellipse rx=\u00223.5\u0022 ry=\u00224.3\u0022 fill=\u0022#665d42\u0022 stroke=\u0022#f4efda\u0022 stroke-width=\u00221.2\u0022/\u003E\n    \u003Cpath d=\u0022M-5 -9 L-6 6\u0022 fill=\u0022none\u0022 stroke=\u0022#f9f6e6\u0022 stroke-width=\u00221.2\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003C/g\u003E\n  \u003Cg id=\u0022terminal-3\u0022 transform=\u0022translate(280 129)\u0022\u003E\n    \u003Cpath d=\u0022M-9 -13 H9 L10 11 H-10Z\u0022 fill=\u0022url(#three-pin-strat-tin)\u0022 stroke=\u0022#736b4e\u0022 stroke-width=\u00221.4\u0022 stroke-linejoin=\u0022round\u0022/\u003E\n    \u003Cellipse rx=\u00223.5\u0022 ry=\u00224.3\u0022 fill=\u0022#665d42\u0022 stroke=\u0022#f4efda\u0022 stroke-width=\u00221.2\u0022/\u003E\n    \u003Cpath d=\u0022M-5 -9 L-6 6\u0022 fill=\u0022none\u0022 stroke=\u0022#f9f6e6\u0022 stroke-width=\u00221.2\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003C/g\u003E\n\u003C/svg\u003E\n",
   "customTextValue": null,
   "valuePosition": {
     "x": 120,
@@ -96,16 +96,16 @@
   "name": "Singlecoil noiseless pickup",
   "description": "Noiseless pickup, just added pin for shielding ground.",
   "points": {
-    "$id": "14",
+    "$id": "12",
     "$values": [
       {
         "$ref": "9"
       },
       {
-        "$ref": "11"
+        "$ref": "7"
       },
       {
-        "$id": "15",
+        "$id": "13",
         "label": "Shield ground",
         "localPosition": {
           "x": 136.61719,
@@ -115,7 +115,7 @@
           "$ref": "1"
         },
         "connectionPoints": {
-          "$id": "16",
+          "$id": "14",
           "$values": []
         }
       }
