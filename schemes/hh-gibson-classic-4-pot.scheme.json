@@ -28,80 +28,87 @@
                 "label": "State",
                 "states": {
                   "$id": "8",
-                  "$values": [
-                    {
-                      "$id": "9",
-                      "label": "State 1",
-                      "connectionGroups": {
-                        "$id": "10",
-                        "$values": [
-                          {
-                            "$id": "11",
-                            "connectedPints": {
-                              "$id": "12",
-                              "$values": [
-                                {
-                                  "$id": "13",
-                                  "label": "North finish",
-                                  "localPosition": {
-                                    "x": 436.70703,
-                                    "y": 220.98047
-                                  },
-                                  "owner": {
-                                    "$ref": "5"
-                                  }
-                                },
-                                {
-                                  "$id": "14",
-                                  "label": "North start",
-                                  "localPosition": {
-                                    "x": 437.41016,
-                                    "y": 175.97266
-                                  },
-                                  "owner": {
-                                    "$ref": "5"
-                                  }
-                                }
-                              ]
-                            }
-                          },
-                          {
-                            "$id": "15",
-                            "connectedPints": {
-                              "$id": "16",
-                              "$values": [
-                                {
-                                  "$id": "17",
-                                  "label": "South start",
-                                  "localPosition": {
-                                    "x": 436.51562,
-                                    "y": 306.15234
-                                  },
-                                  "owner": {
-                                    "$ref": "5"
-                                  }
-                                },
-                                {
-                                  "$id": "18",
-                                  "label": "South  finish",
-                                  "localPosition": {
-                                    "x": 437.34375,
-                                    "y": 264.60547
-                                  },
-                                  "owner": {
-                                    "$ref": "5"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "9"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "9",
+            "$values": [
+              {
+                "$id": "10",
+                "$type": "coil",
+                "point1": {
+                  "$id": "11",
+                  "label": "North start",
+                  "localPosition": {
+                    "x": 437.41016,
+                    "y": 175.97266
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "point2": {
+                  "$id": "12",
+                  "label": "North finish",
+                  "localPosition": {
+                    "x": 436.70703,
+                    "y": 220.98047
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "color": "#e63946",
+                "winding": "CCW",
+                "polarity": "North",
+                "resistance": 4000,
+                "inductance": 2,
+                "name": "North coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 437.0586,
+                  "y": 198.47656
+                }
+              },
+              {
+                "$id": "13",
+                "$type": "coil",
+                "point1": {
+                  "$id": "14",
+                  "label": "South start",
+                  "localPosition": {
+                    "x": 436.51562,
+                    "y": 306.15234
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "point2": {
+                  "$id": "15",
+                  "label": "South  finish",
+                  "localPosition": {
+                    "x": 437.34375,
+                    "y": 264.60547
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "color": "#ef7e87",
+                "winding": "CCW",
+                "polarity": "South",
+                "resistance": 4000,
+                "inductance": 2,
+                "name": "South coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 436.9297,
+                  "y": 285.3789
                 }
               }
             ]
@@ -110,7 +117,7 @@
           "width": 465,
           "height": 515,
           "tags": {
-            "$id": "19",
+            "$id": "16",
             "$values": [
               "pickup",
               "gibson",
@@ -137,22 +144,22 @@
           "name": "Gibson humbucker pickup",
           "description": "Gibson like humbucker - cables: red\u002Bwhite, green\u002Bblack and ground for shield.",
           "points": {
-            "$id": "20",
+            "$id": "17",
             "$values": [
               {
-                "$ref": "13"
+                "$ref": "12"
+              },
+              {
+                "$ref": "11"
+              },
+              {
+                "$ref": "15"
               },
               {
                 "$ref": "14"
               },
               {
-                "$ref": "18"
-              },
-              {
-                "$ref": "17"
-              },
-              {
-                "$id": "21",
+                "$id": "18",
                 "label": "Ground",
                 "localPosition": {
                   "x": 438.64453,
@@ -166,90 +173,97 @@
           }
         },
         {
-          "$id": "22",
+          "$id": "19",
           "$type": "circuitPart",
           "stateGroups": {
+            "$id": "20",
+            "$values": [
+              {
+                "$id": "21",
+                "label": "State",
+                "states": {
+                  "$id": "22",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
             "$id": "23",
             "$values": [
               {
                 "$id": "24",
-                "label": "State",
-                "states": {
+                "$type": "coil",
+                "point1": {
                   "$id": "25",
-                  "$values": [
-                    {
-                      "$id": "26",
-                      "label": "State 1",
-                      "connectionGroups": {
-                        "$id": "27",
-                        "$values": [
-                          {
-                            "$id": "28",
-                            "connectedPints": {
-                              "$id": "29",
-                              "$values": [
-                                {
-                                  "$id": "30",
-                                  "label": "North finish",
-                                  "localPosition": {
-                                    "x": 436.70703,
-                                    "y": 220.98047
-                                  },
-                                  "owner": {
-                                    "$ref": "22"
-                                  }
-                                },
-                                {
-                                  "$id": "31",
-                                  "label": "North start",
-                                  "localPosition": {
-                                    "x": 437.41016,
-                                    "y": 175.97266
-                                  },
-                                  "owner": {
-                                    "$ref": "22"
-                                  }
-                                }
-                              ]
-                            }
-                          },
-                          {
-                            "$id": "32",
-                            "connectedPints": {
-                              "$id": "33",
-                              "$values": [
-                                {
-                                  "$id": "34",
-                                  "label": "South start",
-                                  "localPosition": {
-                                    "x": 436.51562,
-                                    "y": 306.15234
-                                  },
-                                  "owner": {
-                                    "$ref": "22"
-                                  }
-                                },
-                                {
-                                  "$id": "35",
-                                  "label": "South  finish",
-                                  "localPosition": {
-                                    "x": 437.34375,
-                                    "y": 264.60547
-                                  },
-                                  "owner": {
-                                    "$ref": "22"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "label": "North start",
+                  "localPosition": {
+                    "x": 437.41016,
+                    "y": 175.97266
+                  },
+                  "owner": {
+                    "$ref": "19"
+                  }
                 },
-                "activeState": {
-                  "$ref": "26"
+                "point2": {
+                  "$id": "26",
+                  "label": "North finish",
+                  "localPosition": {
+                    "x": 436.70703,
+                    "y": 220.98047
+                  },
+                  "owner": {
+                    "$ref": "19"
+                  }
+                },
+                "color": "#f4a261",
+                "winding": "CCW",
+                "polarity": "North",
+                "resistance": 4000,
+                "inductance": 2,
+                "name": "North coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 437.0586,
+                  "y": 198.47656
+                }
+              },
+              {
+                "$id": "27",
+                "$type": "coil",
+                "point1": {
+                  "$id": "28",
+                  "label": "South start",
+                  "localPosition": {
+                    "x": 436.51562,
+                    "y": 306.15234
+                  },
+                  "owner": {
+                    "$ref": "19"
+                  }
+                },
+                "point2": {
+                  "$id": "29",
+                  "label": "South  finish",
+                  "localPosition": {
+                    "x": 437.34375,
+                    "y": 264.60547
+                  },
+                  "owner": {
+                    "$ref": "19"
+                  }
+                },
+                "color": "#f8c398",
+                "winding": "CCW",
+                "polarity": "South",
+                "resistance": 4000,
+                "inductance": 2,
+                "name": "South coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 436.9297,
+                  "y": 285.3789
                 }
               }
             ]
@@ -258,7 +272,7 @@
           "width": 465,
           "height": 515,
           "tags": {
-            "$id": "36",
+            "$id": "30",
             "$values": [
               "pickup",
               "gibson",
@@ -285,49 +299,88 @@
           "name": "Gibson humbucker pickup",
           "description": "Gibson like humbucker - cables: red\u002Bwhite, green\u002Bblack and ground for shield.",
           "points": {
-            "$id": "37",
+            "$id": "31",
             "$values": [
               {
-                "$ref": "30"
+                "$ref": "26"
               },
               {
-                "$ref": "31"
+                "$ref": "25"
               },
               {
-                "$ref": "35"
+                "$ref": "29"
               },
               {
-                "$ref": "34"
+                "$ref": "28"
               },
               {
-                "$id": "38",
+                "$id": "32",
                 "label": "Ground",
                 "localPosition": {
                   "x": 438.64453,
                   "y": 346.63672
                 },
                 "owner": {
-                  "$ref": "22"
+                  "$ref": "19"
                 }
               }
             ]
           }
         },
         {
-          "$id": "39",
+          "$id": "33",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "40",
+            "$id": "34",
             "$values": [
               {
-                "$id": "41",
+                "$id": "35",
                 "label": "State",
                 "states": {
-                  "$id": "42",
+                  "$id": "36",
                   "$values": [
                     {
-                      "$id": "43",
+                      "$id": "37",
                       "label": "Rythm - neck",
+                      "connectionGroups": {
+                        "$id": "38",
+                        "$values": [
+                          {
+                            "$id": "39",
+                            "connectedPints": {
+                              "$id": "40",
+                              "$values": [
+                                {
+                                  "$id": "41",
+                                  "label": "out",
+                                  "localPosition": {
+                                    "x": 63.859375,
+                                    "y": 195.96185
+                                  },
+                                  "owner": {
+                                    "$ref": "33"
+                                  }
+                                },
+                                {
+                                  "$id": "42",
+                                  "label": "neck",
+                                  "localPosition": {
+                                    "x": 104.27173,
+                                    "y": 194.25366
+                                  },
+                                  "owner": {
+                                    "$ref": "33"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "$id": "43",
+                      "label": "Middle",
                       "connectionGroups": {
                         "$id": "44",
                         "$values": [
@@ -337,59 +390,20 @@
                               "$id": "46",
                               "$values": [
                                 {
+                                  "$ref": "41"
+                                },
+                                {
+                                  "$ref": "42"
+                                },
+                                {
                                   "$id": "47",
-                                  "label": "out",
-                                  "localPosition": {
-                                    "x": 63.859375,
-                                    "y": 195.96185
-                                  },
-                                  "owner": {
-                                    "$ref": "39"
-                                  }
-                                },
-                                {
-                                  "$id": "48",
-                                  "label": "neck",
-                                  "localPosition": {
-                                    "x": 104.27173,
-                                    "y": 194.25366
-                                  },
-                                  "owner": {
-                                    "$ref": "39"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "49",
-                      "label": "Middle",
-                      "connectionGroups": {
-                        "$id": "50",
-                        "$values": [
-                          {
-                            "$id": "51",
-                            "connectedPints": {
-                              "$id": "52",
-                              "$values": [
-                                {
-                                  "$ref": "47"
-                                },
-                                {
-                                  "$ref": "48"
-                                },
-                                {
-                                  "$id": "53",
                                   "label": "bidge",
                                   "localPosition": {
                                     "x": 20.546875,
                                     "y": 195.71875
                                   },
                                   "owner": {
-                                    "$ref": "39"
+                                    "$ref": "33"
                                   }
                                 }
                               ]
@@ -399,21 +413,21 @@
                       }
                     },
                     {
-                      "$id": "54",
+                      "$id": "48",
                       "label": "Trebble - bridge",
                       "connectionGroups": {
-                        "$id": "55",
+                        "$id": "49",
                         "$values": [
                           {
-                            "$id": "56",
+                            "$id": "50",
                             "connectedPints": {
-                              "$id": "57",
+                              "$id": "51",
                               "$values": [
                                 {
-                                  "$ref": "47"
+                                  "$ref": "41"
                                 },
                                 {
-                                  "$ref": "53"
+                                  "$ref": "47"
                                 }
                               ]
                             }
@@ -429,11 +443,15 @@
               }
             ]
           },
+          "connectionPairs": {
+            "$id": "52",
+            "$values": []
+          },
           "id": "0e9277a7-31ed-4f88-9180-5cf652ff6b2e",
           "width": 126,
           "height": 207,
           "tags": {
-            "$id": "58",
+            "$id": "53",
             "$values": [
               "switch",
               "gibson",
@@ -459,45 +477,83 @@
           "name": "3 way gibson switch",
           "description": "The standard Gibson 3-way toggle switch selects the warm neck pickup in the \u0022Rhythm\u0022 position and the bright bridge pickup in the \u0022Treble\u0022 position. When set to the middle, it blends both pickups together into a parallel circuit.",
           "points": {
-            "$id": "59",
+            "$id": "54",
             "$values": [
-              {
-                "$ref": "53"
-              },
               {
                 "$ref": "47"
               },
               {
-                "$ref": "48"
+                "$ref": "41"
               },
               {
-                "$id": "60",
+                "$ref": "42"
+              },
+              {
+                "$id": "55",
                 "label": "groud",
                 "localPosition": {
                   "x": 65.671875,
                   "y": 16.816406
                 },
                 "owner": {
-                  "$ref": "39"
+                  "$ref": "33"
                 }
               }
             ]
           }
         },
         {
-          "$id": "61",
+          "$id": "56",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "62",
+            "$id": "57",
             "$values": [
               {
-                "$id": "63",
+                "$id": "58",
                 "label": "State",
                 "states": {
-                  "$id": "64",
+                  "$id": "59",
                   "$values": []
                 },
                 "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "60",
+            "$values": [
+              {
+                "$id": "61",
+                "$type": "output",
+                "point1": {
+                  "$id": "62",
+                  "label": "Line",
+                  "localPosition": {
+                    "x": 59.84375,
+                    "y": 10.4609375
+                  },
+                  "owner": {
+                    "$ref": "56"
+                  }
+                },
+                "point2": {
+                  "$id": "63",
+                  "label": "Ground",
+                  "localPosition": {
+                    "x": 110.58594,
+                    "y": 46.984375
+                  },
+                  "owner": {
+                    "$ref": "56"
+                  }
+                },
+                "inputImpedance": 1000000,
+                "name": "Output",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 85.21484,
+                  "y": 28.722656
+                }
               }
             ]
           },
@@ -505,7 +561,7 @@
           "width": 120,
           "height": 130,
           "tags": {
-            "$id": "65",
+            "$id": "64",
             "$values": [
               "input jack",
               "jack",
@@ -527,151 +583,86 @@
           },
           "schemePosition": {
             "x": 2063.1396,
-            "y": 481.0784
+            "y": 481.07837
           },
           "classType": "CircuitPart",
           "name": "Mono jack socket",
-          "description": "",
+          "description": "Classic input/output jack for guitar in mono.",
           "points": {
-            "$id": "66",
+            "$id": "65",
             "$values": [
               {
-                "$id": "67",
-                "label": "Line",
-                "localPosition": {
-                  "x": 59.84375,
-                  "y": 10.4609375
-                },
-                "owner": {
-                  "$ref": "61"
-                }
+                "$ref": "62"
               },
               {
-                "$id": "68",
-                "label": "Ground",
-                "localPosition": {
-                  "x": 110.58594,
-                  "y": 46.984375
-                },
-                "owner": {
-                  "$ref": "61"
-                }
+                "$ref": "63"
               }
             ]
           }
         },
         {
-          "$id": "69",
+          "$id": "66",
           "$type": "circuitPart",
           "stateGroups": {
+            "$id": "67",
+            "$values": [
+              {
+                "$id": "68",
+                "label": "State",
+                "states": {
+                  "$id": "69",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
             "$id": "70",
             "$values": [
               {
                 "$id": "71",
-                "label": "State",
-                "states": {
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 100,
+                "a": {
                   "$id": "72",
-                  "$values": [
-                    {
-                      "$id": "73",
-                      "label": "Full left",
-                      "connectionGroups": {
-                        "$id": "74",
-                        "$values": [
-                          {
-                            "$id": "75",
-                            "connectedPints": {
-                              "$id": "76",
-                              "$values": [
-                                {
-                                  "$id": "77",
-                                  "label": "Left",
-                                  "localPosition": {
-                                    "x": 38.308594,
-                                    "y": 156.42969
-                                  },
-                                  "owner": {
-                                    "$ref": "69"
-                                  }
-                                },
-                                {
-                                  "$id": "78",
-                                  "label": "Out",
-                                  "localPosition": {
-                                    "x": 71.71094,
-                                    "y": 158.77734
-                                  },
-                                  "owner": {
-                                    "$ref": "69"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "79",
-                      "label": "Mixed",
-                      "connectionGroups": {
-                        "$id": "80",
-                        "$values": [
-                          {
-                            "$id": "81",
-                            "connectedPints": {
-                              "$id": "82",
-                              "$values": [
-                                {
-                                  "$ref": "77"
-                                },
-                                {
-                                  "$ref": "78"
-                                },
-                                {
-                                  "$id": "83",
-                                  "label": "Rignt",
-                                  "localPosition": {
-                                    "x": 104.83984,
-                                    "y": 156.6914
-                                  },
-                                  "owner": {
-                                    "$ref": "69"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "84",
-                      "label": "Full right",
-                      "connectionGroups": {
-                        "$id": "85",
-                        "$values": [
-                          {
-                            "$id": "86",
-                            "connectedPints": {
-                              "$id": "87",
-                              "$values": [
-                                {
-                                  "$ref": "78"
-                                },
-                                {
-                                  "$ref": "83"
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
                 },
-                "activeState": {
-                  "$ref": "73"
+                "w": {
+                  "$id": "73",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
+                },
+                "b": {
+                  "$id": "74",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
                 }
               }
             ]
@@ -680,7 +671,7 @@
           "width": 117,
           "height": 148,
           "tags": {
-            "$id": "88",
+            "$id": "75",
             "$values": [
               "potentiometer",
               "pot",
@@ -707,143 +698,94 @@
           "name": "Potentiometer",
           "description": "",
           "points": {
-            "$id": "89",
+            "$id": "76",
             "$values": [
               {
-                "$ref": "77"
+                "$ref": "72"
               },
               {
-                "$ref": "78"
+                "$ref": "73"
               },
               {
-                "$ref": "83"
+                "$ref": "74"
               },
               {
-                "$id": "90",
+                "$id": "77",
                 "label": "Ground",
                 "localPosition": {
                   "x": 95.84375,
                   "y": 19.597656
                 },
                 "owner": {
-                  "$ref": "69"
+                  "$ref": "66"
                 }
               }
             ]
           }
         },
         {
-          "$id": "91",
+          "$id": "78",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "92",
+            "$id": "79",
             "$values": [
               {
-                "$id": "93",
+                "$id": "80",
                 "label": "State",
                 "states": {
-                  "$id": "94",
-                  "$values": [
-                    {
-                      "$id": "95",
-                      "label": "Full left",
-                      "connectionGroups": {
-                        "$id": "96",
-                        "$values": [
-                          {
-                            "$id": "97",
-                            "connectedPints": {
-                              "$id": "98",
-                              "$values": [
-                                {
-                                  "$id": "99",
-                                  "label": "Left",
-                                  "localPosition": {
-                                    "x": 38.308594,
-                                    "y": 156.42969
-                                  },
-                                  "owner": {
-                                    "$ref": "91"
-                                  }
-                                },
-                                {
-                                  "$id": "100",
-                                  "label": "Out",
-                                  "localPosition": {
-                                    "x": 71.71094,
-                                    "y": 158.77734
-                                  },
-                                  "owner": {
-                                    "$ref": "91"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "101",
-                      "label": "Mixed",
-                      "connectionGroups": {
-                        "$id": "102",
-                        "$values": [
-                          {
-                            "$id": "103",
-                            "connectedPints": {
-                              "$id": "104",
-                              "$values": [
-                                {
-                                  "$ref": "99"
-                                },
-                                {
-                                  "$ref": "100"
-                                },
-                                {
-                                  "$id": "105",
-                                  "label": "Rignt",
-                                  "localPosition": {
-                                    "x": 104.83984,
-                                    "y": 156.6914
-                                  },
-                                  "owner": {
-                                    "$ref": "91"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "106",
-                      "label": "Full right",
-                      "connectionGroups": {
-                        "$id": "107",
-                        "$values": [
-                          {
-                            "$id": "108",
-                            "connectedPints": {
-                              "$id": "109",
-                              "$values": [
-                                {
-                                  "$ref": "100"
-                                },
-                                {
-                                  "$ref": "105"
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$id": "81",
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "95"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "82",
+            "$values": [
+              {
+                "$id": "83",
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 100,
+                "a": {
+                  "$id": "84",
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "w": {
+                  "$id": "85",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "b": {
+                  "$id": "86",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
                 }
               }
             ]
@@ -852,7 +794,7 @@
           "width": 117,
           "height": 148,
           "tags": {
-            "$id": "110",
+            "$id": "87",
             "$values": [
               "potentiometer",
               "pot",
@@ -879,143 +821,94 @@
           "name": "Potentiometer",
           "description": "",
           "points": {
-            "$id": "111",
+            "$id": "88",
             "$values": [
               {
-                "$ref": "99"
+                "$ref": "84"
               },
               {
-                "$ref": "100"
+                "$ref": "85"
               },
               {
-                "$ref": "105"
+                "$ref": "86"
               },
               {
-                "$id": "112",
+                "$id": "89",
                 "label": "Ground",
                 "localPosition": {
                   "x": 95.84375,
                   "y": 19.597656
                 },
                 "owner": {
-                  "$ref": "91"
+                  "$ref": "78"
                 }
               }
             ]
           }
         },
         {
-          "$id": "113",
+          "$id": "90",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "114",
+            "$id": "91",
             "$values": [
               {
-                "$id": "115",
+                "$id": "92",
                 "label": "State",
                 "states": {
-                  "$id": "116",
-                  "$values": [
-                    {
-                      "$id": "117",
-                      "label": "Full left",
-                      "connectionGroups": {
-                        "$id": "118",
-                        "$values": [
-                          {
-                            "$id": "119",
-                            "connectedPints": {
-                              "$id": "120",
-                              "$values": [
-                                {
-                                  "$id": "121",
-                                  "label": "Left",
-                                  "localPosition": {
-                                    "x": 38.308594,
-                                    "y": 156.42969
-                                  },
-                                  "owner": {
-                                    "$ref": "113"
-                                  }
-                                },
-                                {
-                                  "$id": "122",
-                                  "label": "Out",
-                                  "localPosition": {
-                                    "x": 71.71094,
-                                    "y": 158.77734
-                                  },
-                                  "owner": {
-                                    "$ref": "113"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "123",
-                      "label": "Mixed",
-                      "connectionGroups": {
-                        "$id": "124",
-                        "$values": [
-                          {
-                            "$id": "125",
-                            "connectedPints": {
-                              "$id": "126",
-                              "$values": [
-                                {
-                                  "$ref": "121"
-                                },
-                                {
-                                  "$ref": "122"
-                                },
-                                {
-                                  "$id": "127",
-                                  "label": "Rignt",
-                                  "localPosition": {
-                                    "x": 104.83984,
-                                    "y": 156.6914
-                                  },
-                                  "owner": {
-                                    "$ref": "113"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "128",
-                      "label": "Full right",
-                      "connectionGroups": {
-                        "$id": "129",
-                        "$values": [
-                          {
-                            "$id": "130",
-                            "connectedPints": {
-                              "$id": "131",
-                              "$values": [
-                                {
-                                  "$ref": "122"
-                                },
-                                {
-                                  "$ref": "127"
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$id": "93",
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "123"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "94",
+            "$values": [
+              {
+                "$id": "95",
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 50,
+                "a": {
+                  "$id": "96",
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "90"
+                  }
+                },
+                "w": {
+                  "$id": "97",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "90"
+                  }
+                },
+                "b": {
+                  "$id": "98",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "90"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
                 }
               }
             ]
@@ -1024,7 +917,7 @@
           "width": 117,
           "height": 148,
           "tags": {
-            "$id": "132",
+            "$id": "99",
             "$values": [
               "potentiometer",
               "pot",
@@ -1051,143 +944,94 @@
           "name": "Potentiometer",
           "description": "",
           "points": {
-            "$id": "133",
+            "$id": "100",
             "$values": [
               {
-                "$ref": "121"
+                "$ref": "96"
               },
               {
-                "$ref": "122"
+                "$ref": "97"
               },
               {
-                "$ref": "127"
+                "$ref": "98"
               },
               {
-                "$id": "134",
+                "$id": "101",
                 "label": "Ground",
                 "localPosition": {
                   "x": 95.84375,
                   "y": 19.597656
                 },
                 "owner": {
-                  "$ref": "113"
+                  "$ref": "90"
                 }
               }
             ]
           }
         },
         {
-          "$id": "135",
+          "$id": "102",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "136",
+            "$id": "103",
             "$values": [
               {
-                "$id": "137",
+                "$id": "104",
                 "label": "State",
                 "states": {
-                  "$id": "138",
-                  "$values": [
-                    {
-                      "$id": "139",
-                      "label": "Full left",
-                      "connectionGroups": {
-                        "$id": "140",
-                        "$values": [
-                          {
-                            "$id": "141",
-                            "connectedPints": {
-                              "$id": "142",
-                              "$values": [
-                                {
-                                  "$id": "143",
-                                  "label": "Left",
-                                  "localPosition": {
-                                    "x": 38.308594,
-                                    "y": 156.42969
-                                  },
-                                  "owner": {
-                                    "$ref": "135"
-                                  }
-                                },
-                                {
-                                  "$id": "144",
-                                  "label": "Out",
-                                  "localPosition": {
-                                    "x": 71.71094,
-                                    "y": 158.77734
-                                  },
-                                  "owner": {
-                                    "$ref": "135"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "145",
-                      "label": "Mixed",
-                      "connectionGroups": {
-                        "$id": "146",
-                        "$values": [
-                          {
-                            "$id": "147",
-                            "connectedPints": {
-                              "$id": "148",
-                              "$values": [
-                                {
-                                  "$ref": "143"
-                                },
-                                {
-                                  "$ref": "144"
-                                },
-                                {
-                                  "$id": "149",
-                                  "label": "Rignt",
-                                  "localPosition": {
-                                    "x": 104.83984,
-                                    "y": 156.6914
-                                  },
-                                  "owner": {
-                                    "$ref": "135"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "$id": "150",
-                      "label": "Full right",
-                      "connectionGroups": {
-                        "$id": "151",
-                        "$values": [
-                          {
-                            "$id": "152",
-                            "connectedPints": {
-                              "$id": "153",
-                              "$values": [
-                                {
-                                  "$ref": "144"
-                                },
-                                {
-                                  "$ref": "149"
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$id": "105",
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "139"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "106",
+            "$values": [
+              {
+                "$id": "107",
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 100,
+                "a": {
+                  "$id": "108",
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "102"
+                  }
+                },
+                "w": {
+                  "$id": "109",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "102"
+                  }
+                },
+                "b": {
+                  "$id": "110",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "102"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
                 }
               }
             ]
@@ -1196,7 +1040,7 @@
           "width": 117,
           "height": 148,
           "tags": {
-            "$id": "154",
+            "$id": "111",
             "$values": [
               "potentiometer",
               "pot",
@@ -1223,76 +1067,76 @@
           "name": "Potentiometer",
           "description": "",
           "points": {
-            "$id": "155",
+            "$id": "112",
             "$values": [
               {
-                "$ref": "143"
+                "$ref": "108"
               },
               {
-                "$ref": "144"
+                "$ref": "109"
               },
               {
-                "$ref": "149"
+                "$ref": "110"
               },
               {
-                "$id": "156",
+                "$id": "113",
                 "label": "Ground",
                 "localPosition": {
                   "x": 95.84375,
                   "y": 19.597656
                 },
                 "owner": {
-                  "$ref": "135"
+                  "$ref": "102"
                 }
               }
             ]
           }
         },
         {
-          "$id": "157",
+          "$id": "114",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "158",
+            "$id": "115",
             "$values": []
           },
           "classType": "CablePart",
           "name": "Cable 2",
           "description": "",
           "points": {
-            "$id": "159",
+            "$id": "116",
             "$values": [
               {
-                "$id": "160",
+                "$id": "117",
                 "label": "",
                 "localPosition": {
                   "x": 1633.7017,
                   "y": -79.32623
                 },
                 "owner": {
-                  "$ref": "157"
+                  "$ref": "114"
                 }
               },
               {
-                "$id": "161",
+                "$id": "118",
                 "label": "",
                 "localPosition": {
                   "x": 1634.3384,
                   "y": -35.701233
                 },
                 "owner": {
-                  "$ref": "157"
+                  "$ref": "114"
                 }
               }
             ]
           }
         },
         {
-          "$id": "162",
+          "$id": "119",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "163",
+            "$id": "120",
             "$values": [
               {
                 "x": 2102.0364,
@@ -1305,39 +1149,39 @@
           "name": "Cable 3",
           "description": "",
           "points": {
-            "$id": "164",
+            "$id": "121",
             "$values": [
               {
-                "$id": "165",
+                "$id": "122",
                 "label": "",
                 "localPosition": {
                   "x": 1633.5103,
                   "y": 5.845642
                 },
                 "owner": {
-                  "$ref": "162"
+                  "$ref": "119"
                 }
               },
               {
-                "$id": "166",
+                "$id": "123",
                 "label": "",
                 "localPosition": {
                   "x": 2173.7256,
                   "y": 528.06274
                 },
                 "owner": {
-                  "$ref": "162"
+                  "$ref": "119"
                 }
               }
             ]
           }
         },
         {
-          "$id": "167",
+          "$id": "124",
           "$type": "cable",
           "color": "#00b3ff",
           "bendPoints": {
-            "$id": "168",
+            "$id": "125",
             "$values": [
               {
                 "x": 1830.5712,
@@ -1350,39 +1194,39 @@
           "name": "Cable 4",
           "description": "",
           "points": {
-            "$id": "169",
+            "$id": "126",
             "$values": [
               {
-                "$id": "170",
+                "$id": "127",
                 "label": "",
                 "localPosition": {
                   "x": 1851.3123,
                   "y": 458.8371
                 },
                 "owner": {
-                  "$ref": "167"
+                  "$ref": "124"
                 }
               },
               {
-                "$id": "171",
+                "$id": "128",
                 "label": "",
                 "localPosition": {
                   "x": 2122.9834,
-                  "y": 491.53934
+                  "y": 491.5393
                 },
                 "owner": {
-                  "$ref": "167"
+                  "$ref": "124"
                 }
               }
             ]
           }
         },
         {
-          "$id": "172",
+          "$id": "129",
           "$type": "cable",
           "color": "#ff0000",
           "bendPoints": {
-            "$id": "173",
+            "$id": "130",
             "$values": [
               {
                 "x": 1307.8226,
@@ -1405,55 +1249,59 @@
           "name": "Cable 5",
           "description": "",
           "points": {
-            "$id": "174",
+            "$id": "131",
             "$values": [
               {
-                "$id": "175",
+                "$id": "132",
                 "label": "",
                 "localPosition": {
                   "x": 1415.443,
                   "y": 647.5142
                 },
                 "owner": {
-                  "$ref": "172"
+                  "$ref": "129"
                 }
               },
               {
-                "$id": "176",
+                "$id": "133",
                 "label": "",
                 "localPosition": {
                   "x": 1634.4048,
                   "y": -124.334045
                 },
                 "owner": {
-                  "$ref": "172"
+                  "$ref": "129"
                 }
               }
             ]
           }
         },
         {
-          "$id": "177",
+          "$id": "134",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "178",
+            "$id": "135",
             "$values": [
               {
-                "$id": "179",
+                "$id": "136",
                 "label": "State",
                 "states": {
-                  "$id": "180",
+                  "$id": "137",
                   "$values": []
                 },
                 "activeState": null
               }
             ]
           },
+          "connectionPairs": {
+            "$id": "138",
+            "$values": []
+          },
           "id": "f49c46ec-bb69-4498-93ee-a6cd1432ace2",
           "width": 147,
           "height": 69,
           "tags": {
-            "$id": "181",
+            "$id": "139",
             "$values": [
               "text",
               "label"
@@ -1471,39 +1319,43 @@
             "y": 1.0390625
           },
           "schemePosition": {
-            "x": 701.44586,
-            "y": 205.84337
+            "x": 681.7194,
+            "y": 232.05061
           },
           "classType": "CircuitPart",
           "name": "Text",
           "description": "Just text element. You can use it to add only text information in the schema.",
           "points": {
-            "$id": "182",
+            "$id": "140",
             "$values": []
           }
         },
         {
-          "$id": "183",
+          "$id": "141",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "184",
+            "$id": "142",
             "$values": [
               {
-                "$id": "185",
+                "$id": "143",
                 "label": "State",
                 "states": {
-                  "$id": "186",
+                  "$id": "144",
                   "$values": []
                 },
                 "activeState": null
               }
             ]
           },
+          "connectionPairs": {
+            "$id": "145",
+            "$values": []
+          },
           "id": "f49c46ec-bb69-4498-93ee-a6cd1432ace2",
           "width": 147,
           "height": 69,
           "tags": {
-            "$id": "187",
+            "$id": "146",
             "$values": [
               "text",
               "label"
@@ -1521,23 +1373,23 @@
             "y": 1.0390625
           },
           "schemePosition": {
-            "x": 1265.6068,
-            "y": 169.93079
+            "x": 1270.3914,
+            "y": 195.02205
           },
           "classType": "CircuitPart",
           "name": "Text",
           "description": "Just text element. You can use it to add only text information in the schema.",
           "points": {
-            "$id": "188",
+            "$id": "147",
             "$values": []
           }
         },
         {
-          "$id": "189",
+          "$id": "148",
           "$type": "cable",
           "color": "#ff0000",
           "bendPoints": {
-            "$id": "190",
+            "$id": "149",
             "$values": [
               {
                 "x": 1174.1909,
@@ -1565,127 +1417,123 @@
           "name": "Cable 6",
           "description": "",
           "points": {
-            "$id": "191",
+            "$id": "150",
             "$values": [
               {
-                "$id": "192",
+                "$id": "151",
                 "label": "",
                 "localPosition": {
                   "x": 1049.0969,
                   "y": -96.488464
                 },
                 "owner": {
-                  "$ref": "189"
+                  "$ref": "148"
                 }
               },
               {
-                "$id": "193",
+                "$id": "152",
                 "label": "",
                 "localPosition": {
                   "x": 1640.8695,
                   "y": 745.67816
                 },
                 "owner": {
-                  "$ref": "189"
+                  "$ref": "148"
                 }
               }
             ]
           }
         },
         {
-          "$id": "194",
+          "$id": "153",
           "$type": "cable",
           "color": "#ff6b6b",
           "bendPoints": {
-            "$id": "195",
+            "$id": "154",
             "$values": []
           },
           "classType": "CablePart",
           "name": "Cable 7",
           "description": "",
           "points": {
-            "$id": "196",
+            "$id": "155",
             "$values": [
               {
-                "$id": "197",
+                "$id": "156",
                 "label": "",
                 "localPosition": {
                   "x": 1674.2719,
                   "y": 748.0258
                 },
                 "owner": {
-                  "$ref": "194"
+                  "$ref": "153"
                 }
               },
               {
-                "$id": "198",
+                "$id": "157",
                 "label": "",
                 "localPosition": {
                   "x": 1807.9998,
                   "y": 458.594
                 },
                 "owner": {
-                  "$ref": "194"
+                  "$ref": "153"
                 }
               }
             ]
           }
         },
         {
-          "$id": "199",
+          "$id": "158",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "200",
+            "$id": "159",
             "$values": [
               {
-                "$id": "201",
+                "$id": "160",
                 "label": "State",
                 "states": {
-                  "$id": "202",
-                  "$values": [
-                    {
-                      "$id": "203",
-                      "label": "con",
-                      "connectionGroups": {
-                        "$id": "204",
-                        "$values": [
-                          {
-                            "$id": "205",
-                            "connectedPints": {
-                              "$id": "206",
-                              "$values": [
-                                {
-                                  "$id": "207",
-                                  "label": "2",
-                                  "localPosition": {
-                                    "x": 65.26953,
-                                    "y": 74.66016
-                                  },
-                                  "owner": {
-                                    "$ref": "199"
-                                  }
-                                },
-                                {
-                                  "$id": "208",
-                                  "label": "1",
-                                  "localPosition": {
-                                    "x": 31.910156,
-                                    "y": 76.10547
-                                  },
-                                  "owner": {
-                                    "$ref": "199"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$id": "161",
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "203"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "162",
+            "$values": [
+              {
+                "$id": "163",
+                "$type": "capacitor",
+                "point1": {
+                  "$id": "164",
+                  "label": "1",
+                  "localPosition": {
+                    "x": 31.910156,
+                    "y": 76.10547
+                  },
+                  "owner": {
+                    "$ref": "158"
+                  }
+                },
+                "point2": {
+                  "$id": "165",
+                  "label": "2",
+                  "localPosition": {
+                    "x": 65.26953,
+                    "y": 74.66016
+                  },
+                  "owner": {
+                    "$ref": "158"
+                  }
+                },
+                "capacitance": 2.2E-08,
+                "name": "Capacitor",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 48.683594,
+                  "y": 26.726562
                 }
               }
             ]
@@ -1694,13 +1542,13 @@
           "width": 96,
           "height": 80,
           "tags": {
-            "$id": "209",
+            "$id": "166",
             "$values": [
               "capacitor"
             ]
           },
           "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022320\u0022 height=\u0022320\u0022 viewBox=\u00220 0 320 320\u0022 role=\u0022img\u0022 aria-labelledby=\u0022cap-title cap-description\u0022\u003E\n  \u003Ctitle id=\u0022cap-title\u0022\u003EOran\u017Eov\u00FD diskov\u00FD kondenz\u00E1tor bez potla\u010De\u003C/title\u003E\n  \u003Cdesc id=\u0022cap-description\u0022\u003E\u0160tylizovan\u00E1 s\u00FA\u010Diastka pre gitarov\u00E9 sch\u00E9my zapojenia pod\u013Ea dodanej fotografie. Telo bez potla\u010De a bez vidite\u013En\u00FDch textov, pripraven\u00E9 na doplnenie hodnoty. Prieh\u013Eadn\u00E9 pozadie. Body pripojenia: (112, 292), (208, 292).\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022cap-body\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.75\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#e58f53\u0022/\u003E\u003Cstop offset=\u00220.55\u0022 stop-color=\u0022#d47a40\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#b86635\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022cap-wire\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\n      \u003Cstop stop-color=\u0022#92999d\u0022/\u003E\u003Cstop offset=\u00220.42\u0022 stop-color=\u0022#f1f3f2\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#9ca3a7\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg\u003E\u003Cpath id=\u0022terminal-1\u0022 d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\n\u003Cpath id=\u0022terminal-2\u0022 d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003C/g\u003E\n  \u003Cg stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath d=\u0022M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z\u0022 fill=\u0022url(#cap-body)\u0022 stroke=\u0022#a65d32\u0022 stroke-width=\u00222.4\u0022/\u003E\n    \u003Cpath d=\u0022M77 92 Q89 43 146 36\u0022 fill=\u0022none\u0022 stroke=\u0022#f3b98e\u0022 stroke-opacity=\u00220.65\u0022 stroke-width=\u00223\u0022/\u003E\n\u003C/g\u003E\n\u003C/svg\u003E\n",
-          "customTextValue": "value",
+          "customTextValue": "",
           "valuePosition": {
             "x": 46.242188,
             "y": 6.2070312
@@ -1718,23 +1566,23 @@
           "name": "Capacitor",
           "description": "",
           "points": {
-            "$id": "210",
+            "$id": "167",
             "$values": [
               {
-                "$ref": "208"
+                "$ref": "164"
               },
               {
-                "$ref": "207"
+                "$ref": "165"
               }
             ]
           }
         },
         {
-          "$id": "211",
+          "$id": "168",
           "$type": "cable",
           "color": "#7300ff",
           "bendPoints": {
-            "$id": "212",
+            "$id": "169",
             "$values": [
               {
                 "x": 1806.2025,
@@ -1747,39 +1595,39 @@
           "name": "Cable 8",
           "description": "",
           "points": {
-            "$id": "213",
+            "$id": "170",
             "$values": [
               {
-                "$id": "214",
+                "$id": "171",
                 "label": "",
                 "localPosition": {
                   "x": 1674.2719,
                   "y": 748.0258
                 },
                 "owner": {
-                  "$ref": "211"
+                  "$ref": "168"
                 }
               },
               {
-                "$id": "215",
+                "$id": "172",
                 "label": "",
                 "localPosition": {
                   "x": 1728.3074,
                   "y": 904.4457
                 },
                 "owner": {
-                  "$ref": "211"
+                  "$ref": "168"
                 }
               }
             ]
           }
         },
         {
-          "$id": "216",
+          "$id": "173",
           "$type": "cable",
           "color": "#7300ff",
           "bendPoints": {
-            "$id": "217",
+            "$id": "174",
             "$values": [
               {
                 "x": 1736.1644,
@@ -1797,78 +1645,78 @@
           "name": "Cable 9",
           "description": "",
           "points": {
-            "$id": "218",
+            "$id": "175",
             "$values": [
               {
-                "$id": "219",
+                "$id": "176",
                 "label": "",
                 "localPosition": {
                   "x": 1694.948,
                   "y": 905.891
                 },
                 "owner": {
-                  "$ref": "216"
+                  "$ref": "173"
                 }
               },
               {
-                "$id": "220",
+                "$id": "177",
                 "label": "",
                 "localPosition": {
                   "x": 1643.6417,
                   "y": 1008.58826
                 },
                 "owner": {
-                  "$ref": "216"
+                  "$ref": "173"
                 }
               }
             ]
           }
         },
         {
-          "$id": "221",
+          "$id": "178",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "222",
+            "$id": "179",
             "$values": []
           },
           "classType": "CablePart",
           "name": "Cable 10",
           "description": "",
           "points": {
-            "$id": "223",
+            "$id": "180",
             "$values": [
               {
-                "$id": "224",
+                "$id": "181",
                 "label": "",
                 "localPosition": {
                   "x": 1610.5128,
                   "y": 1010.6742
                 },
                 "owner": {
-                  "$ref": "221"
+                  "$ref": "178"
                 }
               },
               {
-                "$id": "225",
+                "$id": "182",
                 "label": "",
                 "localPosition": {
                   "x": 1634.6456,
                   "y": 871.4945
                 },
                 "owner": {
-                  "$ref": "221"
+                  "$ref": "178"
                 }
               }
             ]
           }
         },
         {
-          "$id": "226",
+          "$id": "183",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "227",
+            "$id": "184",
             "$values": [
               {
                 "x": 1796.0823,
@@ -1886,39 +1734,39 @@
           "name": "Cable 11",
           "description": "",
           "points": {
-            "$id": "228",
+            "$id": "185",
             "$values": [
               {
-                "$id": "229",
+                "$id": "186",
                 "label": "",
                 "localPosition": {
                   "x": 1698.4047,
                   "y": 608.8461
                 },
                 "owner": {
-                  "$ref": "226"
+                  "$ref": "183"
                 }
               },
               {
-                "$id": "230",
+                "$id": "187",
                 "label": "",
                 "localPosition": {
                   "x": 2173.7256,
                   "y": 528.06274
                 },
                 "owner": {
-                  "$ref": "226"
+                  "$ref": "183"
                 }
               }
             ]
           }
         },
         {
-          "$id": "231",
+          "$id": "188",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "232",
+            "$id": "189",
             "$values": [
               {
                 "x": 1299.0728,
@@ -1931,127 +1779,123 @@
           "name": "Cable 12",
           "description": "",
           "points": {
-            "$id": "233",
+            "$id": "190",
             "$values": [
               {
-                "$id": "234",
+                "$id": "191",
                 "label": "",
                 "localPosition": {
                   "x": 1050.3313,
                   "y": 74.1756
                 },
                 "owner": {
-                  "$ref": "231"
+                  "$ref": "188"
                 }
               },
               {
-                "$id": "235",
+                "$id": "192",
                 "label": "",
                 "localPosition": {
                   "x": 1635.6392,
                   "y": 46.330017
                 },
                 "owner": {
-                  "$ref": "231"
+                  "$ref": "188"
                 }
               }
             ]
           }
         },
         {
-          "$id": "236",
+          "$id": "193",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "237",
+            "$id": "194",
             "$values": []
           },
           "classType": "CablePart",
           "name": "Cable 13",
           "description": "",
           "points": {
-            "$id": "238",
+            "$id": "195",
             "$values": [
               {
-                "$id": "239",
+                "$id": "196",
                 "label": "",
                 "localPosition": {
                   "x": 1049.0305,
                   "y": -7.855652
                 },
                 "owner": {
-                  "$ref": "236"
+                  "$ref": "193"
                 }
               },
               {
-                "$id": "240",
+                "$id": "197",
                 "label": "",
                 "localPosition": {
                   "x": 1048.3938,
                   "y": -51.48065
                 },
                 "owner": {
-                  "$ref": "236"
+                  "$ref": "193"
                 }
               }
             ]
           }
         },
         {
-          "$id": "241",
+          "$id": "198",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "242",
+            "$id": "199",
             "$values": [
               {
-                "$id": "243",
+                "$id": "200",
                 "label": "State",
                 "states": {
-                  "$id": "244",
-                  "$values": [
-                    {
-                      "$id": "245",
-                      "label": "con",
-                      "connectionGroups": {
-                        "$id": "246",
-                        "$values": [
-                          {
-                            "$id": "247",
-                            "connectedPints": {
-                              "$id": "248",
-                              "$values": [
-                                {
-                                  "$id": "249",
-                                  "label": "2",
-                                  "localPosition": {
-                                    "x": 65.26953,
-                                    "y": 74.66016
-                                  },
-                                  "owner": {
-                                    "$ref": "241"
-                                  }
-                                },
-                                {
-                                  "$id": "250",
-                                  "label": "1",
-                                  "localPosition": {
-                                    "x": 31.910156,
-                                    "y": 76.10547
-                                  },
-                                  "owner": {
-                                    "$ref": "241"
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                  "$id": "201",
+                  "$values": []
                 },
-                "activeState": {
-                  "$ref": "245"
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "202",
+            "$values": [
+              {
+                "$id": "203",
+                "$type": "capacitor",
+                "point1": {
+                  "$id": "204",
+                  "label": "1",
+                  "localPosition": {
+                    "x": 31.910156,
+                    "y": 76.10547
+                  },
+                  "owner": {
+                    "$ref": "198"
+                  }
+                },
+                "point2": {
+                  "$id": "205",
+                  "label": "2",
+                  "localPosition": {
+                    "x": 65.26953,
+                    "y": 74.66016
+                  },
+                  "owner": {
+                    "$ref": "198"
+                  }
+                },
+                "capacitance": 2.2E-08,
+                "name": "Capacitor",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 48.683594,
+                  "y": 26.726562
                 }
               }
             ]
@@ -2060,13 +1904,13 @@
           "width": 96,
           "height": 80,
           "tags": {
-            "$id": "251",
+            "$id": "206",
             "$values": [
               "capacitor"
             ]
           },
           "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022320\u0022 height=\u0022320\u0022 viewBox=\u00220 0 320 320\u0022 role=\u0022img\u0022 aria-labelledby=\u0022cap-title cap-description\u0022\u003E\n  \u003Ctitle id=\u0022cap-title\u0022\u003EOran\u017Eov\u00FD diskov\u00FD kondenz\u00E1tor bez potla\u010De\u003C/title\u003E\n  \u003Cdesc id=\u0022cap-description\u0022\u003E\u0160tylizovan\u00E1 s\u00FA\u010Diastka pre gitarov\u00E9 sch\u00E9my zapojenia pod\u013Ea dodanej fotografie. Telo bez potla\u010De a bez vidite\u013En\u00FDch textov, pripraven\u00E9 na doplnenie hodnoty. Prieh\u013Eadn\u00E9 pozadie. Body pripojenia: (112, 292), (208, 292).\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022cap-body\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.75\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#e58f53\u0022/\u003E\u003Cstop offset=\u00220.55\u0022 stop-color=\u0022#d47a40\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#b86635\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022cap-wire\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\n      \u003Cstop stop-color=\u0022#92999d\u0022/\u003E\u003Cstop offset=\u00220.42\u0022 stop-color=\u0022#f1f3f2\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#9ca3a7\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg\u003E\u003Cpath id=\u0022terminal-1\u0022 d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\n\u003Cpath id=\u0022terminal-2\u0022 d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003C/g\u003E\n  \u003Cg stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath d=\u0022M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z\u0022 fill=\u0022url(#cap-body)\u0022 stroke=\u0022#a65d32\u0022 stroke-width=\u00222.4\u0022/\u003E\n    \u003Cpath d=\u0022M77 92 Q89 43 146 36\u0022 fill=\u0022none\u0022 stroke=\u0022#f3b98e\u0022 stroke-opacity=\u00220.65\u0022 stroke-width=\u00223\u0022/\u003E\n\u003C/g\u003E\n\u003C/svg\u003E\n",
-          "customTextValue": "value",
+          "customTextValue": "",
           "valuePosition": {
             "x": 46.242188,
             "y": 6.2070312
@@ -2084,23 +1928,23 @@
           "name": "Capacitor",
           "description": "",
           "points": {
-            "$id": "252",
+            "$id": "207",
             "$values": [
               {
-                "$ref": "250"
+                "$ref": "204"
               },
               {
-                "$ref": "249"
+                "$ref": "205"
               }
             ]
           }
         },
         {
-          "$id": "253",
+          "$id": "208",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "254",
+            "$id": "209",
             "$values": [
               {
                 "x": 1781.5582,
@@ -2113,39 +1957,39 @@
           "name": "Cable 14",
           "description": "",
           "points": {
-            "$id": "255",
+            "$id": "210",
             "$values": [
               {
-                "$id": "256",
+                "$id": "211",
                 "label": "",
                 "localPosition": {
                   "x": 1634.6456,
                   "y": 871.4945
                 },
                 "owner": {
-                  "$ref": "253"
+                  "$ref": "208"
                 }
               },
               {
-                "$id": "257",
+                "$id": "212",
                 "label": "",
                 "localPosition": {
                   "x": 1698.4047,
                   "y": 608.8461
                 },
                 "owner": {
-                  "$ref": "253"
+                  "$ref": "208"
                 }
               }
             ]
           }
         },
         {
-          "$id": "258",
+          "$id": "213",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "259",
+            "$id": "214",
             "$values": [
               {
                 "x": 1476.3314,
@@ -2158,39 +2002,39 @@
           "name": "Cable 15",
           "description": "",
           "points": {
-            "$id": "260",
+            "$id": "215",
             "$values": [
               {
-                "$id": "261",
+                "$id": "216",
                 "label": "",
                 "localPosition": {
                   "x": 1354.4274,
                   "y": 761.9295
                 },
                 "owner": {
-                  "$ref": "258"
+                  "$ref": "213"
                 }
               },
               {
-                "$id": "262",
+                "$id": "217",
                 "label": "",
                 "localPosition": {
                   "x": 1634.6456,
                   "y": 871.4945
                 },
                 "owner": {
-                  "$ref": "258"
+                  "$ref": "213"
                 }
               }
             ]
           }
         },
         {
-          "$id": "263",
+          "$id": "218",
           "$type": "cable",
           "color": "#7300ff",
           "bendPoints": {
-            "$id": "264",
+            "$id": "219",
             "$values": [
               {
                 "x": 1528.2039,
@@ -2203,39 +2047,39 @@
           "name": "Cable 16",
           "description": "",
           "points": {
-            "$id": "265",
+            "$id": "220",
             "$values": [
               {
-                "$id": "266",
+                "$id": "221",
                 "label": "",
                 "localPosition": {
                   "x": 1468.8606,
                   "y": 787.6769
                 },
                 "owner": {
-                  "$ref": "263"
+                  "$ref": "218"
                 }
               },
               {
-                "$id": "267",
+                "$id": "222",
                 "label": "",
                 "localPosition": {
                   "x": 1448.8453,
                   "y": 649.8619
                 },
                 "owner": {
-                  "$ref": "263"
+                  "$ref": "218"
                 }
               }
             ]
           }
         },
         {
-          "$id": "268",
+          "$id": "223",
           "$type": "cable",
           "color": "#7300ff",
           "bendPoints": {
-            "$id": "269",
+            "$id": "224",
             "$values": [
               {
                 "x": 1366.685,
@@ -2253,78 +2097,78 @@
           "name": "Cable 17",
           "description": "",
           "points": {
-            "$id": "270",
+            "$id": "225",
             "$values": [
               {
-                "$id": "271",
+                "$id": "226",
                 "label": "",
                 "localPosition": {
                   "x": 1363.4235,
                   "y": 899.02325
                 },
                 "owner": {
-                  "$ref": "268"
+                  "$ref": "223"
                 }
               },
               {
-                "$id": "272",
+                "$id": "227",
                 "label": "",
                 "localPosition": {
                   "x": 1435.5012,
                   "y": 789.1222
                 },
                 "owner": {
-                  "$ref": "268"
+                  "$ref": "223"
                 }
               }
             ]
           }
         },
         {
-          "$id": "273",
+          "$id": "228",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "274",
+            "$id": "229",
             "$values": []
           },
           "classType": "CablePart",
           "name": "Cable 18",
           "description": "",
           "points": {
-            "$id": "275",
+            "$id": "230",
             "$values": [
               {
-                "$id": "276",
+                "$id": "231",
                 "label": "",
                 "localPosition": {
                   "x": 1330.2946,
                   "y": 901.1092
                 },
                 "owner": {
-                  "$ref": "273"
+                  "$ref": "228"
                 }
               },
               {
-                "$id": "277",
+                "$id": "232",
                 "label": "",
                 "localPosition": {
                   "x": 1354.4274,
                   "y": 761.9295
                 },
                 "owner": {
-                  "$ref": "273"
+                  "$ref": "228"
                 }
               }
             ]
           }
         },
         {
-          "$id": "278",
+          "$id": "233",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "279",
+            "$id": "234",
             "$values": [
               {
                 "x": 1139.3467,
@@ -2337,39 +2181,39 @@
           "name": "Cable 19",
           "description": "",
           "points": {
-            "$id": "280",
+            "$id": "235",
             "$values": [
               {
-                "$id": "281",
+                "$id": "236",
                 "label": "",
                 "localPosition": {
                   "x": 1354.4274,
                   "y": 761.9295
                 },
                 "owner": {
-                  "$ref": "278"
+                  "$ref": "233"
                 }
               },
               {
-                "$id": "282",
+                "$id": "237",
                 "label": "",
                 "localPosition": {
                   "x": 1472.9781,
                   "y": 510.6822
                 },
                 "owner": {
-                  "$ref": "278"
+                  "$ref": "233"
                 }
               }
             ]
           }
         },
         {
-          "$id": "283",
+          "$id": "238",
           "$type": "cable",
           "color": "#ff6b6b",
           "bendPoints": {
-            "$id": "284",
+            "$id": "239",
             "$values": [
               {
                 "x": 1486.6492,
@@ -2392,39 +2236,39 @@
           "name": "Cable 20",
           "description": "",
           "points": {
-            "$id": "285",
+            "$id": "240",
             "$values": [
               {
-                "$id": "286",
+                "$id": "241",
                 "label": "",
                 "localPosition": {
                   "x": 1448.8453,
                   "y": 649.8619
                 },
                 "owner": {
-                  "$ref": "283"
+                  "$ref": "238"
                 }
               },
               {
-                "$id": "287",
+                "$id": "242",
                 "label": "",
                 "localPosition": {
                   "x": 1891.7246,
                   "y": 457.1289
                 },
                 "owner": {
-                  "$ref": "283"
+                  "$ref": "238"
                 }
               }
             ]
           }
         },
         {
-          "$id": "288",
+          "$id": "243",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "289",
+            "$id": "244",
             "$values": [
               {
                 "x": 1278.4156,
@@ -2442,39 +2286,39 @@
           "name": "Cable 20",
           "description": "",
           "points": {
-            "$id": "290",
+            "$id": "245",
             "$values": [
               {
-                "$id": "291",
+                "$id": "246",
                 "label": "",
                 "localPosition": {
                   "x": 1048.2024,
                   "y": 33.691223
                 },
                 "owner": {
-                  "$ref": "288"
+                  "$ref": "243"
                 }
               },
               {
-                "$id": "292",
+                "$id": "247",
                 "label": "",
                 "localPosition": {
                   "x": 2173.7256,
                   "y": 528.06274
                 },
                 "owner": {
-                  "$ref": "288"
+                  "$ref": "243"
                 }
               }
             ]
           }
         },
         {
-          "$id": "293",
+          "$id": "248",
           "$type": "cable",
           "color": "#000000",
           "bendPoints": {
-            "$id": "294",
+            "$id": "249",
             "$values": [
               {
                 "x": 1992.4965,
@@ -2487,55 +2331,59 @@
           "name": "Cable 21",
           "description": "",
           "points": {
-            "$id": "295",
+            "$id": "250",
             "$values": [
               {
-                "$id": "296",
+                "$id": "251",
                 "label": "",
                 "localPosition": {
                   "x": 1635.6392,
                   "y": 46.330017
                 },
                 "owner": {
-                  "$ref": "293"
+                  "$ref": "248"
                 }
               },
               {
-                "$id": "297",
+                "$id": "252",
                 "label": "",
                 "localPosition": {
                   "x": 2173.7256,
                   "y": 528.06274
                 },
                 "owner": {
-                  "$ref": "293"
+                  "$ref": "248"
                 }
               }
             ]
           }
         },
         {
-          "$id": "298",
+          "$id": "253",
           "$type": "circuitPart",
           "stateGroups": {
-            "$id": "299",
+            "$id": "254",
             "$values": [
               {
-                "$id": "300",
+                "$id": "255",
                 "label": "State",
                 "states": {
-                  "$id": "301",
+                  "$id": "256",
                   "$values": []
                 },
                 "activeState": null
               }
             ]
           },
+          "connectionPairs": {
+            "$id": "257",
+            "$values": []
+          },
           "id": "7c44cd2f-87bd-4754-93da-7fa12ca30b62",
           "width": 140,
           "height": 76,
           "tags": {
-            "$id": "302",
+            "$id": "258",
             "$values": [
               "logo",
               "custom",
@@ -2561,770 +2409,920 @@
           "name": "GWire created logo",
           "description": "Just pride logo of GWire. This is shine little diamond thing, that add to your scheme almighty umpf.",
           "points": {
-            "$id": "303",
+            "$id": "259",
             "$values": []
+          }
+        },
+        {
+          "$id": "260",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "261",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 22",
+          "description": "",
+          "points": {
+            "$id": "262",
+            "$values": [
+              {
+                "$id": "263",
+                "label": "",
+                "localPosition": {
+                  "x": 1481.9742,
+                  "y": 647.77594
+                },
+                "owner": {
+                  "$ref": "260"
+                }
+              },
+              {
+                "$id": "264",
+                "label": "",
+                "localPosition": {
+                  "x": 1472.9781,
+                  "y": 510.6822
+                },
+                "owner": {
+                  "$ref": "260"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "265",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "266",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 23",
+          "description": "",
+          "points": {
+            "$id": "267",
+            "$values": [
+              {
+                "$id": "268",
+                "label": "",
+                "localPosition": {
+                  "x": 1707.4008,
+                  "y": 745.9399
+                },
+                "owner": {
+                  "$ref": "265"
+                }
+              },
+              {
+                "$id": "269",
+                "label": "",
+                "localPosition": {
+                  "x": 1698.4047,
+                  "y": 608.8461
+                },
+                "owner": {
+                  "$ref": "265"
+                }
+              }
+            ]
           }
         }
       ]
     }
   },
   "connections": {
-    "$id": "304",
+    "$id": "270",
     "$values": [
+      {
+        "$id": "271",
+        "from": {
+          "$ref": "12"
+        },
+        "to": {
+          "$ref": "197"
+        }
+      },
+      {
+        "$id": "272",
+        "from": {
+          "$ref": "11"
+        },
+        "to": {
+          "$ref": "151"
+        }
+      },
+      {
+        "$id": "273",
+        "from": {
+          "$ref": "15"
+        },
+        "to": {
+          "$ref": "196"
+        }
+      },
+      {
+        "$id": "274",
+        "from": {
+          "$ref": "14"
+        },
+        "to": {
+          "$ref": "246"
+        }
+      },
+      {
+        "$id": "275",
+        "from": {
+          "$ref": "18"
+        },
+        "to": {
+          "$ref": "191"
+        }
+      },
+      {
+        "$id": "276",
+        "from": {
+          "$ref": "26"
+        },
+        "to": {
+          "$ref": "117"
+        }
+      },
+      {
+        "$id": "277",
+        "from": {
+          "$ref": "25"
+        },
+        "to": {
+          "$ref": "133"
+        }
+      },
+      {
+        "$id": "278",
+        "from": {
+          "$ref": "29"
+        },
+        "to": {
+          "$ref": "118"
+        }
+      },
+      {
+        "$id": "279",
+        "from": {
+          "$ref": "28"
+        },
+        "to": {
+          "$ref": "122"
+        }
+      },
+      {
+        "$id": "280",
+        "from": {
+          "$ref": "32"
+        },
+        "to": {
+          "$ref": "192"
+        }
+      },
+      {
+        "$id": "281",
+        "from": {
+          "$ref": "32"
+        },
+        "to": {
+          "$ref": "251"
+        }
+      },
+      {
+        "$id": "282",
+        "from": {
+          "$ref": "47"
+        },
+        "to": {
+          "$ref": "157"
+        }
+      },
+      {
+        "$id": "283",
+        "from": {
+          "$ref": "41"
+        },
+        "to": {
+          "$ref": "127"
+        }
+      },
+      {
+        "$id": "284",
+        "from": {
+          "$ref": "42"
+        },
+        "to": {
+          "$ref": "242"
+        }
+      },
+      {
+        "$id": "285",
+        "from": {
+          "$ref": "62"
+        },
+        "to": {
+          "$ref": "128"
+        }
+      },
+      {
+        "$id": "286",
+        "from": {
+          "$ref": "63"
+        },
+        "to": {
+          "$ref": "123"
+        }
+      },
+      {
+        "$id": "287",
+        "from": {
+          "$ref": "63"
+        },
+        "to": {
+          "$ref": "187"
+        }
+      },
+      {
+        "$id": "288",
+        "from": {
+          "$ref": "63"
+        },
+        "to": {
+          "$ref": "247"
+        }
+      },
+      {
+        "$id": "289",
+        "from": {
+          "$ref": "63"
+        },
+        "to": {
+          "$ref": "252"
+        }
+      },
+      {
+        "$id": "290",
+        "from": {
+          "$ref": "72"
+        },
+        "to": {
+          "$ref": "132"
+        }
+      },
+      {
+        "$id": "291",
+        "from": {
+          "$ref": "73"
+        },
+        "to": {
+          "$ref": "222"
+        }
+      },
+      {
+        "$id": "292",
+        "from": {
+          "$ref": "73"
+        },
+        "to": {
+          "$ref": "241"
+        }
+      },
+      {
+        "$id": "293",
+        "from": {
+          "$ref": "74"
+        },
+        "to": {
+          "$ref": "263"
+        }
+      },
+      {
+        "$id": "294",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "237"
+        }
+      },
+      {
+        "$id": "295",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "264"
+        }
+      },
+      {
+        "$id": "296",
+        "from": {
+          "$ref": "84"
+        },
+        "to": {
+          "$ref": "152"
+        }
+      },
+      {
+        "$id": "297",
+        "from": {
+          "$ref": "85"
+        },
+        "to": {
+          "$ref": "156"
+        }
+      },
+      {
+        "$id": "298",
+        "from": {
+          "$ref": "85"
+        },
+        "to": {
+          "$ref": "171"
+        }
+      },
+      {
+        "$id": "299",
+        "from": {
+          "$ref": "86"
+        },
+        "to": {
+          "$ref": "268"
+        }
+      },
+      {
+        "$id": "300",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "186"
+        }
+      },
+      {
+        "$id": "301",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "212"
+        }
+      },
+      {
+        "$id": "302",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "269"
+        }
+      },
+      {
+        "$id": "303",
+        "from": {
+          "$ref": "97"
+        },
+        "to": {
+          "$ref": "231"
+        }
+      },
+      {
+        "$id": "304",
+        "from": {
+          "$ref": "98"
+        },
+        "to": {
+          "$ref": "226"
+        }
+      },
       {
         "$id": "305",
         "from": {
-          "$ref": "13"
+          "$ref": "101"
         },
         "to": {
-          "$ref": "240"
+          "$ref": "216"
         }
       },
       {
         "$id": "306",
         "from": {
-          "$ref": "14"
+          "$ref": "101"
         },
         "to": {
-          "$ref": "192"
+          "$ref": "232"
         }
       },
       {
         "$id": "307",
         "from": {
-          "$ref": "18"
+          "$ref": "101"
         },
         "to": {
-          "$ref": "239"
+          "$ref": "236"
         }
       },
       {
         "$id": "308",
         "from": {
-          "$ref": "17"
+          "$ref": "109"
         },
         "to": {
-          "$ref": "291"
+          "$ref": "181"
         }
       },
       {
         "$id": "309",
         "from": {
-          "$ref": "21"
+          "$ref": "110"
         },
         "to": {
-          "$ref": "234"
+          "$ref": "177"
         }
       },
       {
         "$id": "310",
         "from": {
-          "$ref": "30"
+          "$ref": "113"
         },
         "to": {
-          "$ref": "160"
+          "$ref": "182"
         }
       },
       {
         "$id": "311",
         "from": {
-          "$ref": "31"
+          "$ref": "113"
         },
         "to": {
-          "$ref": "176"
+          "$ref": "211"
         }
       },
       {
         "$id": "312",
         "from": {
-          "$ref": "35"
+          "$ref": "113"
         },
         "to": {
-          "$ref": "161"
+          "$ref": "217"
         }
       },
       {
         "$id": "313",
         "from": {
-          "$ref": "34"
+          "$ref": "117"
         },
         "to": {
-          "$ref": "165"
+          "$ref": "26"
         }
       },
       {
         "$id": "314",
         "from": {
-          "$ref": "38"
+          "$ref": "118"
         },
         "to": {
-          "$ref": "235"
+          "$ref": "29"
         }
       },
       {
         "$id": "315",
         "from": {
-          "$ref": "38"
+          "$ref": "122"
         },
         "to": {
-          "$ref": "296"
+          "$ref": "28"
         }
       },
       {
         "$id": "316",
         "from": {
-          "$ref": "53"
+          "$ref": "123"
         },
         "to": {
-          "$ref": "198"
+          "$ref": "63"
         }
       },
       {
         "$id": "317",
         "from": {
-          "$ref": "47"
+          "$ref": "127"
         },
         "to": {
-          "$ref": "170"
+          "$ref": "41"
         }
       },
       {
         "$id": "318",
         "from": {
-          "$ref": "48"
+          "$ref": "128"
         },
         "to": {
-          "$ref": "287"
+          "$ref": "62"
         }
       },
       {
         "$id": "319",
         "from": {
-          "$ref": "67"
+          "$ref": "132"
         },
         "to": {
-          "$ref": "171"
+          "$ref": "72"
         }
       },
       {
         "$id": "320",
         "from": {
-          "$ref": "68"
+          "$ref": "133"
         },
         "to": {
-          "$ref": "166"
+          "$ref": "25"
         }
       },
       {
         "$id": "321",
         "from": {
-          "$ref": "68"
+          "$ref": "151"
         },
         "to": {
-          "$ref": "230"
+          "$ref": "11"
         }
       },
       {
         "$id": "322",
         "from": {
-          "$ref": "68"
+          "$ref": "152"
         },
         "to": {
-          "$ref": "292"
+          "$ref": "84"
         }
       },
       {
         "$id": "323",
         "from": {
-          "$ref": "68"
+          "$ref": "156"
         },
         "to": {
-          "$ref": "297"
+          "$ref": "85"
         }
       },
       {
         "$id": "324",
         "from": {
-          "$ref": "77"
-        },
-        "to": {
-          "$ref": "175"
-        }
-      },
-      {
-        "$id": "325",
-        "from": {
-          "$ref": "78"
-        },
-        "to": {
-          "$ref": "267"
-        }
-      },
-      {
-        "$id": "326",
-        "from": {
-          "$ref": "78"
-        },
-        "to": {
-          "$ref": "286"
-        }
-      },
-      {
-        "$id": "327",
-        "from": {
-          "$ref": "90"
-        },
-        "to": {
-          "$ref": "282"
-        }
-      },
-      {
-        "$id": "328",
-        "from": {
-          "$ref": "99"
-        },
-        "to": {
-          "$ref": "193"
-        }
-      },
-      {
-        "$id": "329",
-        "from": {
-          "$ref": "100"
-        },
-        "to": {
-          "$ref": "197"
-        }
-      },
-      {
-        "$id": "330",
-        "from": {
-          "$ref": "100"
-        },
-        "to": {
-          "$ref": "214"
-        }
-      },
-      {
-        "$id": "331",
-        "from": {
-          "$ref": "112"
-        },
-        "to": {
-          "$ref": "229"
-        }
-      },
-      {
-        "$id": "332",
-        "from": {
-          "$ref": "112"
-        },
-        "to": {
-          "$ref": "257"
-        }
-      },
-      {
-        "$id": "333",
-        "from": {
-          "$ref": "122"
-        },
-        "to": {
-          "$ref": "276"
-        }
-      },
-      {
-        "$id": "334",
-        "from": {
-          "$ref": "127"
-        },
-        "to": {
-          "$ref": "271"
-        }
-      },
-      {
-        "$id": "335",
-        "from": {
-          "$ref": "134"
-        },
-        "to": {
-          "$ref": "261"
-        }
-      },
-      {
-        "$id": "336",
-        "from": {
-          "$ref": "134"
-        },
-        "to": {
-          "$ref": "277"
-        }
-      },
-      {
-        "$id": "337",
-        "from": {
-          "$ref": "134"
-        },
-        "to": {
-          "$ref": "281"
-        }
-      },
-      {
-        "$id": "338",
-        "from": {
-          "$ref": "144"
-        },
-        "to": {
-          "$ref": "224"
-        }
-      },
-      {
-        "$id": "339",
-        "from": {
-          "$ref": "149"
-        },
-        "to": {
-          "$ref": "220"
-        }
-      },
-      {
-        "$id": "340",
-        "from": {
-          "$ref": "156"
-        },
-        "to": {
-          "$ref": "225"
-        }
-      },
-      {
-        "$id": "341",
-        "from": {
-          "$ref": "156"
-        },
-        "to": {
-          "$ref": "256"
-        }
-      },
-      {
-        "$id": "342",
-        "from": {
-          "$ref": "156"
-        },
-        "to": {
-          "$ref": "262"
-        }
-      },
-      {
-        "$id": "343",
-        "from": {
-          "$ref": "160"
-        },
-        "to": {
-          "$ref": "30"
-        }
-      },
-      {
-        "$id": "344",
-        "from": {
-          "$ref": "161"
-        },
-        "to": {
-          "$ref": "35"
-        }
-      },
-      {
-        "$id": "345",
-        "from": {
-          "$ref": "165"
-        },
-        "to": {
-          "$ref": "34"
-        }
-      },
-      {
-        "$id": "346",
-        "from": {
-          "$ref": "166"
-        },
-        "to": {
-          "$ref": "68"
-        }
-      },
-      {
-        "$id": "347",
-        "from": {
-          "$ref": "170"
+          "$ref": "157"
         },
         "to": {
           "$ref": "47"
         }
       },
       {
-        "$id": "348",
+        "$id": "325",
+        "from": {
+          "$ref": "164"
+        },
+        "to": {
+          "$ref": "176"
+        }
+      },
+      {
+        "$id": "326",
+        "from": {
+          "$ref": "165"
+        },
+        "to": {
+          "$ref": "172"
+        }
+      },
+      {
+        "$id": "327",
         "from": {
           "$ref": "171"
         },
         "to": {
-          "$ref": "67"
+          "$ref": "85"
+        }
+      },
+      {
+        "$id": "328",
+        "from": {
+          "$ref": "172"
+        },
+        "to": {
+          "$ref": "165"
+        }
+      },
+      {
+        "$id": "329",
+        "from": {
+          "$ref": "176"
+        },
+        "to": {
+          "$ref": "164"
+        }
+      },
+      {
+        "$id": "330",
+        "from": {
+          "$ref": "177"
+        },
+        "to": {
+          "$ref": "110"
+        }
+      },
+      {
+        "$id": "331",
+        "from": {
+          "$ref": "181"
+        },
+        "to": {
+          "$ref": "109"
+        }
+      },
+      {
+        "$id": "332",
+        "from": {
+          "$ref": "182"
+        },
+        "to": {
+          "$ref": "113"
+        }
+      },
+      {
+        "$id": "333",
+        "from": {
+          "$ref": "186"
+        },
+        "to": {
+          "$ref": "89"
+        }
+      },
+      {
+        "$id": "334",
+        "from": {
+          "$ref": "187"
+        },
+        "to": {
+          "$ref": "63"
+        }
+      },
+      {
+        "$id": "335",
+        "from": {
+          "$ref": "191"
+        },
+        "to": {
+          "$ref": "18"
+        }
+      },
+      {
+        "$id": "336",
+        "from": {
+          "$ref": "192"
+        },
+        "to": {
+          "$ref": "32"
+        }
+      },
+      {
+        "$id": "337",
+        "from": {
+          "$ref": "196"
+        },
+        "to": {
+          "$ref": "15"
+        }
+      },
+      {
+        "$id": "338",
+        "from": {
+          "$ref": "197"
+        },
+        "to": {
+          "$ref": "12"
+        }
+      },
+      {
+        "$id": "339",
+        "from": {
+          "$ref": "204"
+        },
+        "to": {
+          "$ref": "227"
+        }
+      },
+      {
+        "$id": "340",
+        "from": {
+          "$ref": "205"
+        },
+        "to": {
+          "$ref": "221"
+        }
+      },
+      {
+        "$id": "341",
+        "from": {
+          "$ref": "211"
+        },
+        "to": {
+          "$ref": "113"
+        }
+      },
+      {
+        "$id": "342",
+        "from": {
+          "$ref": "212"
+        },
+        "to": {
+          "$ref": "89"
+        }
+      },
+      {
+        "$id": "343",
+        "from": {
+          "$ref": "216"
+        },
+        "to": {
+          "$ref": "101"
+        }
+      },
+      {
+        "$id": "344",
+        "from": {
+          "$ref": "217"
+        },
+        "to": {
+          "$ref": "113"
+        }
+      },
+      {
+        "$id": "345",
+        "from": {
+          "$ref": "221"
+        },
+        "to": {
+          "$ref": "205"
+        }
+      },
+      {
+        "$id": "346",
+        "from": {
+          "$ref": "222"
+        },
+        "to": {
+          "$ref": "73"
+        }
+      },
+      {
+        "$id": "347",
+        "from": {
+          "$ref": "226"
+        },
+        "to": {
+          "$ref": "98"
+        }
+      },
+      {
+        "$id": "348",
+        "from": {
+          "$ref": "227"
+        },
+        "to": {
+          "$ref": "204"
         }
       },
       {
         "$id": "349",
         "from": {
-          "$ref": "175"
+          "$ref": "231"
+        },
+        "to": {
+          "$ref": "97"
+        }
+      },
+      {
+        "$id": "350",
+        "from": {
+          "$ref": "232"
+        },
+        "to": {
+          "$ref": "101"
+        }
+      },
+      {
+        "$id": "351",
+        "from": {
+          "$ref": "236"
+        },
+        "to": {
+          "$ref": "101"
+        }
+      },
+      {
+        "$id": "352",
+        "from": {
+          "$ref": "237"
         },
         "to": {
           "$ref": "77"
         }
       },
       {
-        "$id": "350",
+        "$id": "353",
         "from": {
-          "$ref": "176"
+          "$ref": "241"
         },
         "to": {
-          "$ref": "31"
+          "$ref": "73"
         }
       },
       {
-        "$id": "351",
+        "$id": "354",
         "from": {
-          "$ref": "192"
+          "$ref": "242"
+        },
+        "to": {
+          "$ref": "42"
+        }
+      },
+      {
+        "$id": "355",
+        "from": {
+          "$ref": "246"
         },
         "to": {
           "$ref": "14"
         }
       },
       {
-        "$id": "352",
-        "from": {
-          "$ref": "193"
-        },
-        "to": {
-          "$ref": "99"
-        }
-      },
-      {
-        "$id": "353",
-        "from": {
-          "$ref": "197"
-        },
-        "to": {
-          "$ref": "100"
-        }
-      },
-      {
-        "$id": "354",
-        "from": {
-          "$ref": "198"
-        },
-        "to": {
-          "$ref": "53"
-        }
-      },
-      {
-        "$id": "355",
-        "from": {
-          "$ref": "208"
-        },
-        "to": {
-          "$ref": "219"
-        }
-      },
-      {
         "$id": "356",
         "from": {
-          "$ref": "207"
+          "$ref": "247"
         },
         "to": {
-          "$ref": "215"
+          "$ref": "63"
         }
       },
       {
         "$id": "357",
         "from": {
-          "$ref": "214"
+          "$ref": "251"
         },
         "to": {
-          "$ref": "100"
+          "$ref": "32"
         }
       },
       {
         "$id": "358",
         "from": {
-          "$ref": "215"
+          "$ref": "252"
         },
         "to": {
-          "$ref": "207"
+          "$ref": "63"
         }
       },
       {
         "$id": "359",
         "from": {
-          "$ref": "219"
+          "$ref": "263"
         },
         "to": {
-          "$ref": "208"
+          "$ref": "74"
         }
       },
       {
         "$id": "360",
         "from": {
-          "$ref": "220"
+          "$ref": "264"
         },
         "to": {
-          "$ref": "149"
+          "$ref": "77"
         }
       },
       {
         "$id": "361",
         "from": {
-          "$ref": "224"
+          "$ref": "268"
         },
         "to": {
-          "$ref": "144"
+          "$ref": "86"
         }
       },
       {
         "$id": "362",
         "from": {
-          "$ref": "225"
+          "$ref": "269"
         },
         "to": {
-          "$ref": "156"
-        }
-      },
-      {
-        "$id": "363",
-        "from": {
-          "$ref": "229"
-        },
-        "to": {
-          "$ref": "112"
-        }
-      },
-      {
-        "$id": "364",
-        "from": {
-          "$ref": "230"
-        },
-        "to": {
-          "$ref": "68"
-        }
-      },
-      {
-        "$id": "365",
-        "from": {
-          "$ref": "234"
-        },
-        "to": {
-          "$ref": "21"
-        }
-      },
-      {
-        "$id": "366",
-        "from": {
-          "$ref": "235"
-        },
-        "to": {
-          "$ref": "38"
-        }
-      },
-      {
-        "$id": "367",
-        "from": {
-          "$ref": "239"
-        },
-        "to": {
-          "$ref": "18"
-        }
-      },
-      {
-        "$id": "368",
-        "from": {
-          "$ref": "240"
-        },
-        "to": {
-          "$ref": "13"
-        }
-      },
-      {
-        "$id": "369",
-        "from": {
-          "$ref": "250"
-        },
-        "to": {
-          "$ref": "272"
-        }
-      },
-      {
-        "$id": "370",
-        "from": {
-          "$ref": "249"
-        },
-        "to": {
-          "$ref": "266"
-        }
-      },
-      {
-        "$id": "371",
-        "from": {
-          "$ref": "256"
-        },
-        "to": {
-          "$ref": "156"
-        }
-      },
-      {
-        "$id": "372",
-        "from": {
-          "$ref": "257"
-        },
-        "to": {
-          "$ref": "112"
-        }
-      },
-      {
-        "$id": "373",
-        "from": {
-          "$ref": "261"
-        },
-        "to": {
-          "$ref": "134"
-        }
-      },
-      {
-        "$id": "374",
-        "from": {
-          "$ref": "262"
-        },
-        "to": {
-          "$ref": "156"
-        }
-      },
-      {
-        "$id": "375",
-        "from": {
-          "$ref": "266"
-        },
-        "to": {
-          "$ref": "249"
-        }
-      },
-      {
-        "$id": "376",
-        "from": {
-          "$ref": "267"
-        },
-        "to": {
-          "$ref": "78"
-        }
-      },
-      {
-        "$id": "377",
-        "from": {
-          "$ref": "271"
-        },
-        "to": {
-          "$ref": "127"
-        }
-      },
-      {
-        "$id": "378",
-        "from": {
-          "$ref": "272"
-        },
-        "to": {
-          "$ref": "250"
-        }
-      },
-      {
-        "$id": "379",
-        "from": {
-          "$ref": "276"
-        },
-        "to": {
-          "$ref": "122"
-        }
-      },
-      {
-        "$id": "380",
-        "from": {
-          "$ref": "277"
-        },
-        "to": {
-          "$ref": "134"
-        }
-      },
-      {
-        "$id": "381",
-        "from": {
-          "$ref": "281"
-        },
-        "to": {
-          "$ref": "134"
-        }
-      },
-      {
-        "$id": "382",
-        "from": {
-          "$ref": "282"
-        },
-        "to": {
-          "$ref": "90"
-        }
-      },
-      {
-        "$id": "383",
-        "from": {
-          "$ref": "286"
-        },
-        "to": {
-          "$ref": "78"
-        }
-      },
-      {
-        "$id": "384",
-        "from": {
-          "$ref": "287"
-        },
-        "to": {
-          "$ref": "48"
-        }
-      },
-      {
-        "$id": "385",
-        "from": {
-          "$ref": "291"
-        },
-        "to": {
-          "$ref": "17"
-        }
-      },
-      {
-        "$id": "386",
-        "from": {
-          "$ref": "292"
-        },
-        "to": {
-          "$ref": "68"
-        }
-      },
-      {
-        "$id": "387",
-        "from": {
-          "$ref": "296"
-        },
-        "to": {
-          "$ref": "38"
-        }
-      },
-      {
-        "$id": "388",
-        "from": {
-          "$ref": "297"
-        },
-        "to": {
-          "$ref": "68"
+          "$ref": "89"
         }
       }
     ]
