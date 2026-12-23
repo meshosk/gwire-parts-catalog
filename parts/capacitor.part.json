@@ -50,7 +50,7 @@
             "$values": []
           }
         },
-        "capacitance": 2.2E-08,
+        "capacitance": 2.2e-08,
         "name": "Capacitor",
         "showValue": true,
         "valuePosition": {
@@ -69,7 +69,7 @@
       "capacitor"
     ]
   },
-  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022320\u0022 height=\u0022320\u0022 viewBox=\u00220 0 320 320\u0022 role=\u0022img\u0022 aria-labelledby=\u0022cap-title cap-description\u0022\u003E\n  \u003Ctitle id=\u0022cap-title\u0022\u003EOran\u017Eov\u00FD diskov\u00FD kondenz\u00E1tor bez potla\u010De\u003C/title\u003E\n  \u003Cdesc id=\u0022cap-description\u0022\u003E\u0160tylizovan\u00E1 s\u00FA\u010Diastka pre gitarov\u00E9 sch\u00E9my zapojenia pod\u013Ea dodanej fotografie. Telo bez potla\u010De a bez vidite\u013En\u00FDch textov, pripraven\u00E9 na doplnenie hodnoty. Prieh\u013Eadn\u00E9 pozadie. Body pripojenia: (112, 292), (208, 292).\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022cap-body\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.75\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#e58f53\u0022/\u003E\u003Cstop offset=\u00220.55\u0022 stop-color=\u0022#d47a40\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#b86635\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022cap-wire\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\n      \u003Cstop stop-color=\u0022#92999d\u0022/\u003E\u003Cstop offset=\u00220.42\u0022 stop-color=\u0022#f1f3f2\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#9ca3a7\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg\u003E\u003Cpath id=\u0022terminal-1\u0022 d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\n\u003Cpath id=\u0022terminal-2\u0022 d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003C/g\u003E\n  \u003Cg stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath d=\u0022M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z\u0022 fill=\u0022url(#cap-body)\u0022 stroke=\u0022#a65d32\u0022 stroke-width=\u00222.4\u0022/\u003E\n    \u003Cpath d=\u0022M77 92 Q89 43 146 36\u0022 fill=\u0022none\u0022 stroke=\u0022#f3b98e\u0022 stroke-opacity=\u00220.65\u0022 stroke-width=\u00223\u0022/\u003E\n\u003C/g\u003E\n\u003C/svg\u003E\n",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"320\" viewBox=\"0 0 320 320\" role=\"img\" aria-labelledby=\"cap-title cap-description\">\n  <title id=\"cap-title\">Oranžový diskový kondenzátor bez potlače</title>\n  <desc id=\"cap-description\">Štylizovaná súčiastka pre gitarové schémy zapojenia podľa dodanej fotografie. Telo bez potlače a bez viditeľných textov, pripravené na doplnenie hodnoty. Priehľadné pozadie. Body pripojenia: (112, 292), (208, 292).</desc>\n  <defs>\n    <linearGradient id=\"cap-body\" x1=\"0\" y1=\"0\" x2=\"0.75\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#e58f53\"/><stop offset=\"0.55\" stop-color=\"#d47a40\"/><stop offset=\"1\" stop-color=\"#b86635\"/>\n    </linearGradient>\n    <linearGradient id=\"cap-wire\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n      <stop stop-color=\"#92999d\"/><stop offset=\"0.42\" stop-color=\"#f1f3f2\"/><stop offset=\"1\" stop-color=\"#9ca3a7\"/>\n    </linearGradient>\n  </defs>\n  <g><path id=\"terminal-1\" d=\"M112 198 V292\" fill=\"none\" stroke=\"#5c6266\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M112 198 V292\" fill=\"none\" stroke=\"url(#cap-wire)\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<path id=\"terminal-2\" d=\"M208 198 V292\" fill=\"none\" stroke=\"#5c6266\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M208 198 V292\" fill=\"none\" stroke=\"url(#cap-wire)\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n  <g stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z\" fill=\"url(#cap-body)\" stroke=\"#a65d32\" stroke-width=\"2.4\"/>\n    <path d=\"M77 92 Q89 43 146 36\" fill=\"none\" stroke=\"#f3b98e\" stroke-opacity=\"0.65\" stroke-width=\"3\"/>\n</g>\n</svg>\n",
   "customTextValue": null,
   "valuePosition": {
     "x": 46.242188,
@@ -86,7 +86,7 @@
   },
   "classType": "CircuitPart",
   "name": "Capacitor",
-  "description": "",
+  "description": "Capacitor with custom value, that can be changed in scheme editor,",
   "points": {
     "$id": "12",
     "$values": [
