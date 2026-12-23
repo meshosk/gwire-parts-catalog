@@ -146,5 +146,19 @@
       "gilmour",
       "mod"
     ]
+  },
+  {
+    "file": "sss-strat-o-tele-with-push-pull--2-tone--1-volume.scheme.json",
+    "name": "SSS Strat-O-Tele with push-pull, 2 tone, 1 volume",
+    "description": "Simple Strat-O-Tele from the GuitarNuts2 forum: a Stratocaster with a 5-way super switch that can also play neck + bridge in parallel, like a Telecaster. Pull the tone 2 knob to change position 3.\n\nPosition 1: bridge, tone 2. Position 2: bridge + middle, no tone. Position 3: middle, tone 2; pulled: neck + bridge, tone 2. Position 4: middle + neck, no tone. Position 5: neck, tone 1.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "stratocaster",
+      "telecaster",
+      "mod",
+      "push pull pot"
+    ]
   }
 ]

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 264 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <defs>
+        <linearGradient id="zinc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:rgb(222,214,170);stop-opacity:1"/><stop offset="0.35" style="stop-color:rgb(186,178,132);stop-opacity:1"/><stop offset="0.65" style="stop-color:rgb(214,208,170);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(160,152,110);stop-opacity:1"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:rgb(128,130,128);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(214,216,212);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(136,138,136);stop-opacity:1"/></linearGradient>
+        <linearGradient id="rod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:rgb(132,136,138);stop-opacity:1"/><stop offset="0.4" style="stop-color:rgb(232,234,234);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(120,124,126);stop-opacity:1"/></linearGradient>
+        <linearGradient id="lug" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:rgb(226,228,226);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(196,199,200);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(164,168,170);stop-opacity:1"/></linearGradient>
+        <linearGradient id="wafer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:rgb(206,146,98);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(172,108,66);stop-opacity:1"/></linearGradient>
+    </defs>
+    <g id="mounting-plate">
+        <rect x="186" y="6" width="66" height="488" rx="4" style="fill:url(#zinc);stroke:rgb(48,50,56);stroke-width:2.4px;"/>
+        <circle cx="219" cy="28" r="9" style="fill:white;stroke:rgb(48,50,56);stroke-width:2px;"/>
+        <circle cx="219" cy="472" r="9" style="fill:white;stroke:rgb(48,50,56);stroke-width:2px;"/>
+        <rect x="211" y="112" width="16" height="276" rx="3" style="fill:rgb(58,54,42);stroke:rgb(48,50,56);stroke-width:1.8px;"/>
+        <path d="M212,150C204,190 204,310 212,350L226,350C234,310 234,190 226,150Z" style="fill:url(#steel);stroke:rgb(48,50,56);stroke-width:1.8px;stroke-linejoin:round;"/>
+        <rect x="208" y="232" width="22" height="36" rx="3" style="fill:rgb(206,208,204);stroke:rgb(48,50,56);stroke-width:1.8px;"/>
+    </g>
+    <rect x="56" y="76.5" width="122" height="11" rx="2" style="fill:url(#rod);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+    <rect x="56" y="412.5" width="122" height="11" rx="2" style="fill:url(#rod);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+    <rect x="54" y="239" width="154" height="22" rx="3" style="fill:url(#rod);stroke:rgb(48,50,56);stroke-width:1.8px;"/>
+    <path d="M172,48L180,48L196,30L196,470L180,452L172,452Z" style="fill:url(#zinc);stroke:rgb(48,50,56);stroke-width:2px;stroke-linejoin:round;"/>
+    <rect x="166" y="234" width="8" height="32" rx="2" style="fill:rgb(196,198,192);stroke:rgb(48,50,56);stroke-width:1.8px;"/>
+    <g id="wafer-CD">
+        <g id="lug-C" transform="translate(82,60)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-C1" transform="translate(82,104)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-C2" transform="translate(82,134)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-C3" transform="translate(82,164)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-C4" transform="translate(82,194)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-C5" transform="translate(82,224)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D1" transform="translate(82,276)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D2" transform="translate(82,306)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D3" transform="translate(82,336)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D4" transform="translate(82,366)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D5" transform="translate(82,396)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-D" transform="translate(82,440)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <rect x="144" y="40" width="17" height="420" rx="6" style="fill:url(#wafer);stroke:rgb(48,50,56);stroke-width:2.2px;"/>
+        <path d="M148.5,50L148.5,450" style="fill:none;stroke:rgb(226,170,124);stroke-width:1.6px;stroke-linecap:round;"/>
+        <rect x="140" y="55" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="99" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="129" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="159" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="189" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="219" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="271" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="301" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="331" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="361" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="391" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="140" y="435" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+    </g>
+    <g id="wafer-AB">
+        <g id="lug-A" transform="translate(0,60)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-A1" transform="translate(0,104)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-A2" transform="translate(0,134)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-A3" transform="translate(0,164)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-A4" transform="translate(0,194)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-A5" transform="translate(0,224)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B1" transform="translate(0,276)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B2" transform="translate(0,306)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B3" transform="translate(0,336)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B4" transform="translate(0,366)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B5" transform="translate(0,396)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <g id="lug-B" transform="translate(0,440)">
+            <path d="M64,-7L27,-7L27,-10L18,-10L18,10L27,10L27,7L64,7ZM54,-3L54,3L31,3L31,-3Z" style="fill:url(#lug);stroke:rgb(48,50,56);stroke-width:1.6px;stroke-linejoin:round;"/>
+        </g>
+        <rect x="62" y="40" width="17" height="420" rx="6" style="fill:url(#wafer);stroke:rgb(48,50,56);stroke-width:2.2px;"/>
+        <path d="M66.5,50L66.5,450" style="fill:none;stroke:rgb(226,170,124);stroke-width:1.6px;stroke-linecap:round;"/>
+        <rect x="58" y="55" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="99" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="129" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="159" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="189" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="219" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="271" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="301" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="331" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="361" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="391" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+        <rect x="58" y="435" width="8" height="10" rx="1.5" style="fill:rgb(214,184,112);stroke:rgb(100,72,46);stroke-width:1.2px;"/>
+    </g>
+    <g opacity="0">
+        <circle id="pin-A" cx="42.5" cy="60" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A1" cx="42.5" cy="104" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A2" cx="42.5" cy="134" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A3" cx="42.5" cy="164" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A4" cx="42.5" cy="194" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A5" cx="42.5" cy="224" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B" cx="42.5" cy="440" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B1" cx="42.5" cy="276" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B2" cx="42.5" cy="306" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B3" cx="42.5" cy="336" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B4" cx="42.5" cy="366" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B5" cx="42.5" cy="396" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C" cx="124.5" cy="60" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C1" cx="124.5" cy="104" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C2" cx="124.5" cy="134" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C3" cx="124.5" cy="164" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C4" cx="124.5" cy="194" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-C5" cx="124.5" cy="224" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D" cx="124.5" cy="440" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D1" cx="124.5" cy="276" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D2" cx="124.5" cy="306" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D3" cx="124.5" cy="336" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D4" cx="124.5" cy="366" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-D5" cx="124.5" cy="396" r="6.5" style="fill:rgb(24,7,213);"/>
+    </g>
+</svg>
