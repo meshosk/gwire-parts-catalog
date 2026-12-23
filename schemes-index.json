@@ -11,6 +11,18 @@
     ]
   },
   {
+    "file": "sss-5-way-switch-scheme-1-tone--1-volume.scheme.json",
+    "name": "SSS 5-way switch scheme 1 tone, 1 volume",
+    "description": "This is common 5 switch scheme with one volume pot and one tone pot.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "classic",
+      "stratocaster"
+    ]
+  },
+  {
     "file": "sss-5-way-switch-scheme-2-tone--1-volume.scheme.json",
     "name": "SSS 5-way switch scheme 2 tone, 1 volume",
     "description": "This is common 5 switch scheme with one volume pot, bridge/middle pickup tone and neck pickup tone.",
@@ -19,7 +31,8 @@
       "single coil",
       "5 way",
       "classic",
-      "stratocaster"
+      "stratocaster",
+      "fender"
     ]
   },
   {
