@@ -11,6 +11,20 @@
     ]
   },
   {
+    "file": "ss-telecaster-classic-wiring--1-tone--1-volume.scheme.json",
+    "name": "SS Telecaster classic wiring, 1 tone, 1 volume",
+    "description": "Standard Telecaster wiring: two single coils, a 3-way blade switch, a master volume and a master tone.\n\nPosition 1: bridge. Position 2: bridge + neck in parallel. Position 3: neck.",
+    "tags": [
+      "telecaster",
+      "single coil",
+      "3 way",
+      "classic",
+      "standard",
+      "fender",
+      "parallel"
+    ]
+  },
+  {
     "file": "sss-5-way-switch-scheme-1-tone--1-volume.scheme.json",
     "name": "SSS 5-way switch scheme 1 tone, 1 volume",
     "description": "This is common 5 switch scheme with one volume pot and one tone pot.",
