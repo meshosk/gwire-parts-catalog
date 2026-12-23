@@ -11,6 +11,34 @@
     ]
   },
   {
+    "file": "hss-5-way-switch--2-tone--1-volume.scheme.json",
+    "name": "HSS 5-way switch, 2 tone, 1 volume",
+    "description": "Stratocaster with a bridge humbucker and two single coils, one volume, a neck tone, and a bridge/middle tone.\n\nPosition 1: bridge. Position 2: bridge + middle. Position 3: middle. Position 4: middle + neck. Position 5: neck.",
+    "tags": [
+      "hss",
+      "single coil",
+      "humbucker",
+      "5 way",
+      "stratocaster",
+      "fender"
+    ]
+  },
+  {
+    "file": "hss-5-way-switch--coil-split--2-tone--1-volume.scheme.json",
+    "name": "HSS 5-way switch, coil split, 2 tone, 1 volume",
+    "description": "Stratocaster with a bridge humbucker and two single coils, one volume, a neck tone, and a bridge/middle tone. Pull the bridge/middle tone knob to split the humbucker into a single coil.\n\nPosition 1: bridge. Position 2: bridge + middle. Position 3: middle. Position 4: middle + neck. Position 5: neck.",
+    "tags": [
+      "hss",
+      "single coil",
+      "humbucker",
+      "5 way",
+      "stratocaster",
+      "fender",
+      "push pull pot",
+      "coil split"
+    ]
+  },
+  {
     "file": "ss-broadcaster-blend-wiring--1-volume--1-blend.scheme.json",
     "name": "SS Broadcaster blend wiring, 1 volume, 1 blend",
     "description": "The original Broadcaster / Nocaster circuit from 1950-1951: two single coils, a 3-way switch, a master volume and a blend pot instead of a tone control.\n\nPosition 1: bridge, the blend pot adds the neck pickup. Position 2: neck. Position 3: neck with a dark, bassy preset tone (0.05 µF capacitor to ground).\n\nOriginal values: pots 250 kΩ, resistor 15 kΩ, capacitor 0.05 µF.",

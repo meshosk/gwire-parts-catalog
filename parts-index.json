@@ -10,6 +10,7 @@
   "on_off-switch-3-pins.part.json",
   "on_off-switch-6-pins.part.json",
   "potentiometer.part.json",
+  "push-pull-potentiometer.part.json",
   "resistor.part.json",
   "singlecoil-noiseless-pickup.part.json",
   "singlecoil-pickup-tele-bridge.part.json",

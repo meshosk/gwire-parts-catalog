@@ -105,7 +105,7 @@
   },
   "classType": "CircuitPart",
   "name": "Potentiometer",
-  "description": "",
+  "description": "Rotary potentiometer used as a volume or tone control. Left and right are the ends of the resistive track, Out is the wiper, and Ground is the metal casing. At position 100 the wiper is at the left pin. Volume: signal to left, output from Out, right to ground. Tone: signal to Out, right through a capacitor to ground. Typical values: 250 k\u03A9 for single coils, 500 k\u03A9 for humbuckers.",
   "points": {
     "$id": "14",
     "$values": [
