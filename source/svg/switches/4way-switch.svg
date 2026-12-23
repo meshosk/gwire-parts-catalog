@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 180 422" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g transform="matrix(0,1,1,-0,-16.543152,-14.30927)">
+        <path d="M31,84L409,84C417,84 421,88 421,96L421,114C421,122 417,126 409,126L31,126C23,126 19,122 19,114L19,96C19,88 23,84 31,84ZM47,105C47,101.16 43.84,98 40,98C36.16,98 33,101.16 33,105C33,108.84 36.16,112 40,112C43.84,112 47,108.84 47,105ZM407,105C407,101.16 403.84,98 400,98C396.16,98 393,101.16 393,105C393,108.84 396.16,112 400,112C403.84,112 407,108.84 407,105Z" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:2.4px;"/>
+        <g id="terminal-A1" transform="matrix(1,0,0,1,112,36)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-A2" transform="matrix(1,0,0,1,154,36)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-A3" transform="matrix(1,0,0,1,196,36)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-A4" transform="matrix(1,0,0,1,238,36)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-A" transform="matrix(1,0,0,1,280,36)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-B" transform="matrix(1,0,0,-1,140,174)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-B1" transform="matrix(1,0,0,-1,182,174)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-B2" transform="matrix(1,0,0,-1,224,174)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-B3" transform="matrix(1,0,0,-1,266,174)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g id="terminal-B4" transform="matrix(1,0,0,-1,308,174)">
+            <path d="M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z" style="fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;"/>
+        </g>
+        <g>
+            <path d="M354,65C356.208,65 358,66.792 358,69L358,85C358,87.208 356.208,89 354,89L86,89C83.792,89 82,87.208 82,85L82,69C82,66.792 83.792,65 86,65L354,65Z" style="fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;"/>
+            <path d="M354,121C356.208,121 358,122.792 358,125L358,141C358,143.208 356.208,145 354,145L86,145C83.792,145 82,143.208 82,141L82,125C82,122.792 83.792,121 86,121L354,121Z" style="fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;"/>
+        </g>
+        <g>
+            <circle cx="112" cy="77" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="154" cy="77" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="196" cy="77" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="238" cy="77" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="280" cy="77" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="140" cy="133" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="182" cy="133" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="224" cy="133" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="266" cy="133" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+            <circle cx="308" cy="133" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;"/>
+        </g>
+        <path d="M358,88C360.76,88 363,90.24 363,93L363,117C363,119.76 360.76,122 358,122L82,122C79.24,122 77,119.76 77,117L77,93C77,90.24 79.24,88 82,88L358,88Z" style="fill:rgb(208,209,210);stroke:rgb(48,50,56);stroke-width:2.4px;"/>
+        <rect x="105" y="95" width="230" height="20" style="fill:rgb(119,123,126);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.7px;"/>
+        <rect x="119" y="99" width="202" height="12" style="fill:rgb(69,73,76);fill-rule:nonzero;"/>
+        <rect x="204" y="95" width="32" height="20" style="fill:rgb(167,167,167);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.8px;"/>
+        <g>
+            <circle cx="91" cy="105" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;"/>
+            <circle cx="349" cy="105" r="4" style="fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;"/>
+        </g>
+    </g>
+    <g opacity="0">
+        <circle id="pin-A1" cx="19.96" cy="97.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A2" cx="19.96" cy="139.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A3" cx="19.96" cy="181.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A4" cx="19.96" cy="223.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-A" cx="19.96" cy="265.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B" cx="156.96" cy="125.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B1" cx="156.96" cy="167.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B2" cx="156.96" cy="209.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B3" cx="156.96" cy="251.69" r="6.5" style="fill:rgb(24,7,213);"/>
+        <circle id="pin-B4" cx="156.96" cy="293.69" r="6.5" style="fill:rgb(24,7,213);"/>
+    </g>
+</svg>

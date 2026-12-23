@@ -11,6 +11,31 @@
     ]
   },
   {
+    "file": "ss-broadcaster-blend-wiring--1-volume--1-blend.scheme.json",
+    "name": "SS Broadcaster blend wiring, 1 volume, 1 blend",
+    "description": "The original Broadcaster / Nocaster circuit from 1950-1951: two single coils, a 3-way switch, a master volume and a blend pot instead of a tone control.\n\nPosition 1: bridge, the blend pot adds the neck pickup. Position 2: neck. Position 3: neck with a dark, bassy preset tone (0.05 µF capacitor to ground).\n\nOriginal values: pots 250 kΩ, resistor 15 kΩ, capacitor 0.05 µF.",
+    "tags": [
+      "telecaster",
+      "single coil",
+      "3 way",
+      "vintage",
+      "fender",
+      "blend"
+    ]
+  },
+  {
+    "file": "ss-telecaster-4-way--1-tone--1-volume.scheme.json",
+    "name": "SS Telecaster 4-way, 1 tone, 1 volume",
+    "description": "Telecaster with a 4-way switch: the standard sounds plus both pickups in series, which is louder and fatter, like a humbucker.\n\nPosition 1: bridge. Position 2: bridge + neck in parallel. Position 3: neck. Position 4: bridge + neck in series.\n\nIn a real guitar, disconnect the neck pickup cover from the black wire and ground it with a separate wire. Original values: pots 250 kΩ, capacitor 0.047 µF.",
+    "tags": [
+      "telecaster",
+      "single coil",
+      "serial",
+      "parallel",
+      "fender"
+    ]
+  },
+  {
     "file": "ss-telecaster-classic-wiring--1-tone--1-volume.scheme.json",
     "name": "SS Telecaster classic wiring, 1 tone, 1 volume",
     "description": "Standard Telecaster wiring: two single coils, a 3-way blade switch, a master volume and a master tone.\n\nPosition 1: bridge. Position 2: bridge + neck in parallel. Position 3: neck.",
@@ -22,6 +47,18 @@
       "standard",
       "fender",
       "parallel"
+    ]
+  },
+  {
+    "file": "ss-telecaster-tapped-bridge--5-way--1-tone--1-volume.scheme.json",
+    "name": "SS Telecaster tapped bridge, 5-way, 1 tone, 1 volume",
+    "description": "Telecaster with a tapped bridge pickup and a 5-way switch: the vintage sounds plus two hotter ones with the full bridge winding.\n\nPosition 1: bridge full. Position 2: bridge full + neck. Position 3: neck. Position 4: neck + bridge tapped. Position 5: bridge tapped.\n\nOriginal values: pots 250 kΩ, capacitor 0.047 µF.",
+    "tags": [
+      "telecaster",
+      "single coil",
+      "5 way",
+      "parallel",
+      "fender"
     ]
   },
   {

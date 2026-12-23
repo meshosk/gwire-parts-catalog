@@ -1,6 +1,7 @@
 [
   "3-way-blade-switch.part.json",
   "3-way-gibson-switch.part.json",
+  "4-way-blade-switch.part.json",
   "5way-switch.part.json",
   "capacitor.part.json",
   "gibson-humbucker-pickup.part.json",
@@ -11,7 +12,9 @@
   "potentiometer.part.json",
   "resistor.part.json",
   "singlecoil-noiseless-pickup.part.json",
+  "singlecoil-pickup-tele-bridge.part.json",
   "singlecoil-pickup-tele.part.json",
   "singlecoil-pickup.part.json",
+  "singlecoil-tapped-pickup.part.json",
   "text.part.json"
 ]

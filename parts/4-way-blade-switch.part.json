@@ -1,0 +1,356 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": [
+            {
+              "$id": "5",
+              "label": "Position 1",
+              "connectionGroups": {
+                "$id": "6",
+                "$values": [
+                  {
+                    "$id": "7",
+                    "connectedPints": {
+                      "$id": "8",
+                      "$values": [
+                        {
+                          "$id": "9",
+                          "label": "A",
+                          "localPosition": {
+                            "x": 12.64,
+                            "y": 168.64
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "10",
+                            "$values": []
+                          }
+                        },
+                        {
+                          "$id": "11",
+                          "label": "A1",
+                          "localPosition": {
+                            "x": 12.64,
+                            "y": 62.24
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "12",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "13",
+                    "connectedPints": {
+                      "$id": "14",
+                      "$values": [
+                        {
+                          "$id": "15",
+                          "label": "B",
+                          "localPosition": {
+                            "x": 99.41,
+                            "y": 79.97
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "16",
+                            "$values": []
+                          }
+                        },
+                        {
+                          "$id": "17",
+                          "label": "B1",
+                          "localPosition": {
+                            "x": 99.41,
+                            "y": 106.57
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "18",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "19",
+              "label": "Position 2",
+              "connectionGroups": {
+                "$id": "20",
+                "$values": [
+                  {
+                    "$id": "21",
+                    "connectedPints": {
+                      "$id": "22",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "23",
+                          "label": "A2",
+                          "localPosition": {
+                            "x": 12.64,
+                            "y": 88.84
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "24",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "25",
+                    "connectedPints": {
+                      "$id": "26",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "27",
+                          "label": "B2",
+                          "localPosition": {
+                            "x": 99.41,
+                            "y": 133.17
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "28",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "29",
+              "label": "Position 3",
+              "connectionGroups": {
+                "$id": "30",
+                "$values": [
+                  {
+                    "$id": "31",
+                    "connectedPints": {
+                      "$id": "32",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "33",
+                          "label": "A3",
+                          "localPosition": {
+                            "x": 12.64,
+                            "y": 115.44
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "34",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "35",
+                    "connectedPints": {
+                      "$id": "36",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "37",
+                          "label": "B3",
+                          "localPosition": {
+                            "x": 99.41,
+                            "y": 159.77
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "38",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "39",
+              "label": "Position 4",
+              "connectionGroups": {
+                "$id": "40",
+                "$values": [
+                  {
+                    "$id": "41",
+                    "connectedPints": {
+                      "$id": "42",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "43",
+                          "label": "A4",
+                          "localPosition": {
+                            "x": 12.64,
+                            "y": 142.04
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "44",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "45",
+                    "connectedPints": {
+                      "$id": "46",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "47",
+                          "label": "B4",
+                          "localPosition": {
+                            "x": 99.41,
+                            "y": 186.37
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "48",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "activeState": {
+          "$ref": "5"
+        }
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "49",
+    "$values": []
+  },
+  "id": "e5d1bd8c-b992-4b86-ab92-ffed8af329be",
+  "width": 114,
+  "height": 268,
+  "tags": {
+    "$id": "50",
+    "$values": [
+      "switch",
+      "blade switch",
+      "telecaster"
+    ]
+  },
+  "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 180 422\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;\u0022\u003E\n    \u003Cg transform=\u0022matrix(0,1,1,-0,-16.543152,-14.30927)\u0022\u003E\n        \u003Cpath d=\u0022M31,84L409,84C417,84 421,88 421,96L421,114C421,122 417,126 409,126L31,126C23,126 19,122 19,114L19,96C19,88 23,84 31,84ZM47,105C47,101.16 43.84,98 40,98C36.16,98 33,101.16 33,105C33,108.84 36.16,112 40,112C43.84,112 47,108.84 47,105ZM407,105C407,101.16 403.84,98 400,98C396.16,98 393,101.16 393,105C393,108.84 396.16,112 400,112C403.84,112 407,108.84 407,105Z\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:2.4px;\u0022/\u003E\n        \u003Cg id=\u0022terminal-A1\u0022 transform=\u0022matrix(1,0,0,1,112,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A2\u0022 transform=\u0022matrix(1,0,0,1,154,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A3\u0022 transform=\u0022matrix(1,0,0,1,196,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A4\u0022 transform=\u0022matrix(1,0,0,1,238,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A\u0022 transform=\u0022matrix(1,0,0,1,280,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B\u0022 transform=\u0022matrix(1,0,0,-1,140,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B1\u0022 transform=\u0022matrix(1,0,0,-1,182,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B2\u0022 transform=\u0022matrix(1,0,0,-1,224,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B3\u0022 transform=\u0022matrix(1,0,0,-1,266,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B4\u0022 transform=\u0022matrix(1,0,0,-1,308,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg\u003E\n            \u003Cpath d=\u0022M354,65C356.208,65 358,66.792 358,69L358,85C358,87.208 356.208,89 354,89L86,89C83.792,89 82,87.208 82,85L82,69C82,66.792 83.792,65 86,65L354,65Z\u0022 style=\u0022fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M354,121C356.208,121 358,122.792 358,125L358,141C358,143.208 356.208,145 354,145L86,145C83.792,145 82,143.208 82,141L82,125C82,122.792 83.792,121 86,121L354,121Z\u0022 style=\u0022fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg\u003E\n            \u003Ccircle cx=\u0022112\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022154\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022196\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022238\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022280\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022140\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022182\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022224\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022266\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022308\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cpath d=\u0022M358,88C360.76,88 363,90.24 363,93L363,117C363,119.76 360.76,122 358,122L82,122C79.24,122 77,119.76 77,117L77,93C77,90.24 79.24,88 82,88L358,88Z\u0022 style=\u0022fill:rgb(208,209,210);stroke:rgb(48,50,56);stroke-width:2.4px;\u0022/\u003E\n        \u003Crect x=\u0022105\u0022 y=\u002295\u0022 width=\u0022230\u0022 height=\u002220\u0022 style=\u0022fill:rgb(119,123,126);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.7px;\u0022/\u003E\n        \u003Crect x=\u0022119\u0022 y=\u002299\u0022 width=\u0022202\u0022 height=\u002212\u0022 style=\u0022fill:rgb(69,73,76);fill-rule:nonzero;\u0022/\u003E\n        \u003Crect x=\u0022204\u0022 y=\u002295\u0022 width=\u002232\u0022 height=\u002220\u0022 style=\u0022fill:rgb(167,167,167);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.8px;\u0022/\u003E\n        \u003Cg\u003E\n            \u003Ccircle cx=\u002291\u0022 cy=\u0022105\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;\u0022/\u003E\n            \u003Ccircle cx=\u0022349\u0022 cy=\u0022105\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg opacity=\u00220\u0022\u003E\n        \u003Ccircle id=\u0022pin-A1\u0022 cx=\u002219.96\u0022 cy=\u002297.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A2\u0022 cx=\u002219.96\u0022 cy=\u0022139.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A3\u0022 cx=\u002219.96\u0022 cy=\u0022181.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A4\u0022 cx=\u002219.96\u0022 cy=\u0022223.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A\u0022 cx=\u002219.96\u0022 cy=\u0022265.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B\u0022 cx=\u0022156.96\u0022 cy=\u0022125.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B1\u0022 cx=\u0022156.96\u0022 cy=\u0022167.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B2\u0022 cx=\u0022156.96\u0022 cy=\u0022209.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B3\u0022 cx=\u0022156.96\u0022 cy=\u0022251.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B4\u0022 cx=\u0022156.96\u0022 cy=\u0022293.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n    \u003C/g\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 120,
+    "y": 80
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "4 way blade switch",
+  "description": "Two-pole 4-way blade (lever) switch, often used in Telecaster mods to add both pickups in series. In each position the common pin A connects to A1, A2, A3, or A4 and the common pin B to B1, B2, B3, or B4.",
+  "points": {
+    "$id": "51",
+    "$values": [
+      {
+        "$ref": "11"
+      },
+      {
+        "$ref": "23"
+      },
+      {
+        "$ref": "33"
+      },
+      {
+        "$ref": "43"
+      },
+      {
+        "$ref": "9"
+      },
+      {
+        "$ref": "15"
+      },
+      {
+        "$ref": "17"
+      },
+      {
+        "$ref": "27"
+      },
+      {
+        "$ref": "37"
+      },
+      {
+        "$ref": "47"
+      }
+    ]
+  }
+}

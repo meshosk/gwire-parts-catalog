@@ -1,0 +1,2446 @@
+{
+  "$id": "1",
+  "schemeFormatVersion": 1,
+  "circuit": {
+    "$id": "2",
+    "name": "SS Telecaster 4-way, 1 tone, 1 volume",
+    "description": "Telecaster with a 4-way switch: the standard sounds plus both pickups in series, which is louder and fatter, like a humbucker.\n\nPosition 1: bridge. Position 2: bridge \u002B neck in parallel. Position 3: neck. Position 4: bridge \u002B neck in series.\n\nIn a real guitar, disconnect the neck pickup cover from the black wire and ground it with a separate wire. Original values: pots 250 k\u03A9, capacitor 0.047 \u00B5F.",
+    "tags": {
+      "$id": "3",
+      "$values": [
+        "telecaster",
+        "single coil",
+        "serial",
+        "parallel",
+        "fender"
+      ]
+    },
+    "parts": {
+      "$id": "4",
+      "$values": [
+        {
+          "$id": "5",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "6",
+            "$values": [
+              {
+                "$id": "7",
+                "label": "State",
+                "states": {
+                  "$id": "8",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "9",
+            "$values": [
+              {
+                "$id": "10",
+                "$type": "coil",
+                "point1": {
+                  "$id": "11",
+                  "label": "Source",
+                  "localPosition": {
+                    "x": 140.19531,
+                    "y": 278.69922
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "point2": {
+                  "$id": "12",
+                  "label": "Ground",
+                  "localPosition": {
+                    "x": 139.73828,
+                    "y": 233.90625
+                  },
+                  "owner": {
+                    "$ref": "5"
+                  }
+                },
+                "color": "#e63946",
+                "winding": "CCW",
+                "polarity": "North",
+                "resistance": 7000,
+                "inductance": 2.5,
+                "name": "Coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 139.9668,
+                  "y": 256.30273
+                }
+              }
+            ]
+          },
+          "id": "b59705d5-28f5-4ac2-894b-d24df54077f7",
+          "width": 173,
+          "height": 515,
+          "tags": {
+            "$id": "13",
+            "$values": [
+              "single coil",
+              "pickup",
+              "telecaster",
+              "2 cable"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022?\u003E\n\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022480\u0022 height=\u0022160\u0022 viewBox=\u00220 0 480 160\u0022 role=\u0022img\u0022 aria-labelledby=\u0022tele-title tele-description\u0022\u003E\n  \u003Ctitle id=\u0022tele-title\u0022\u003ETelecaster neck single-coil pickup \u2014 top view\u003C/title\u003E\n  \u003Cdesc id=\u0022tele-description\u0022\u003EClosed chrome pickup cover with a dark reflective face and a bright metal rim. A black fiber mounting base extends at both ends and broadens along the lower side. No exposed pole pieces. Transparent background.\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022tele-fiber\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#15181d\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#2c3037\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022tele-rim\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.15\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#edf3f7\u0022/\u003E\n      \u003Cstop offset=\u00220.18\u0022 stop-color=\u0022#929eaa\u0022/\u003E\n      \u003Cstop offset=\u00220.42\u0022 stop-color=\u0022#f9fcff\u0022/\u003E\n      \u003Cstop offset=\u00220.65\u0022 stop-color=\u0022#555e68\u0022/\u003E\n      \u003Cstop offset=\u00220.83\u0022 stop-color=\u0022#ffffff\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#9ca8b2\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022tele-face\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.35\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#858e9c\u0022/\u003E\n      \u003Cstop offset=\u00220.46\u0022 stop-color=\u0022#707b8b\u0022/\u003E\n      \u003Cstop offset=\u00220.78\u0022 stop-color=\u0022#626b79\u0022/\u003E\n      \u003Cstop offset=\u00221\u0022 stop-color=\u0022#515a66\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003C!-- Continuous black flatwork, including the mounting ears. --\u003E\n  \u003Cpath d=\u0022M47,43 H433 A24,24 0 0 1 457,67 C457,82 448,93 432,97 L310,131 Q240,149 170,131 L48,97 C32,93 23,82 23,67 A24,24 0 0 1 47,43 Z\n           M52.5,67 A5.5,5.5 0 1 0 41.5,67 A5.5,5.5 0 1 0 52.5,67 Z\n           M438.5,67 A5.5,5.5 0 1 0 427.5,67 A5.5,5.5 0 1 0 438.5,67 Z\u0022\n        fill=\u0022url(#tele-fiber)\u0022 fill-rule=\u0022evenodd\u0022 stroke=\u0022#111419\u0022 stroke-width=\u00222\u0022/\u003E\n  \u003Cpath d=\u0022M81,105 L174,128 Q240,144 306,128 L399,105\u0022 fill=\u0022none\u0022 stroke=\u0022#464c56\u0022 stroke-width=\u00221\u0022/\u003E\n  \u003C!-- A narrow chrome lip surrounds the unbroken reflective top. --\u003E\n  \u003Crect x=\u002276\u0022 y=\u002229\u0022 width=\u0022328\u0022 height=\u002278\u0022 rx=\u002239\u0022 fill=\u0022url(#tele-rim)\u0022 stroke=\u0022#313942\u0022 stroke-width=\u00221.8\u0022/\u003E\n  \u003Crect x=\u002281\u0022 y=\u002234\u0022 width=\u0022318\u0022 height=\u002268\u0022 rx=\u002234\u0022 fill=\u0022url(#tele-face)\u0022 stroke=\u0022#d5dde3\u0022 stroke-width=\u00221.1\u0022/\u003E\n  \u003Cpath d=\u0022M83,62 A32,32 0 0 1 115,36 H365 Q390,36 397,60\u0022 fill=\u0022none\u0022 stroke=\u0022#edf2f7\u0022 stroke-opacity=\u00220.8\u0022 stroke-width=\u00221.2\u0022/\u003E\n  \u003Cpath d=\u0022M88,84 Q97,102 115,103 H365 Q389,103 397,84\u0022 fill=\u0022none\u0022 stroke=\u0022#ffffff\u0022 stroke-width=\u00221.7\u0022/\u003E\n  \u003Cpath d=\u0022M114,100 H366\u0022 fill=\u0022none\u0022 stroke=\u0022#202731\u0022 stroke-width=\u00221.1\u0022/\u003E\n  \u003Cg fill=\u0022#ae965f\u0022 stroke=\u0022#15181d\u0022 stroke-width=\u00221\u0022\u003E\n    \u003Ccircle cx=\u0022224\u0022 cy=\u0022128\u0022 r=\u00223\u0022/\u003E\n    \u003Ccircle cx=\u0022256\u0022 cy=\u0022128\u0022 r=\u00223\u0022/\u003E\n  \u003C/g\u003E\n  \u003Cg fill=\u0022#d8d7d0\u0022\u003E\u003Ccircle cx=\u0022224\u0022 cy=\u0022128\u0022 r=\u00221.3\u0022/\u003E\u003Ccircle cx=\u0022256\u0022 cy=\u0022128\u0022 r=\u00221.3\u0022/\u003E\u003C/g\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": null,
+          "valuePosition": {
+            "x": 120,
+            "y": 80
+          },
+          "svgRotation": -90,
+          "svgLocalPosition": {
+            "x": 0,
+            "y": 0
+          },
+          "schemePosition": {
+            "x": 213.5,
+            "y": 42.5
+          },
+          "classType": "CircuitPart",
+          "name": "Singlecoil pickup tele",
+          "description": "",
+          "points": {
+            "$id": "14",
+            "$values": [
+              {
+                "$ref": "12"
+              },
+              {
+                "$ref": "11"
+              }
+            ]
+          }
+        },
+        {
+          "$id": "15",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "16",
+            "$values": [
+              {
+                "$id": "17",
+                "label": "State",
+                "states": {
+                  "$id": "18",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "19",
+            "$values": [
+              {
+                "$id": "20",
+                "$type": "coil",
+                "point1": {
+                  "$id": "21",
+                  "label": "Source",
+                  "localPosition": {
+                    "x": 181,
+                    "y": 180.28
+                  },
+                  "owner": {
+                    "$ref": "15"
+                  }
+                },
+                "point2": {
+                  "$id": "22",
+                  "label": "Ground",
+                  "localPosition": {
+                    "x": 180.34,
+                    "y": 224.72
+                  },
+                  "owner": {
+                    "$ref": "15"
+                  }
+                },
+                "color": "#f4a261",
+                "winding": "CCW",
+                "polarity": "North",
+                "resistance": 6000,
+                "inductance": 2.5,
+                "name": "Coil",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 180.67,
+                  "y": 202.5
+                }
+              }
+            ]
+          },
+          "id": "55de2c72-1df6-4661-9f9a-2d9bb903e54c",
+          "width": 200,
+          "height": 405,
+          "tags": {
+            "$id": "23",
+            "$values": [
+              "single coil",
+              "pickup",
+              "telecaster",
+              "2 cable"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 152 308\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;\u0022\u003E\n    \u003Cg transform=\u0022matrix(0,-0.46,0.46,0,-27.6,323.84)\u0022\u003E\n        \u003Cpath d=\u0022M371,67L650,158L650,300L555,385L183,385L88,300L88,158L371,67Z\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:4px;\u0022/\u003E\n        \u003Ccircle cx=\u0022371\u0022 cy=\u002299\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022371\u0022 cy=\u002299\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022205\u0022 cy=\u0022355\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022205\u0022 cy=\u0022355\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022536\u0022 cy=\u0022353\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022536\u0022 cy=\u0022353\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Cpath d=\u0022M129,145L610,145C658,145 697,184 697,232C697,280 658,319 610,319L129,319C81,319 42,280 42,232C42,184 81,145 129,145Z\u0022 style=\u0022fill:url(#_Linear1);stroke:rgb(20,20,21);stroke-width:4px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Cpath d=\u0022M129,152L610,152C654,152 690,188 690,232\u0022 style=\u0022fill:none;stroke:rgb(112,112,115);stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022119\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial2);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022219\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial3);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022319\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial4);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022418\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial5);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022518\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial6);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022618\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial7);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022369\u0022 cy=\u0022231\u0022 r=\u002213\u0022 style=\u0022fill:rgb(8,8,8);\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg opacity=\u00220\u0022\u003E\n        \u003Ccircle id=\u0022pin-ground\u0022 cx=\u0022139.84\u0022 cy=\u0022181.24\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-tap\u0022 cx=\u0022139.84\u0022 cy=\u0022153.18\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-full\u0022 cx=\u0022139.84\u0022 cy=\u0022125.12\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,0,9.257783)\u0022\u003E\n        \u003Cg opacity=\u00220\u0022\u003E\n            \u003Cg id=\u0022pin-white\u0022 transform=\u0022matrix(1,0,0,1,-2.469147,2.002418)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n            \u003Cg id=\u0022pin-red\u0022 transform=\u0022matrix(1,0,0,1,-2.756043,18.928035)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n            \u003Cg id=\u0022pin-black\u0022 transform=\u0022matrix(1,0,0,1,-2.912456,35.853651)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cdefs\u003E\n        \u003ClinearGradient id=\u0022_Linear1\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(0,174,-174,0,0,145)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(78,78,80);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.12\u0022 style=\u0022stop-color:rgb(56,56,58);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.85\u0022 style=\u0022stop-color:rgb(48,48,50);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(34,34,36);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003CradialGradient id=\u0022_Radial2\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,119,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial3\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,219,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial4\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,319,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial5\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,418,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial6\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,518,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial7\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,618,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n    \u003C/defs\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": null,
+          "valuePosition": {
+            "x": 120,
+            "y": 80
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 0,
+            "y": 0
+          },
+          "schemePosition": {
+            "x": 600,
+            "y": 97.5
+          },
+          "classType": "CircuitPart",
+          "name": "Singlecoil pickup tele bridge",
+          "description": "Classic Telecaster bridge single coil pickup with two wires: Source (white) and Ground (black).",
+          "points": {
+            "$id": "24",
+            "$values": [
+              {
+                "$ref": "22"
+              },
+              {
+                "$ref": "21"
+              }
+            ]
+          }
+        },
+        {
+          "$id": "25",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "26",
+            "$values": [
+              {
+                "$id": "27",
+                "label": "State",
+                "states": {
+                  "$id": "28",
+                  "$values": [
+                    {
+                      "$id": "29",
+                      "label": "Position 1",
+                      "connectionGroups": {
+                        "$id": "30",
+                        "$values": [
+                          {
+                            "$id": "31",
+                            "connectedPints": {
+                              "$id": "32",
+                              "$values": [
+                                {
+                                  "$id": "33",
+                                  "label": "A",
+                                  "localPosition": {
+                                    "x": 12.64,
+                                    "y": 168.64
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                },
+                                {
+                                  "$id": "34",
+                                  "label": "A1",
+                                  "localPosition": {
+                                    "x": 12.64,
+                                    "y": 62.24
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "$id": "35",
+                            "connectedPints": {
+                              "$id": "36",
+                              "$values": [
+                                {
+                                  "$id": "37",
+                                  "label": "B",
+                                  "localPosition": {
+                                    "x": 99.41,
+                                    "y": 79.97
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                },
+                                {
+                                  "$id": "38",
+                                  "label": "B1",
+                                  "localPosition": {
+                                    "x": 99.41,
+                                    "y": 106.57
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "$id": "39",
+                      "label": "Position 2",
+                      "connectionGroups": {
+                        "$id": "40",
+                        "$values": [
+                          {
+                            "$id": "41",
+                            "connectedPints": {
+                              "$id": "42",
+                              "$values": [
+                                {
+                                  "$ref": "33"
+                                },
+                                {
+                                  "$id": "43",
+                                  "label": "A2",
+                                  "localPosition": {
+                                    "x": 12.64,
+                                    "y": 88.84
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "$id": "44",
+                            "connectedPints": {
+                              "$id": "45",
+                              "$values": [
+                                {
+                                  "$ref": "37"
+                                },
+                                {
+                                  "$id": "46",
+                                  "label": "B2",
+                                  "localPosition": {
+                                    "x": 99.41,
+                                    "y": 133.17
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "$id": "47",
+                      "label": "Position 3",
+                      "connectionGroups": {
+                        "$id": "48",
+                        "$values": [
+                          {
+                            "$id": "49",
+                            "connectedPints": {
+                              "$id": "50",
+                              "$values": [
+                                {
+                                  "$ref": "33"
+                                },
+                                {
+                                  "$id": "51",
+                                  "label": "A3",
+                                  "localPosition": {
+                                    "x": 12.64,
+                                    "y": 115.44
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "$id": "52",
+                            "connectedPints": {
+                              "$id": "53",
+                              "$values": [
+                                {
+                                  "$ref": "37"
+                                },
+                                {
+                                  "$id": "54",
+                                  "label": "B3",
+                                  "localPosition": {
+                                    "x": 99.41,
+                                    "y": 159.77
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "$id": "55",
+                      "label": "Position 4",
+                      "connectionGroups": {
+                        "$id": "56",
+                        "$values": [
+                          {
+                            "$id": "57",
+                            "connectedPints": {
+                              "$id": "58",
+                              "$values": [
+                                {
+                                  "$ref": "33"
+                                },
+                                {
+                                  "$id": "59",
+                                  "label": "A4",
+                                  "localPosition": {
+                                    "x": 12.64,
+                                    "y": 142.04
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "$id": "60",
+                            "connectedPints": {
+                              "$id": "61",
+                              "$values": [
+                                {
+                                  "$ref": "37"
+                                },
+                                {
+                                  "$id": "62",
+                                  "label": "B4",
+                                  "localPosition": {
+                                    "x": 99.41,
+                                    "y": 186.37
+                                  },
+                                  "owner": {
+                                    "$ref": "25"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "activeState": {
+                  "$ref": "29"
+                }
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "63",
+            "$values": []
+          },
+          "id": "e5d1bd8c-b992-4b86-ab92-ffed8af329be",
+          "width": 114,
+          "height": 268,
+          "tags": {
+            "$id": "64",
+            "$values": [
+              "switch",
+              "blade switch",
+              "telecaster"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 180 422\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;\u0022\u003E\n    \u003Cg transform=\u0022matrix(0,1,1,-0,-16.543152,-14.30927)\u0022\u003E\n        \u003Cpath d=\u0022M31,84L409,84C417,84 421,88 421,96L421,114C421,122 417,126 409,126L31,126C23,126 19,122 19,114L19,96C19,88 23,84 31,84ZM47,105C47,101.16 43.84,98 40,98C36.16,98 33,101.16 33,105C33,108.84 36.16,112 40,112C43.84,112 47,108.84 47,105ZM407,105C407,101.16 403.84,98 400,98C396.16,98 393,101.16 393,105C393,108.84 396.16,112 400,112C403.84,112 407,108.84 407,105Z\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:2.4px;\u0022/\u003E\n        \u003Cg id=\u0022terminal-A1\u0022 transform=\u0022matrix(1,0,0,1,112,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A2\u0022 transform=\u0022matrix(1,0,0,1,154,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A3\u0022 transform=\u0022matrix(1,0,0,1,196,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A4\u0022 transform=\u0022matrix(1,0,0,1,238,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-A\u0022 transform=\u0022matrix(1,0,0,1,280,36)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B\u0022 transform=\u0022matrix(1,0,0,-1,140,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B1\u0022 transform=\u0022matrix(1,0,0,-1,182,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B2\u0022 transform=\u0022matrix(1,0,0,-1,224,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B3\u0022 transform=\u0022matrix(1,0,0,-1,266,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022terminal-B4\u0022 transform=\u0022matrix(1,0,0,-1,308,174)\u0022\u003E\n            \u003Cpath d=\u0022M-10,39L-10,-4C-10,-9.333 -7.333,-12 -2,-12L2,-12C7.333,-12 10,-9.333 10,-4L10,39L-10,39ZM-4,-3L-4,4C-4,6.194 -2.194,8 0,8C2.194,8 4,6.194 4,4L4,-3C4,-5.194 2.194,-7 0,-7C-2.194,-7 -4,-5.194 -4,-3Z\u0022 style=\u0022fill:rgb(191,194,196);stroke:rgb(48,50,56);stroke-width:2.2px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg\u003E\n            \u003Cpath d=\u0022M354,65C356.208,65 358,66.792 358,69L358,85C358,87.208 356.208,89 354,89L86,89C83.792,89 82,87.208 82,85L82,69C82,66.792 83.792,65 86,65L354,65Z\u0022 style=\u0022fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M354,121C356.208,121 358,122.792 358,125L358,141C358,143.208 356.208,145 354,145L86,145C83.792,145 82,143.208 82,141L82,125C82,122.792 83.792,121 86,121L354,121Z\u0022 style=\u0022fill:rgb(200,140,92);stroke:rgb(48,50,56);stroke-width:2.3px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg\u003E\n            \u003Ccircle cx=\u0022112\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022154\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022196\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022238\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022280\u0022 cy=\u002277\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022140\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022182\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022224\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022266\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n            \u003Ccircle cx=\u0022308\u0022 cy=\u0022133\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.6px;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cpath d=\u0022M358,88C360.76,88 363,90.24 363,93L363,117C363,119.76 360.76,122 358,122L82,122C79.24,122 77,119.76 77,117L77,93C77,90.24 79.24,88 82,88L358,88Z\u0022 style=\u0022fill:rgb(208,209,210);stroke:rgb(48,50,56);stroke-width:2.4px;\u0022/\u003E\n        \u003Crect x=\u0022105\u0022 y=\u002295\u0022 width=\u0022230\u0022 height=\u002220\u0022 style=\u0022fill:rgb(119,123,126);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.7px;\u0022/\u003E\n        \u003Crect x=\u0022119\u0022 y=\u002299\u0022 width=\u0022202\u0022 height=\u002212\u0022 style=\u0022fill:rgb(69,73,76);fill-rule:nonzero;\u0022/\u003E\n        \u003Crect x=\u0022204\u0022 y=\u002295\u0022 width=\u002232\u0022 height=\u002220\u0022 style=\u0022fill:rgb(167,167,167);fill-rule:nonzero;stroke:rgb(48,50,56);stroke-width:1.8px;\u0022/\u003E\n        \u003Cg\u003E\n            \u003Ccircle cx=\u002291\u0022 cy=\u0022105\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;\u0022/\u003E\n            \u003Ccircle cx=\u0022349\u0022 cy=\u0022105\u0022 r=\u00224\u0022 style=\u0022fill:rgb(167,167,167);stroke:rgb(48,50,56);stroke-width:1.5px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg opacity=\u00220\u0022\u003E\n        \u003Ccircle id=\u0022pin-A1\u0022 cx=\u002219.96\u0022 cy=\u002297.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A2\u0022 cx=\u002219.96\u0022 cy=\u0022139.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A3\u0022 cx=\u002219.96\u0022 cy=\u0022181.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A4\u0022 cx=\u002219.96\u0022 cy=\u0022223.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-A\u0022 cx=\u002219.96\u0022 cy=\u0022265.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B\u0022 cx=\u0022156.96\u0022 cy=\u0022125.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B1\u0022 cx=\u0022156.96\u0022 cy=\u0022167.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B2\u0022 cx=\u0022156.96\u0022 cy=\u0022209.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B3\u0022 cx=\u0022156.96\u0022 cy=\u0022251.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-B4\u0022 cx=\u0022156.96\u0022 cy=\u0022293.69\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n    \u003C/g\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": null,
+          "valuePosition": {
+            "x": 120,
+            "y": 80
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 0,
+            "y": 0
+          },
+          "schemePosition": {
+            "x": 503,
+            "y": 666
+          },
+          "classType": "CircuitPart",
+          "name": "4 way blade switch",
+          "description": "Two-pole 4-way blade (lever) switch, often used in Telecaster mods to add both pickups in series. In each position the common pin A connects to A1, A2, A3, or A4 and the common pin B to B1, B2, B3, or B4.",
+          "points": {
+            "$id": "65",
+            "$values": [
+              {
+                "$ref": "34"
+              },
+              {
+                "$ref": "43"
+              },
+              {
+                "$ref": "51"
+              },
+              {
+                "$ref": "59"
+              },
+              {
+                "$ref": "33"
+              },
+              {
+                "$ref": "37"
+              },
+              {
+                "$ref": "38"
+              },
+              {
+                "$ref": "46"
+              },
+              {
+                "$ref": "54"
+              },
+              {
+                "$ref": "62"
+              }
+            ]
+          }
+        },
+        {
+          "$id": "66",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "67",
+            "$values": [
+              {
+                "$id": "68",
+                "label": "State",
+                "states": {
+                  "$id": "69",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "70",
+            "$values": [
+              {
+                "$id": "71",
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 100,
+                "a": {
+                  "$id": "72",
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
+                },
+                "w": {
+                  "$id": "73",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
+                },
+                "b": {
+                  "$id": "74",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "66"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
+                }
+              }
+            ]
+          },
+          "id": "7c9e2eb9-b7e3-42d4-8eff-9483582e8ffb",
+          "width": 117,
+          "height": 148,
+          "tags": {
+            "$id": "75",
+            "$values": [
+              "potentiometer",
+              "pot",
+              "volume",
+              "tone"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 179 232\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;\u0022\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M186,164C191.519,164 196,168.481 196,174L196,197C196,202.519 191.519,207 186,207L54,207C48.481,207 44,202.519 44,197L44,174C44,168.481 48.481,164 54,164L186,164Z\u0022 style=\u0022fill:rgb(158,99,63);stroke:rgb(76,51,39);stroke-width:2px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M51,199L189,199\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(193,138,96);stroke-width:1.5px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,39,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear1);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,89,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug1\u0022 affinity:id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear2);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,139,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug2\u0022 affinity:id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear3);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u002270\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n        \u003Ccircle cx=\u0022170\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022106\u0022 r=\u002286\u0022 style=\u0022fill:url(#_Linear4);stroke:rgb(52,59,65);stroke-width:2.5px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022106\u0022 r=\u002279\u0022 style=\u0022fill:url(#_Linear5);stroke:rgb(138,148,156);stroke-width:1.4px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M47,91C54.122,56.237 84.989,31.052 120.474,31.052C132.873,31.052 145.08,34.127 156,40\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:white;stroke-opacity:0.8;stroke-width:2px;stroke-linecap:round;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,89,90)\u0022\u003E\n        \u003Cg id=\u0022pot-crimp\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear6);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp1\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(0.5,0.866025,-0.866025,0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear7);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp2\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-0.5,0.866025,-0.866025,-0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear8);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp3\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-1,-0,0,-1,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear9);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp4\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-0.5,-0.866025,0.866025,-0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear10);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp5\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(0.5,-0.866025,0.866025,0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear11);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cdefs\u003E\n        \u003ClinearGradient id=\u0022_Linear1\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear2\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear3\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear4\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(34.4,172,-172,34.4,34,20)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear5\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(158,158,-158,158,41,27)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(238,240,241);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.35\u0022 style=\u0022stop-color:rgb(205,210,214);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.7\u0022 style=\u0022stop-color:rgb(167,175,181);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(217,221,224);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear6\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear7\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear8\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear9\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear10\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear11\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n    \u003C/defs\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": "vol",
+          "valuePosition": {
+            "x": 73.91797,
+            "y": 45.027344
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 14.019531,
+            "y": 11.019531
+          },
+          "schemePosition": {
+            "x": 827.48047,
+            "y": 674.98047
+          },
+          "classType": "CircuitPart",
+          "name": "Potentiometer",
+          "description": "",
+          "points": {
+            "$id": "76",
+            "$values": [
+              {
+                "$ref": "72"
+              },
+              {
+                "$ref": "73"
+              },
+              {
+                "$ref": "74"
+              },
+              {
+                "$id": "77",
+                "label": "Ground",
+                "localPosition": {
+                  "x": 95.84375,
+                  "y": 19.597656
+                },
+                "owner": {
+                  "$ref": "66"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "78",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "79",
+            "$values": [
+              {
+                "$id": "80",
+                "label": "State",
+                "states": {
+                  "$id": "81",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "82",
+            "$values": [
+              {
+                "$id": "83",
+                "$type": "potentiometer",
+                "resistance": 500000,
+                "position": 100,
+                "a": {
+                  "$id": "84",
+                  "label": "Left",
+                  "localPosition": {
+                    "x": 38.308594,
+                    "y": 156.42969
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "w": {
+                  "$id": "85",
+                  "label": "Out",
+                  "localPosition": {
+                    "x": 71.71094,
+                    "y": 158.77734
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "b": {
+                  "$id": "86",
+                  "label": "Rignt",
+                  "localPosition": {
+                    "x": 104.83984,
+                    "y": 156.6914
+                  },
+                  "owner": {
+                    "$ref": "78"
+                  }
+                },
+                "name": "Pot",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 74.77734,
+                  "y": 69.16016
+                }
+              }
+            ]
+          },
+          "id": "7c9e2eb9-b7e3-42d4-8eff-9483582e8ffb",
+          "width": 117,
+          "height": 148,
+          "tags": {
+            "$id": "87",
+            "$values": [
+              "potentiometer",
+              "pot",
+              "volume",
+              "tone"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 179 232\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;\u0022\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M186,164C191.519,164 196,168.481 196,174L196,197C196,202.519 191.519,207 186,207L54,207C48.481,207 44,202.519 44,197L44,174C44,168.481 48.481,164 54,164L186,164Z\u0022 style=\u0022fill:rgb(158,99,63);stroke:rgb(76,51,39);stroke-width:2px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M51,199L189,199\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(193,138,96);stroke-width:1.5px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,39,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear1);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,89,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug1\u0022 affinity:id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear2);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,139,-16)\u0022\u003E\n        \u003Cg id=\u0022pot-lug2\u0022 affinity:id=\u0022pot-lug\u0022\u003E\n            \u003Cpath d=\u0022M-10,194L10,194L10,239C10,243 8,245 4,245L-4,245C-8,245 -10,243 -10,239L-10,194ZM-4,222L-4,234C-4,236.194 -2.194,238 0,238C2.194,238 4,236.194 4,234L4,222C4,219.806 2.194,218 0,218C-2.194,218 -4,219.806 -4,222Z\u0022 style=\u0022fill:url(#_Linear3);stroke:rgb(64,71,76);stroke-width:1.8px;stroke-linejoin:round;\u0022/\u003E\n            \u003Cpath d=\u0022M-6,207L6,207\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:rgb(116,125,131);stroke-width:1.2px;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u002270\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n        \u003Ccircle cx=\u0022170\u0022 cy=\u0022197\u0022 r=\u00224\u0022 style=\u0022fill:rgb(210,180,122);stroke:rgb(100,72,46);stroke-width:1.2px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022106\u0022 r=\u002286\u0022 style=\u0022fill:url(#_Linear4);stroke:rgb(52,59,65);stroke-width:2.5px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Ccircle cx=\u0022120\u0022 cy=\u0022106\u0022 r=\u002279\u0022 style=\u0022fill:url(#_Linear5);stroke:rgb(138,148,156);stroke-width:1.4px;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,-31,-16)\u0022\u003E\n        \u003Cpath d=\u0022M47,91C54.122,56.237 84.989,31.052 120.474,31.052C132.873,31.052 145.08,34.127 156,40\u0022 style=\u0022fill:none;fill-rule:nonzero;stroke:white;stroke-opacity:0.8;stroke-width:2px;stroke-linecap:round;\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,89,90)\u0022\u003E\n        \u003Cg id=\u0022pot-crimp\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear6);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp1\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(0.5,0.866025,-0.866025,0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear7);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp2\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-0.5,0.866025,-0.866025,-0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear8);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp3\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-1,-0,0,-1,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear9);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp4\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(-0.5,-0.866025,0.866025,-0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear10);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n        \u003Cg id=\u0022pot-crimp5\u0022 affinity:id=\u0022pot-crimp\u0022 transform=\u0022matrix(0.5,-0.866025,0.866025,0.5,0,0)\u0022\u003E\n            \u003Cpath d=\u0022M-8,-82L8,-82L7,-73L-7,-73L-8,-82Z\u0022 style=\u0022fill:url(#_Linear11);fill-rule:nonzero;stroke:rgb(116,126,134);stroke-width:1.1px;stroke-linejoin:round;\u0022/\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cdefs\u003E\n        \u003ClinearGradient id=\u0022_Linear1\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear2\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear3\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(20,0,0,20,-10,194)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(168,175,179);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(241,242,238);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(146,155,159);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear4\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(34.4,172,-172,34.4,34,20)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear5\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(158,158,-158,158,41,27)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(238,240,241);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.35\u0022 style=\u0022stop-color:rgb(205,210,214);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.7\u0022 style=\u0022stop-color:rgb(167,175,181);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(217,221,224);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear6\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear7\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear8\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear9\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear10\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003ClinearGradient id=\u0022_Linear11\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(3.2,9,-9,3.2,-8,-82)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(247,248,249);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.45\u0022 style=\u0022stop-color:rgb(146,156,164);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.75\u0022 style=\u0022stop-color:rgb(224,228,231);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(121,132,142);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n    \u003C/defs\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": "tone",
+          "valuePosition": {
+            "x": 73.91797,
+            "y": 45.027344
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 14.019531,
+            "y": 11.019531
+          },
+          "schemePosition": {
+            "x": 1027.4805,
+            "y": 674.98047
+          },
+          "classType": "CircuitPart",
+          "name": "Potentiometer",
+          "description": "",
+          "points": {
+            "$id": "88",
+            "$values": [
+              {
+                "$ref": "84"
+              },
+              {
+                "$ref": "85"
+              },
+              {
+                "$ref": "86"
+              },
+              {
+                "$id": "89",
+                "label": "Ground",
+                "localPosition": {
+                  "x": 95.84375,
+                  "y": 19.597656
+                },
+                "owner": {
+                  "$ref": "78"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "90",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "91",
+            "$values": [
+              {
+                "$id": "92",
+                "label": "State",
+                "states": {
+                  "$id": "93",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "94",
+            "$values": [
+              {
+                "$id": "95",
+                "$type": "capacitor",
+                "point1": {
+                  "$id": "96",
+                  "label": "1",
+                  "localPosition": {
+                    "x": 31.910156,
+                    "y": 76.10547
+                  },
+                  "owner": {
+                    "$ref": "90"
+                  }
+                },
+                "point2": {
+                  "$id": "97",
+                  "label": "2",
+                  "localPosition": {
+                    "x": 65.26953,
+                    "y": 74.66016
+                  },
+                  "owner": {
+                    "$ref": "90"
+                  }
+                },
+                "capacitance": 2.2E-08,
+                "name": "Capacitor",
+                "showValue": true,
+                "valuePosition": {
+                  "x": 48.683594,
+                  "y": 26.726562
+                }
+              }
+            ]
+          },
+          "id": "28362770-7b62-4a67-80b8-ebf1492745b6",
+          "width": 96,
+          "height": 80,
+          "tags": {
+            "$id": "98",
+            "$values": [
+              "capacitor"
+            ]
+          },
+          "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022320\u0022 height=\u0022320\u0022 viewBox=\u00220 0 320 320\u0022 role=\u0022img\u0022 aria-labelledby=\u0022cap-title cap-description\u0022\u003E\n  \u003Ctitle id=\u0022cap-title\u0022\u003EOran\u017Eov\u00FD diskov\u00FD kondenz\u00E1tor bez potla\u010De\u003C/title\u003E\n  \u003Cdesc id=\u0022cap-description\u0022\u003E\u0160tylizovan\u00E1 s\u00FA\u010Diastka pre gitarov\u00E9 sch\u00E9my zapojenia pod\u013Ea dodanej fotografie. Telo bez potla\u010De a bez vidite\u013En\u00FDch textov, pripraven\u00E9 na doplnenie hodnoty. Prieh\u013Eadn\u00E9 pozadie. Body pripojenia: (112, 292), (208, 292).\u003C/desc\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022cap-body\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220.75\u0022 y2=\u00221\u0022\u003E\n      \u003Cstop offset=\u00220\u0022 stop-color=\u0022#e58f53\u0022/\u003E\u003Cstop offset=\u00220.55\u0022 stop-color=\u0022#d47a40\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#b86635\u0022/\u003E\n    \u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022cap-wire\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\n      \u003Cstop stop-color=\u0022#92999d\u0022/\u003E\u003Cstop offset=\u00220.42\u0022 stop-color=\u0022#f1f3f2\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#9ca3a7\u0022/\u003E\n    \u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg\u003E\u003Cpath id=\u0022terminal-1\u0022 d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M112 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\n\u003Cpath id=\u0022terminal-2\u0022 d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022#5c6266\u0022 stroke-width=\u00229\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003Cpath d=\u0022M208 198 V292\u0022 fill=\u0022none\u0022 stroke=\u0022url(#cap-wire)\u0022 stroke-width=\u00226\u0022 stroke-linecap=\u0022round\u0022/\u003E\u003C/g\u003E\n  \u003Cg stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath d=\u0022M65 111 C65 59 106 25 160 25 C214 25 255 59 255 111 C255 150 234 171 219 181 Q211 188 214 204 Q208 212 202 202 C192 186 181 191 160 191 C139 191 128 186 118 202 Q112 212 106 204 Q109 188 101 181 C86 171 65 150 65 111Z\u0022 fill=\u0022url(#cap-body)\u0022 stroke=\u0022#a65d32\u0022 stroke-width=\u00222.4\u0022/\u003E\n    \u003Cpath d=\u0022M77 92 Q89 43 146 36\u0022 fill=\u0022none\u0022 stroke=\u0022#f3b98e\u0022 stroke-opacity=\u00220.65\u0022 stroke-width=\u00223\u0022/\u003E\n\u003C/g\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": null,
+          "valuePosition": {
+            "x": 46.242188,
+            "y": 6.2070312
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 0,
+            "y": 0
+          },
+          "schemePosition": {
+            "x": 1222,
+            "y": 760
+          },
+          "classType": "CircuitPart",
+          "name": "Capacitor",
+          "description": "",
+          "points": {
+            "$id": "99",
+            "$values": [
+              {
+                "$ref": "96"
+              },
+              {
+                "$ref": "97"
+              }
+            ]
+          }
+        },
+        {
+          "$id": "100",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "101",
+            "$values": [
+              {
+                "$id": "102",
+                "label": "State",
+                "states": {
+                  "$id": "103",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "104",
+            "$values": [
+              {
+                "$id": "105",
+                "$type": "output",
+                "point1": {
+                  "$id": "106",
+                  "label": "Line",
+                  "localPosition": {
+                    "x": 59.84375,
+                    "y": 10.4609375
+                  },
+                  "owner": {
+                    "$ref": "100"
+                  }
+                },
+                "point2": {
+                  "$id": "107",
+                  "label": "Ground",
+                  "localPosition": {
+                    "x": 110.58594,
+                    "y": 46.984375
+                  },
+                  "owner": {
+                    "$ref": "100"
+                  }
+                },
+                "inputImpedance": 1000000,
+                "name": "Output",
+                "showValue": false,
+                "valuePosition": {
+                  "x": 85.21484,
+                  "y": 28.722656
+                }
+              }
+            ]
+          },
+          "id": "d5b848db-d85f-421a-86fd-46720d24602a",
+          "width": 120,
+          "height": 130,
+          "tags": {
+            "$id": "108",
+            "$values": [
+              "input jack",
+              "jack",
+              "input",
+              "output",
+              "output jack"
+            ]
+          },
+          "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 200 200\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;\u0022\u003E\n    \u003Cpath d=\u0022M77.274,18.657C77.274,10.508 83.89,3.892 92.039,3.892C100.188,3.892 106.804,10.508 106.804,18.657L106.804,53.376C106.804,61.525 100.188,68.142 92.039,68.142C83.89,68.142 77.274,61.525 77.274,53.376L77.274,18.657Z\u0022 style=\u0022fill:rgb(167,167,167);stroke:black;stroke-width:4.17px;\u0022/\u003E\n    \u003Cpath d=\u0022M92.039,36.15C136.181,36.15 172.018,71.987 172.018,116.129C172.018,160.271 136.181,196.108 92.039,196.108C47.897,196.108 12.06,160.271 12.06,116.129C12.06,71.987 47.897,36.15 92.039,36.15ZM92.039,86.598C75.74,86.598 62.508,99.831 62.508,116.129C62.508,132.428 75.74,145.66 92.039,145.66C108.337,145.66 121.57,132.428 121.57,116.129C121.57,99.831 108.337,86.598 92.039,86.598Z\u0022 style=\u0022fill:rgb(200,140,92);stroke:black;stroke-width:4.17px;\u0022/\u003E\n    \u003Cpath d=\u0022M138.795,105.29C139.601,108.773 140.026,112.402 140.026,116.129C140.026,142.614 118.524,164.117 92.039,164.117C65.554,164.117 44.051,142.614 44.051,116.129C44.051,89.644 65.554,68.142 92.039,68.142C104.111,68.142 115.149,72.609 123.586,79.98L164.979,52.354C171.757,47.83 180.933,49.66 185.457,56.438C189.981,63.216 188.151,72.392 181.373,76.916L139.683,104.741C139.391,104.935 139.095,105.118 138.795,105.29ZM92.039,86.598C75.74,86.598 62.508,99.831 62.508,116.129C62.508,132.428 75.74,145.66 92.039,145.66C108.337,145.66 121.57,132.428 121.57,116.129C121.57,99.831 108.337,86.598 92.039,86.598Z\u0022 style=\u0022fill:rgb(167,167,167);stroke:black;stroke-width:4.17px;\u0022/\u003E\n    \u003Cg\u003E\n        \u003Cpath d=\u0022M173.018,56L173.018,65\u0022 style=\u0022fill:none;stroke:black;stroke-width:2.08px;\u0022/\u003E\n        \u003Cpath d=\u0022M170.018,71L176.018,71\u0022 style=\u0022fill:none;stroke:black;stroke-width:2.08px;\u0022/\u003E\n        \u003Cpath d=\u0022M168.518,68L177.518,68\u0022 style=\u0022fill:none;stroke:black;stroke-width:2.08px;\u0022/\u003E\n        \u003Cpath d=\u0022M166.018,65L180.018,65\u0022 style=\u0022fill:none;stroke:black;stroke-width:2.08px;\u0022/\u003E\n    \u003C/g\u003E\n\u003C/svg\u003E\n",
+          "customTextValue": null,
+          "valuePosition": {
+            "x": 120,
+            "y": 80
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 3.5703125,
+            "y": 4.9257812
+          },
+          "schemePosition": {
+            "x": 1436.4297,
+            "y": 930.0742
+          },
+          "classType": "CircuitPart",
+          "name": "Mono jack socket",
+          "description": "Classic input/output jack for guitar in mono.",
+          "points": {
+            "$id": "109",
+            "$values": [
+              {
+                "$ref": "106"
+              },
+              {
+                "$ref": "107"
+              }
+            ]
+          }
+        },
+        {
+          "$id": "110",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "111",
+            "$values": [
+              {
+                "$id": "112",
+                "label": "State",
+                "states": {
+                  "$id": "113",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "114",
+            "$values": []
+          },
+          "id": "f49c46ec-bb69-4498-93ee-a6cd1432ace2",
+          "width": 147,
+          "height": 69,
+          "tags": {
+            "$id": "115",
+            "$values": [
+              "text",
+              "label"
+            ]
+          },
+          "svgMarkup": "",
+          "customTextValue": "neck",
+          "valuePosition": {
+            "x": 77.53906,
+            "y": 21.417969
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 0.47265625,
+            "y": 1.0390625
+          },
+          "schemePosition": {
+            "x": 226.02734,
+            "y": 549.46094
+          },
+          "classType": "CircuitPart",
+          "name": "Text",
+          "description": "Just text element. You can use it to add only text information in the schema.",
+          "points": {
+            "$id": "116",
+            "$values": []
+          }
+        },
+        {
+          "$id": "117",
+          "$type": "circuitPart",
+          "stateGroups": {
+            "$id": "118",
+            "$values": [
+              {
+                "$id": "119",
+                "label": "State",
+                "states": {
+                  "$id": "120",
+                  "$values": []
+                },
+                "activeState": null
+              }
+            ]
+          },
+          "connectionPairs": {
+            "$id": "121",
+            "$values": []
+          },
+          "id": "f49c46ec-bb69-4498-93ee-a6cd1432ace2",
+          "width": 147,
+          "height": 69,
+          "tags": {
+            "$id": "122",
+            "$values": [
+              "text",
+              "label"
+            ]
+          },
+          "svgMarkup": "",
+          "customTextValue": "bridge",
+          "valuePosition": {
+            "x": 77.53906,
+            "y": 21.417969
+          },
+          "svgRotation": 0,
+          "svgLocalPosition": {
+            "x": 0.47265625,
+            "y": 1.0390625
+          },
+          "schemePosition": {
+            "x": 626.02734,
+            "y": 549.46094
+          },
+          "classType": "CircuitPart",
+          "name": "Text",
+          "description": "Just text element. You can use it to add only text information in the schema.",
+          "points": {
+            "$id": "123",
+            "$values": []
+          }
+        },
+        {
+          "$id": "124",
+          "$type": "cable",
+          "color": "#e6a433",
+          "bendPoints": {
+            "$id": "125",
+            "$values": [
+              {
+                "x": 925,
+                "y": 920,
+                "isRounded": true
+              },
+              {
+                "x": 1490,
+                "y": 920,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 1",
+          "description": "",
+          "points": {
+            "$id": "126",
+            "$values": [
+              {
+                "$id": "127",
+                "label": "",
+                "localPosition": {
+                  "x": 899.1914,
+                  "y": 833.7578
+                },
+                "owner": {
+                  "$ref": "124"
+                }
+              },
+              {
+                "$id": "128",
+                "label": "",
+                "localPosition": {
+                  "x": 1496.2734,
+                  "y": 940.53516
+                },
+                "owner": {
+                  "$ref": "124"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "129",
+          "$type": "cable",
+          "color": "#0fff1e",
+          "bendPoints": {
+            "$id": "130",
+            "$values": [
+              {
+                "x": 890,
+                "y": 880,
+                "isRounded": true
+              },
+              {
+                "x": 1103,
+                "y": 880,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 2",
+          "description": "",
+          "points": {
+            "$id": "131",
+            "$values": [
+              {
+                "$id": "132",
+                "label": "",
+                "localPosition": {
+                  "x": 865.78906,
+                  "y": 831.41016
+                },
+                "owner": {
+                  "$ref": "129"
+                }
+              },
+              {
+                "$id": "133",
+                "label": "",
+                "localPosition": {
+                  "x": 1099.1914,
+                  "y": 833.7578
+                },
+                "owner": {
+                  "$ref": "129"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "134",
+          "$type": "cable",
+          "color": "#0fff1e",
+          "bendPoints": {
+            "$id": "135",
+            "$values": [
+              {
+                "x": 1160,
+                "y": 870,
+                "isRounded": true
+              },
+              {
+                "x": 1240,
+                "y": 870,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 3",
+          "description": "",
+          "points": {
+            "$id": "136",
+            "$values": [
+              {
+                "$id": "137",
+                "label": "",
+                "localPosition": {
+                  "x": 1132.3203,
+                  "y": 831.6719
+                },
+                "owner": {
+                  "$ref": "134"
+                }
+              },
+              {
+                "$id": "138",
+                "label": "",
+                "localPosition": {
+                  "x": 1253.9102,
+                  "y": 836.10547
+                },
+                "owner": {
+                  "$ref": "134"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "139",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "140",
+            "$values": [
+              {
+                "x": 1340,
+                "y": 835,
+                "isRounded": true
+              },
+              {
+                "x": 1340,
+                "y": 706,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 4",
+          "description": "",
+          "points": {
+            "$id": "141",
+            "$values": [
+              {
+                "$id": "142",
+                "label": "",
+                "localPosition": {
+                  "x": 1287.2695,
+                  "y": 834.66016
+                },
+                "owner": {
+                  "$ref": "139"
+                }
+              },
+              {
+                "$id": "143",
+                "label": "",
+                "localPosition": {
+                  "x": 1123.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "139"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "144",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "145",
+            "$values": [
+              {
+                "x": 990,
+                "y": 843,
+                "isRounded": true
+              },
+              {
+                "x": 990,
+                "y": 706,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 5",
+          "description": "",
+          "points": {
+            "$id": "146",
+            "$values": [
+              {
+                "$id": "147",
+                "label": "",
+                "localPosition": {
+                  "x": 932.3203,
+                  "y": 831.6719
+                },
+                "owner": {
+                  "$ref": "144"
+                }
+              },
+              {
+                "$id": "148",
+                "label": "",
+                "localPosition": {
+                  "x": 923.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "144"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "149",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "150",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 6",
+          "description": "",
+          "points": {
+            "$id": "151",
+            "$values": [
+              {
+                "$id": "152",
+                "label": "",
+                "localPosition": {
+                  "x": 923.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "149"
+                }
+              },
+              {
+                "$id": "153",
+                "label": "",
+                "localPosition": {
+                  "x": 1123.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "149"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "154",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "155",
+            "$values": [
+              {
+                "x": 1180,
+                "y": 660,
+                "isRounded": true
+              },
+              {
+                "x": 1550,
+                "y": 660,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 7",
+          "description": "",
+          "points": {
+            "$id": "156",
+            "$values": [
+              {
+                "$id": "157",
+                "label": "",
+                "localPosition": {
+                  "x": 1123.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "154"
+                }
+              },
+              {
+                "$id": "158",
+                "label": "",
+                "localPosition": {
+                  "x": 1547.0156,
+                  "y": 977.0586
+                },
+                "owner": {
+                  "$ref": "154"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "159",
+          "$type": "cable",
+          "color": "#b6d228",
+          "bendPoints": {
+            "$id": "160",
+            "$values": [
+              {
+                "x": 830,
+                "y": 278,
+                "isRounded": true
+              },
+              {
+                "x": 830,
+                "y": 650,
+                "isRounded": true
+              },
+              {
+                "x": 753,
+                "y": 650,
+                "isRounded": true
+              },
+              {
+                "x": 753,
+                "y": 746,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 8",
+          "description": "",
+          "points": {
+            "$id": "161",
+            "$values": [
+              {
+                "$id": "162",
+                "label": "",
+                "localPosition": {
+                  "x": 781,
+                  "y": 277.78
+                },
+                "owner": {
+                  "$ref": "159"
+                }
+              },
+              {
+                "$id": "163",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 745.97
+                },
+                "owner": {
+                  "$ref": "159"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "164",
+          "$type": "cable",
+          "color": "#b6d228",
+          "bendPoints": {
+            "$id": "165",
+            "$values": [
+              {
+                "x": 420,
+                "y": 640,
+                "isRounded": true
+              },
+              {
+                "x": 680,
+                "y": 640,
+                "isRounded": true
+              },
+              {
+                "x": 680,
+                "y": 772,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 9",
+          "description": "",
+          "points": {
+            "$id": "166",
+            "$values": [
+              {
+                "$id": "167",
+                "label": "",
+                "localPosition": {
+                  "x": 353.6953,
+                  "y": 321.19922
+                },
+                "owner": {
+                  "$ref": "164"
+                }
+              },
+              {
+                "$id": "168",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 772.57
+                },
+                "owner": {
+                  "$ref": "164"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "169",
+          "$type": "cable",
+          "color": "#e6a433",
+          "bendPoints": {
+            "$id": "170",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 10",
+          "description": "",
+          "points": {
+            "$id": "171",
+            "$values": [
+              {
+                "$id": "172",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 772.57
+                },
+                "owner": {
+                  "$ref": "169"
+                }
+              },
+              {
+                "$id": "173",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 799.17
+                },
+                "owner": {
+                  "$ref": "169"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "174",
+          "$type": "cable",
+          "color": "#e6a433",
+          "bendPoints": {
+            "$id": "175",
+            "$values": [
+              {
+                "x": 660,
+                "y": 799,
+                "isRounded": true
+              },
+              {
+                "x": 660,
+                "y": 920,
+                "isRounded": true
+              },
+              {
+                "x": 860,
+                "y": 920,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 11",
+          "description": "",
+          "points": {
+            "$id": "176",
+            "$values": [
+              {
+                "$id": "177",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 799.17
+                },
+                "owner": {
+                  "$ref": "174"
+                }
+              },
+              {
+                "$id": "178",
+                "label": "",
+                "localPosition": {
+                  "x": 865.78906,
+                  "y": 831.41016
+                },
+                "owner": {
+                  "$ref": "174"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "179",
+          "$type": "cable",
+          "color": "#8a8a8a",
+          "bendPoints": {
+            "$id": "180",
+            "$values": [
+              {
+                "x": 400,
+                "y": 330,
+                "isRounded": true
+              },
+              {
+                "x": 400,
+                "y": 834,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 12",
+          "description": "",
+          "points": {
+            "$id": "181",
+            "$values": [
+              {
+                "$id": "182",
+                "label": "",
+                "localPosition": {
+                  "x": 353.23828,
+                  "y": 276.40625
+                },
+                "owner": {
+                  "$ref": "179"
+                }
+              },
+              {
+                "$id": "183",
+                "label": "",
+                "localPosition": {
+                  "x": 515.64,
+                  "y": 834.64
+                },
+                "owner": {
+                  "$ref": "179"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "184",
+          "$type": "cable",
+          "color": "#8a8a8a",
+          "bendPoints": {
+            "$id": "185",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 13",
+          "description": "",
+          "points": {
+            "$id": "186",
+            "$values": [
+              {
+                "$id": "187",
+                "label": "",
+                "localPosition": {
+                  "x": 515.64,
+                  "y": 808.04
+                },
+                "owner": {
+                  "$ref": "184"
+                }
+              },
+              {
+                "$id": "188",
+                "label": "",
+                "localPosition": {
+                  "x": 602.41003,
+                  "y": 852.37
+                },
+                "owner": {
+                  "$ref": "184"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "189",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "190",
+            "$values": []
+          },
+          "classType": "CablePart",
+          "name": "Cable 14",
+          "description": "",
+          "points": {
+            "$id": "191",
+            "$values": [
+              {
+                "$id": "192",
+                "label": "",
+                "localPosition": {
+                  "x": 515.64,
+                  "y": 754.83997
+                },
+                "owner": {
+                  "$ref": "189"
+                }
+              },
+              {
+                "$id": "193",
+                "label": "",
+                "localPosition": {
+                  "x": 515.64,
+                  "y": 781.44
+                },
+                "owner": {
+                  "$ref": "189"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "194",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "195",
+            "$values": [
+              {
+                "x": 480,
+                "y": 755,
+                "isRounded": true
+              },
+              {
+                "x": 480,
+                "y": 615,
+                "isRounded": true
+              },
+              {
+                "x": 880,
+                "y": 615,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 15",
+          "description": "",
+          "points": {
+            "$id": "196",
+            "$values": [
+              {
+                "$id": "197",
+                "label": "",
+                "localPosition": {
+                  "x": 515.64,
+                  "y": 754.83997
+                },
+                "owner": {
+                  "$ref": "194"
+                }
+              },
+              {
+                "$id": "198",
+                "label": "",
+                "localPosition": {
+                  "x": 923.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "194"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$id": "199",
+          "$type": "cable",
+          "color": "#000000",
+          "bendPoints": {
+            "$id": "200",
+            "$values": [
+              {
+                "x": 937,
+                "y": 276,
+                "isRounded": true
+              }
+            ]
+          },
+          "classType": "CablePart",
+          "name": "Cable 16",
+          "description": "",
+          "points": {
+            "$id": "201",
+            "$values": [
+              {
+                "$id": "202",
+                "label": "",
+                "localPosition": {
+                  "x": 780.33997,
+                  "y": 322.22
+                },
+                "owner": {
+                  "$ref": "199"
+                }
+              },
+              {
+                "$id": "203",
+                "label": "",
+                "localPosition": {
+                  "x": 923.3242,
+                  "y": 694.5781
+                },
+                "owner": {
+                  "$ref": "199"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "connections": {
+    "$id": "204",
+    "$values": [
+      {
+        "$id": "205",
+        "from": {
+          "$ref": "12"
+        },
+        "to": {
+          "$ref": "182"
+        }
+      },
+      {
+        "$id": "206",
+        "from": {
+          "$ref": "11"
+        },
+        "to": {
+          "$ref": "167"
+        }
+      },
+      {
+        "$id": "207",
+        "from": {
+          "$ref": "22"
+        },
+        "to": {
+          "$ref": "202"
+        }
+      },
+      {
+        "$id": "208",
+        "from": {
+          "$ref": "21"
+        },
+        "to": {
+          "$ref": "162"
+        }
+      },
+      {
+        "$id": "209",
+        "from": {
+          "$ref": "43"
+        },
+        "to": {
+          "$ref": "192"
+        }
+      },
+      {
+        "$id": "210",
+        "from": {
+          "$ref": "43"
+        },
+        "to": {
+          "$ref": "197"
+        }
+      },
+      {
+        "$id": "211",
+        "from": {
+          "$ref": "51"
+        },
+        "to": {
+          "$ref": "193"
+        }
+      },
+      {
+        "$id": "212",
+        "from": {
+          "$ref": "59"
+        },
+        "to": {
+          "$ref": "187"
+        }
+      },
+      {
+        "$id": "213",
+        "from": {
+          "$ref": "33"
+        },
+        "to": {
+          "$ref": "183"
+        }
+      },
+      {
+        "$id": "214",
+        "from": {
+          "$ref": "37"
+        },
+        "to": {
+          "$ref": "163"
+        }
+      },
+      {
+        "$id": "215",
+        "from": {
+          "$ref": "38"
+        },
+        "to": {
+          "$ref": "168"
+        }
+      },
+      {
+        "$id": "216",
+        "from": {
+          "$ref": "38"
+        },
+        "to": {
+          "$ref": "172"
+        }
+      },
+      {
+        "$id": "217",
+        "from": {
+          "$ref": "46"
+        },
+        "to": {
+          "$ref": "173"
+        }
+      },
+      {
+        "$id": "218",
+        "from": {
+          "$ref": "46"
+        },
+        "to": {
+          "$ref": "177"
+        }
+      },
+      {
+        "$id": "219",
+        "from": {
+          "$ref": "62"
+        },
+        "to": {
+          "$ref": "188"
+        }
+      },
+      {
+        "$id": "220",
+        "from": {
+          "$ref": "72"
+        },
+        "to": {
+          "$ref": "132"
+        }
+      },
+      {
+        "$id": "221",
+        "from": {
+          "$ref": "72"
+        },
+        "to": {
+          "$ref": "178"
+        }
+      },
+      {
+        "$id": "222",
+        "from": {
+          "$ref": "73"
+        },
+        "to": {
+          "$ref": "127"
+        }
+      },
+      {
+        "$id": "223",
+        "from": {
+          "$ref": "74"
+        },
+        "to": {
+          "$ref": "147"
+        }
+      },
+      {
+        "$id": "224",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "148"
+        }
+      },
+      {
+        "$id": "225",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "152"
+        }
+      },
+      {
+        "$id": "226",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "198"
+        }
+      },
+      {
+        "$id": "227",
+        "from": {
+          "$ref": "77"
+        },
+        "to": {
+          "$ref": "203"
+        }
+      },
+      {
+        "$id": "228",
+        "from": {
+          "$ref": "85"
+        },
+        "to": {
+          "$ref": "133"
+        }
+      },
+      {
+        "$id": "229",
+        "from": {
+          "$ref": "86"
+        },
+        "to": {
+          "$ref": "137"
+        }
+      },
+      {
+        "$id": "230",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "143"
+        }
+      },
+      {
+        "$id": "231",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "153"
+        }
+      },
+      {
+        "$id": "232",
+        "from": {
+          "$ref": "89"
+        },
+        "to": {
+          "$ref": "157"
+        }
+      },
+      {
+        "$id": "233",
+        "from": {
+          "$ref": "96"
+        },
+        "to": {
+          "$ref": "138"
+        }
+      },
+      {
+        "$id": "234",
+        "from": {
+          "$ref": "97"
+        },
+        "to": {
+          "$ref": "142"
+        }
+      },
+      {
+        "$id": "235",
+        "from": {
+          "$ref": "106"
+        },
+        "to": {
+          "$ref": "128"
+        }
+      },
+      {
+        "$id": "236",
+        "from": {
+          "$ref": "107"
+        },
+        "to": {
+          "$ref": "158"
+        }
+      },
+      {
+        "$id": "237",
+        "from": {
+          "$ref": "127"
+        },
+        "to": {
+          "$ref": "73"
+        }
+      },
+      {
+        "$id": "238",
+        "from": {
+          "$ref": "128"
+        },
+        "to": {
+          "$ref": "106"
+        }
+      },
+      {
+        "$id": "239",
+        "from": {
+          "$ref": "132"
+        },
+        "to": {
+          "$ref": "72"
+        }
+      },
+      {
+        "$id": "240",
+        "from": {
+          "$ref": "133"
+        },
+        "to": {
+          "$ref": "85"
+        }
+      },
+      {
+        "$id": "241",
+        "from": {
+          "$ref": "137"
+        },
+        "to": {
+          "$ref": "86"
+        }
+      },
+      {
+        "$id": "242",
+        "from": {
+          "$ref": "138"
+        },
+        "to": {
+          "$ref": "96"
+        }
+      },
+      {
+        "$id": "243",
+        "from": {
+          "$ref": "142"
+        },
+        "to": {
+          "$ref": "97"
+        }
+      },
+      {
+        "$id": "244",
+        "from": {
+          "$ref": "143"
+        },
+        "to": {
+          "$ref": "89"
+        }
+      },
+      {
+        "$id": "245",
+        "from": {
+          "$ref": "147"
+        },
+        "to": {
+          "$ref": "74"
+        }
+      },
+      {
+        "$id": "246",
+        "from": {
+          "$ref": "148"
+        },
+        "to": {
+          "$ref": "77"
+        }
+      },
+      {
+        "$id": "247",
+        "from": {
+          "$ref": "152"
+        },
+        "to": {
+          "$ref": "77"
+        }
+      },
+      {
+        "$id": "248",
+        "from": {
+          "$ref": "153"
+        },
+        "to": {
+          "$ref": "89"
+        }
+      },
+      {
+        "$id": "249",
+        "from": {
+          "$ref": "157"
+        },
+        "to": {
+          "$ref": "89"
+        }
+      },
+      {
+        "$id": "250",
+        "from": {
+          "$ref": "158"
+        },
+        "to": {
+          "$ref": "107"
+        }
+      },
+      {
+        "$id": "251",
+        "from": {
+          "$ref": "162"
+        },
+        "to": {
+          "$ref": "21"
+        }
+      },
+      {
+        "$id": "252",
+        "from": {
+          "$ref": "163"
+        },
+        "to": {
+          "$ref": "37"
+        }
+      },
+      {
+        "$id": "253",
+        "from": {
+          "$ref": "167"
+        },
+        "to": {
+          "$ref": "11"
+        }
+      },
+      {
+        "$id": "254",
+        "from": {
+          "$ref": "168"
+        },
+        "to": {
+          "$ref": "38"
+        }
+      },
+      {
+        "$id": "255",
+        "from": {
+          "$ref": "172"
+        },
+        "to": {
+          "$ref": "38"
+        }
+      },
+      {
+        "$id": "256",
+        "from": {
+          "$ref": "173"
+        },
+        "to": {
+          "$ref": "46"
+        }
+      },
+      {
+        "$id": "257",
+        "from": {
+          "$ref": "177"
+        },
+        "to": {
+          "$ref": "46"
+        }
+      },
+      {
+        "$id": "258",
+        "from": {
+          "$ref": "178"
+        },
+        "to": {
+          "$ref": "72"
+        }
+      },
+      {
+        "$id": "259",
+        "from": {
+          "$ref": "182"
+        },
+        "to": {
+          "$ref": "12"
+        }
+      },
+      {
+        "$id": "260",
+        "from": {
+          "$ref": "183"
+        },
+        "to": {
+          "$ref": "33"
+        }
+      },
+      {
+        "$id": "261",
+        "from": {
+          "$ref": "187"
+        },
+        "to": {
+          "$ref": "59"
+        }
+      },
+      {
+        "$id": "262",
+        "from": {
+          "$ref": "188"
+        },
+        "to": {
+          "$ref": "62"
+        }
+      },
+      {
+        "$id": "263",
+        "from": {
+          "$ref": "192"
+        },
+        "to": {
+          "$ref": "43"
+        }
+      },
+      {
+        "$id": "264",
+        "from": {
+          "$ref": "193"
+        },
+        "to": {
+          "$ref": "51"
+        }
+      },
+      {
+        "$id": "265",
+        "from": {
+          "$ref": "197"
+        },
+        "to": {
+          "$ref": "43"
+        }
+      },
+      {
+        "$id": "266",
+        "from": {
+          "$ref": "198"
+        },
+        "to": {
+          "$ref": "77"
+        }
+      },
+      {
+        "$id": "267",
+        "from": {
+          "$ref": "202"
+        },
+        "to": {
+          "$ref": "22"
+        }
+      },
+      {
+        "$id": "268",
+        "from": {
+          "$ref": "203"
+        },
+        "to": {
+          "$ref": "77"
+        }
+      }
+    ]
+  }
+}

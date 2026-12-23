@@ -1,0 +1,108 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": []
+        },
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "coil",
+        "point1": {
+          "$id": "7",
+          "label": "Source",
+          "localPosition": {
+            "x": 181,
+            "y": 180.28
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "9",
+          "label": "Ground",
+          "localPosition": {
+            "x": 180.34,
+            "y": 224.72
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "North",
+        "resistance": 6000,
+        "inductance": 2.5,
+        "name": "Coil",
+        "showValue": false,
+        "valuePosition": {
+          "x": 180.67,
+          "y": 202.5
+        }
+      }
+    ]
+  },
+  "id": "55de2c72-1df6-4661-9f9a-2d9bb903e54c",
+  "width": 200,
+  "height": 405,
+  "tags": {
+    "$id": "11",
+    "$values": [
+      "single coil",
+      "pickup",
+      "telecaster",
+      "2 cable"
+    ]
+  },
+  "svgMarkup": "\u003C?xml version=\u00221.0\u0022 encoding=\u0022UTF-8\u0022 standalone=\u0022no\u0022?\u003E\n\u003C!DOCTYPE svg PUBLIC \u0022-//W3C//DTD SVG 1.1//EN\u0022 \u0022http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\u0022\u003E\n\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 152 308\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xmlns:xlink=\u0022http://www.w3.org/1999/xlink\u0022 xml:space=\u0022preserve\u0022 xmlns:affinity=\u0022https://www.affinity.studio/\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;\u0022\u003E\n    \u003Cg transform=\u0022matrix(0,-0.46,0.46,0,-27.6,323.84)\u0022\u003E\n        \u003Cpath d=\u0022M371,67L650,158L650,300L555,385L183,385L88,300L88,158L371,67Z\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:4px;\u0022/\u003E\n        \u003Ccircle cx=\u0022371\u0022 cy=\u002299\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022371\u0022 cy=\u002299\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022205\u0022 cy=\u0022355\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022205\u0022 cy=\u0022355\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022536\u0022 cy=\u0022353\u0022 r=\u002216\u0022 style=\u0022fill:rgb(24,22,21);stroke:rgb(166,98,48);stroke-width:3px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022536\u0022 cy=\u0022353\u0022 r=\u002211\u0022 style=\u0022fill:white;stroke:rgb(70,45,28);stroke-width:1.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Cpath d=\u0022M129,145L610,145C658,145 697,184 697,232C697,280 658,319 610,319L129,319C81,319 42,280 42,232C42,184 81,145 129,145Z\u0022 style=\u0022fill:url(#_Linear1);stroke:rgb(20,20,21);stroke-width:4px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Cpath d=\u0022M129,152L610,152C654,152 690,188 690,232\u0022 style=\u0022fill:none;stroke:rgb(112,112,115);stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022119\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial2);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022219\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial3);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022319\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial4);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022418\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial5);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022518\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial6);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022618\u0022 cy=\u0022232\u0022 r=\u002223\u0022 style=\u0022fill:url(#_Radial7);stroke:rgb(70,70,72);stroke-width:2.5px;stroke-linejoin:miter;\u0022/\u003E\n        \u003Ccircle cx=\u0022369\u0022 cy=\u0022231\u0022 r=\u002213\u0022 style=\u0022fill:rgb(8,8,8);\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg opacity=\u00220\u0022\u003E\n        \u003Ccircle id=\u0022pin-ground\u0022 cx=\u0022139.84\u0022 cy=\u0022181.24\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-tap\u0022 cx=\u0022139.84\u0022 cy=\u0022153.18\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n        \u003Ccircle id=\u0022pin-full\u0022 cx=\u0022139.84\u0022 cy=\u0022125.12\u0022 r=\u00226.466\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\n    \u003C/g\u003E\n    \u003Cg transform=\u0022matrix(1,0,0,1,0,9.257783)\u0022\u003E\n        \u003Cg opacity=\u00220\u0022\u003E\n            \u003Cg id=\u0022pin-white\u0022 transform=\u0022matrix(1,0,0,1,-2.469147,2.002418)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n            \u003Cg id=\u0022pin-red\u0022 transform=\u0022matrix(1,0,0,1,-2.756043,18.928035)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n            \u003Cg id=\u0022pin-black\u0022 transform=\u0022matrix(1,0,0,1,-2.912456,35.853651)\u0022\u003E\n                \u003Ccircle cx=\u0022140.05\u0022 cy=\u0022125.814\u0022 r=\u00225.112\u0022 style=\u0022fill:rgb(131,130,255);\u0022/\u003E\n            \u003C/g\u003E\n        \u003C/g\u003E\n    \u003C/g\u003E\n    \u003Cdefs\u003E\n        \u003ClinearGradient id=\u0022_Linear1\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(0,174,-174,0,0,145)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(78,78,80);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.12\u0022 style=\u0022stop-color:rgb(56,56,58);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.85\u0022 style=\u0022stop-color:rgb(48,48,50);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(34,34,36);stop-opacity:1\u0022/\u003E\u003C/linearGradient\u003E\n        \u003CradialGradient id=\u0022_Radial2\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,119,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial3\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,219,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial4\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,319,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial5\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,418,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial6\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,518,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n        \u003CradialGradient id=\u0022_Radial7\u0022 cx=\u00220\u0022 cy=\u00220\u0022 r=\u00221\u0022 gradientUnits=\u0022userSpaceOnUse\u0022 gradientTransform=\u0022matrix(23,0,0,23,618,232)\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(146,146,146);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00220.6\u0022 style=\u0022stop-color:rgb(178,178,178);stop-opacity:1\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(206,206,206);stop-opacity:1\u0022/\u003E\u003C/radialGradient\u003E\n    \u003C/defs\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 120,
+    "y": 80
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "Singlecoil pickup tele bridge",
+  "description": "Classic Telecaster bridge single coil pickup with two wires: Source (white) and Ground (black).",
+  "points": {
+    "$id": "12",
+    "$values": [
+      {
+        "$ref": "9"
+      },
+      {
+        "$ref": "7"
+      }
+    ]
+  }
+}
