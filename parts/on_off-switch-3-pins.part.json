@@ -24,8 +24,8 @@
                           "$id": "9",
                           "label": "a-center",
                           "localPosition": {
-                            "x": 37.9,
-                            "y": 84.7
+                            "x": 24.61,
+                            "y": 55.16
                           },
                           "owner": {
                             "$ref": "1"
@@ -39,8 +39,8 @@
                           "$id": "11",
                           "label": "a-off",
                           "localPosition": {
-                            "x": 38,
-                            "y": 33.9
+                            "x": 24.68,
+                            "y": 22.17
                           },
                           "owner": {
                             "$ref": "1"
@@ -74,8 +74,8 @@
                           "$id": "17",
                           "label": "a-on",
                           "localPosition": {
-                            "x": 39.6,
-                            "y": 135.2
+                            "x": 25.71,
+                            "y": 87.95
                           },
                           "owner": {
                             "$ref": "1"
@@ -104,8 +104,8 @@
     "$values": []
   },
   "id": "5eb4da43-1a87-4f42-a6b4-f9e3635c229b",
-  "width": 77,
-  "height": 172,
+  "width": 50,
+  "height": 112,
   "tags": {
     "$id": "20",
     "$values": [

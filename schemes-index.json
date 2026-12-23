@@ -47,5 +47,22 @@
       "blend",
       "mix"
     ]
+  },
+  {
+    "file": "sss-gilmour-mod-(7-way-strat)--2-tone--1-volume.scheme.json",
+    "name": "SSS Gilmour mod (7-way Strat), 2 tone, 1 volume",
+    "description": "Named after David Gilmour and his black Stratocaster. An on/off switch adds the neck pickup to any position of the standard 5-way switch by feeding it straight to the volume pot input.\n\nAll five stock tones stay. With the switch on you get two extra parallel combinations: neck + bridge (position 1) and all three pickups (position 2).",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "stratocaster",
+      "fender",
+      "toggle switch",
+      "parallel",
+      "neck",
+      "bridge",
+      "custom"
+    ]
   }
 ]

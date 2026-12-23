@@ -24,8 +24,8 @@
                           "$id": "9",
                           "label": "a-center",
                           "localPosition": {
-                            "x": 37.9,
-                            "y": 84.7
+                            "x": 24.58,
+                            "y": 55.16
                           },
                           "owner": {
                             "$ref": "1"
@@ -39,8 +39,8 @@
                           "$id": "11",
                           "label": "a-off",
                           "localPosition": {
-                            "x": 38,
-                            "y": 33.9
+                            "x": 24.64,
+                            "y": 22.22
                           },
                           "owner": {
                             "$ref": "1"
@@ -62,8 +62,8 @@
                           "$id": "15",
                           "label": "b-center",
                           "localPosition": {
-                            "x": 88.8,
-                            "y": 84.8
+                            "x": 57.58,
+                            "y": 55.22
                           },
                           "owner": {
                             "$ref": "1"
@@ -77,8 +77,8 @@
                           "$id": "17",
                           "label": "b-off",
                           "localPosition": {
-                            "x": 88,
-                            "y": 33.5
+                            "x": 57.06,
+                            "y": 21.96
                           },
                           "owner": {
                             "$ref": "1"
@@ -112,8 +112,8 @@
                           "$id": "23",
                           "label": "a-on",
                           "localPosition": {
-                            "x": 39.6,
-                            "y": 135.2
+                            "x": 25.68,
+                            "y": 87.9
                           },
                           "owner": {
                             "$ref": "1"
@@ -138,8 +138,8 @@
                           "$id": "27",
                           "label": "b-on",
                           "localPosition": {
-                            "x": 89.5,
-                            "y": 134.7
+                            "x": 58.04,
+                            "y": 87.58
                           },
                           "owner": {
                             "$ref": "1"
@@ -168,8 +168,8 @@
     "$values": []
   },
   "id": "93409015-87fa-4127-8b8b-d653754c40e0",
-  "width": 128,
-  "height": 172,
+  "width": 83,
+  "height": 112,
   "tags": {
     "$id": "30",
     "$values": [
