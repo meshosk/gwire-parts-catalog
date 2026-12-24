@@ -148,6 +148,34 @@
     ]
   },
   {
+    "file": "sss-power-o-strat--2-tone--1-volume.scheme.json",
+    "name": "SSS Power-O-Strat, 2 tone, 1 volume",
+    "description": "Stratocaster with a 5-way super switch that plays the two-pickup positions in series instead of parallel, which is louder and fatter, like a humbucker. One volume, a bridge/middle tone and a neck tone.\n\nPosition 1: bridge, bridge/middle tone. Position 2: bridge + middle in series, bridge/middle tone. Position 3: middle, bridge/middle tone. Position 4: middle + neck in series, both tones. Position 5: neck, neck tone.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "stratocaster",
+      "mod",
+      "serial",
+      "parallel"
+    ]
+  },
+  {
+    "file": "sss-power-o-strat-v2--2-tone--1-volume.scheme.json",
+    "name": "SSS Power-O-Strat v2, 2 tone, 1 volume",
+    "description": "Stratocaster with a 5-way super switch that always plays two pickups, in series or in parallel. Series is louder and fatter, like a humbucker; parallel is the classic chime. One volume, a bridge/middle tone and a neck tone.\n\nPosition 1: bridge + middle in series, bridge/middle tone. Position 2: bridge + middle in parallel, bridge/middle tone. Position 3: bridge + neck in parallel, both tones. Position 4: middle + neck in series, both tones. Position 5: middle + neck in parallel, both tones.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "stratocaster",
+      "mod",
+      "serial",
+      "parallel"
+    ]
+  },
+  {
     "file": "sss-strat-o-tele-v1--2-tone--1-volume.scheme.json",
     "name": "SSS Strat-O-Tele v1, 2 tone, 1 volume",
     "description": "Simple Strat-O-Tele: a Stratocaster with a 5-way super switch that plays neck + bridge in parallel in position 2, like a Telecaster. Bridge and middle share one tone, the neck has its own.\n\nPosition 1: bridge, bridge/middle tone. Position 2: neck + bridge, both tones. Position 3: middle, bridge/middle tone. Position 4: middle + neck, both tones. Position 5: neck, neck tone.",
