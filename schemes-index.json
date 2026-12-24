@@ -148,8 +148,21 @@
     ]
   },
   {
+    "file": "sss-strat-o-tele-v1--2-tone--1-volume.scheme.json",
+    "name": "SSS Strat-O-Tele v1, 2 tone, 1 volume",
+    "description": "Simple Strat-O-Tele: a Stratocaster with a 5-way super switch that plays neck + bridge in parallel in position 2, like a Telecaster. Bridge and middle share one tone, the neck has its own.\n\nPosition 1: bridge, bridge/middle tone. Position 2: neck + bridge, both tones. Position 3: middle, bridge/middle tone. Position 4: middle + neck, both tones. Position 5: neck, neck tone.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "stratocaster",
+      "telecaster",
+      "mod"
+    ]
+  },
+  {
     "file": "sss-strat-o-tele-with-push-pull--2-tone--1-volume.scheme.json",
-    "name": "SSS Strat-O-Tele with push-pull, 2 tone, 1 volume",
+    "name": "SSS Strat-O-Tele v2 with push-pull, 2 tone, 1 volume",
     "description": "Simple Strat-O-Tele from the GuitarNuts2 forum: a Stratocaster with a 5-way super switch that can also play neck + bridge in parallel, like a Telecaster. Pull the tone 2 knob to change position 3.\n\nPosition 1: bridge, tone 2. Position 2: bridge + middle, no tone. Position 3: middle, tone 2; pulled: neck + bridge, tone 2. Position 4: middle + neck, no tone. Position 5: neck, tone 1.",
     "tags": [
       "sss",
