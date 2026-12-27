@@ -256,5 +256,19 @@
       "mod",
       "push pull pot"
     ]
+  },
+  {
+    "file": "sss-strat-with-treble-bleed--2-tone--1-volume.scheme.json",
+    "name": "SSS Strat with treble bleed, 2 tone, 1 volume",
+    "description": "Classic Stratocaster wiring with a 5-way switch, one volume, a neck tone, a bridge/middle tone, and a treble bleed on the volume.\n\nThe treble bleed keeps the highs when the volume is turned down, so the sound does not get dull. It is a 1.2 nF capacitor and a 150 kΩ resistor in parallel, connected between the input and the output of the volume pot.\n\nPosition 1: bridge. Position 2: bridge + middle. Position 3: middle. Position 4: middle + neck. Position 5: neck.\n\nValues: pots 250 kΩ, tone capacitor 22 nF.",
+    "tags": [
+      "sss",
+      "single coil",
+      "5 way",
+      "classic",
+      "stratocaster",
+      "fender",
+      "treble bleed"
+    ]
   }
 ]
