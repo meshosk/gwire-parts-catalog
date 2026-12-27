@@ -51,6 +51,21 @@
     ]
   },
   {
+    "file": "jazz-bass-balance-wiring--1-volume--1-balance--1-tone.scheme.json",
+    "name": "Jazz Bass balance wiring, 1 volume, 1 balance, 1 tone",
+    "description": "Jazz Bass wiring with a balance (blend) pot, a master volume, and a master tone, instead of a separate volume for each pickup.\n\nThe balance pot has two sections on one shaft that work in reverse. In the center both pickups are at full. Turning it one way lowers only the bridge pickup until just the neck is heard, turning it the other way lowers only the neck pickup until just the bridge is heard.\n\nValues: pots 250 kΩ, capacitor 0.047 µF.",
+    "tags": [
+      "single coil",
+      "fender",
+      "vintage",
+      "bass",
+      "jazz bass",
+      "balance",
+      "blend",
+      "mod"
+    ]
+  },
+  {
     "file": "jazz-bass-series-parallel-wiring--2-volume--1-tone.scheme.json",
     "name": "Jazz Bass series-parallel wiring, 2 volume, 1 tone",
     "description": "Jazz Bass wiring with a series/parallel switch on the neck volume, which is a push-pull potentiometer.\n\nPushed: both pickups in parallel, the standard Jazz Bass wiring. Each pickup has its own volume, and the tone works for both.\nPulled: both pickups in series, louder and fuller, like a humbucker. The neck volume is the master volume and the bridge volume is bypassed.\n\nOriginal values: pots 250 kΩ, capacitor 0.047 µF.",

@@ -1,0 +1,191 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": []
+        },
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "balancePotentiometer",
+        "a2": {
+          "$id": "7",
+          "label": "B-Left",
+          "localPosition": {
+            "x": 29.4,
+            "y": 103.3
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "w2": {
+          "$id": "9",
+          "label": "B-Out",
+          "localPosition": {
+            "x": 61.5,
+            "y": 103.3
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "b2": {
+          "$id": "11",
+          "label": "B-Right",
+          "localPosition": {
+            "x": 93.6,
+            "y": 103.3
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "12",
+            "$values": []
+          }
+        },
+        "resistance": 250000,
+        "position": 50,
+        "a": {
+          "$id": "13",
+          "label": "A-Right",
+          "localPosition": {
+            "x": 93.6,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "14",
+            "$values": []
+          }
+        },
+        "w": {
+          "$id": "15",
+          "label": "A-Out",
+          "localPosition": {
+            "x": 61.5,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "16",
+            "$values": []
+          }
+        },
+        "b": {
+          "$id": "17",
+          "label": "A-Left",
+          "localPosition": {
+            "x": 29.4,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "18",
+            "$values": []
+          }
+        },
+        "name": "Balance",
+        "showValue": true,
+        "valuePosition": {
+          "x": 104,
+          "y": 168
+        }
+      }
+    ]
+  },
+  "width": 123,
+  "height": 191,
+  "tags": {
+    "$id": "19",
+    "$values": [
+      "balance",
+      "blend",
+      "pot",
+      "potentiometer"
+    ]
+  },
+  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022184\u0022 height=\u0022286\u0022 viewBox=\u00220 0 184 286\u0022\u003E\n  \u003Ctitle\u003EBalance potentiometer\u003C/title\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022bpDome\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#8f99a1\u0022/\u003E\u003Cstop offset=\u0022.3\u0022 stop-color=\u0022#f1f3f4\u0022/\u003E\u003Cstop offset=\u0022.65\u0022 stop-color=\u0022#c2c9ce\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#818b94\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022bpBody\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#a7afb5\u0022/\u003E\u003Cstop offset=\u0022.28\u0022 stop-color=\u0022#e6e9eb\u0022/\u003E\u003Cstop offset=\u0022.7\u0022 stop-color=\u0022#cdd2d6\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#98a1a9\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022bpLug\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#a8afb3\u0022/\u003E\u003Cstop offset=\u0022.45\u0022 stop-color=\u0022#fbfbf8\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#929b9f\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022bpDark\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#4b5359\u0022/\u003E\u003Cstop offset=\u0022.35\u0022 stop-color=\u0022#b9c0c5\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#3f474d\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022bpShaft\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#23282c\u0022/\u003E\u003Cstop offset=\u0022.4\u0022 stop-color=\u0022#7d868d\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#23282c\u0022/\u003E\u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg stroke=\u0022rgb(52,59,65)\u0022 stroke-width=\u00222\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath id=\u0022dome\u0022 d=\u0022M12 46C20 18 55 5 92 5C129 5 164 18 172 46Z\u0022 fill=\u0022url(#bpDome)\u0022/\u003E\n    \u003Cpath d=\u0022M34 33C48 19 70 13 92 12.5\u0022 fill=\u0022none\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.8\u0022 stroke-linecap=\u0022round\u0022/\u003E\n    \u003Cg id=\u0022shaft\u0022\u003E\u003Crect x=\u002276\u0022 y=\u0022231\u0022 width=\u002232\u0022 height=\u002250\u0022 rx=\u00223\u0022 fill=\u0022url(#bpShaft)\u0022/\u003E\u003Crect x=\u002260\u0022 y=\u0022202\u0022 width=\u002264\u0022 height=\u002230\u0022 fill=\u0022url(#bpDark)\u0022/\u003E\u003Cpath d=\u0022M60 208H124M60 214H124M60 220H124M60 226H124\u0022 stroke-width=\u00221.3\u0022 stroke-opacity=\u0022.75\u0022/\u003E\u003Crect x=\u002249\u0022 y=\u0022190\u0022 width=\u002286\u0022 height=\u002213\u0022 rx=\u00222\u0022 fill=\u0022url(#bpDark)\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022gang-A\u0022\u003E\u003Crect x=\u002211\u0022 y=\u002245\u0022 width=\u0022162\u0022 height=\u002273\u0022 rx=\u00224\u0022 fill=\u0022url(#bpBody)\u0022/\u003E\u003Cpath d=\u0022M15 49H169\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.7\u0022 stroke-width=\u00221.5\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022gang-B\u0022\u003E\u003Crect x=\u002211\u0022 y=\u0022118\u0022 width=\u0022162\u0022 height=\u002273\u0022 rx=\u00224\u0022 fill=\u0022url(#bpBody)\u0022/\u003E\u003Cpath d=\u0022M15 122H169\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.7\u0022 stroke-width=\u00221.5\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022lugs\u0022 fill=\u0022url(#bpLug)\u0022 stroke-width=\u00221.8\u0022\u003E\u003Crect x=\u002233\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002281\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u0022129\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002233\u0022 y=\u0022134\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002281\u0022 y=\u0022134\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u0022129\u0022 y=\u0022134\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022holes\u0022 fill=\u0022#4a5157\u0022 stroke-width=\u00221\u0022\u003E\u003Crect x=\u002240\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002288\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u0022136\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002240\u0022 y=\u0022142\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002288\u0022 y=\u0022142\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u0022136\u0022 y=\u0022142\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003C/g\u003E\n  \u003C/g\u003E\n  \u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-A-Left\u0022 cx=\u002244\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-A-Out\u0022 cx=\u002292\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-A-Right\u0022 cx=\u0022140\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-B-Left\u0022 cx=\u002244\u0022 cy=\u0022154.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-B-Out\u0022 cx=\u002292\u0022 cy=\u0022154.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-B-Right\u0022 cx=\u0022140\u0022 cy=\u0022154.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Ground\u0022 cx=\u0022140\u0022 cy=\u002228\u0022 r=\u00226\u0022/\u003E\u003C/g\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 61.5,
+    "y": 205
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "Balance potentiometer",
+  "description": "Dual 250k balance (blend) potentiometer: two sections on one shaft that work in reverse. In the center both signals are at full; turning either way lowers only one of them. Section A is the upper row of lugs, section B the lower row.",
+  "points": {
+    "$id": "20",
+    "$values": [
+      {
+        "$ref": "17"
+      },
+      {
+        "$ref": "15"
+      },
+      {
+        "$ref": "13"
+      },
+      {
+        "$ref": "7"
+      },
+      {
+        "$ref": "9"
+      },
+      {
+        "$ref": "11"
+      },
+      {
+        "$id": "21",
+        "label": "Ground",
+        "localPosition": {
+          "x": 93.6,
+          "y": 18.7
+        },
+        "owner": {
+          "$ref": "1"
+        },
+        "connectionPoints": {
+          "$id": "22",
+          "$values": []
+        }
+      }
+    ]
+  }
+}
