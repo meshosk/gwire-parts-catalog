@@ -51,6 +51,18 @@
     ]
   },
   {
+    "file": "jazz-bass-vintage-wiring--2-volume--1-tone.scheme.json",
+    "name": "Jazz Bass vintage wiring, 2 volume, 1 tone",
+    "description": "Vintage Jazz Bass wiring: two single coil pickups, a volume for each pickup, and a master tone. There is no pickup switch; blend the pickups with the two volume controls.\n\nOriginal values: pots 250 kΩ, capacitor 0.047 µF.",
+    "tags": [
+      "single coil",
+      "fender",
+      "vintage",
+      "bass",
+      "jazz bass"
+    ]
+  },
+  {
     "file": "ss-broadcaster-blend-wiring--1-volume--1-blend.scheme.json",
     "name": "SS Broadcaster blend wiring, 1 volume, 1 blend",
     "description": "The original Broadcaster / Nocaster circuit from 1950-1951: two single coils, a 3-way switch, a master volume and a blend pot instead of a tone control.\n\nPosition 1: bridge, the blend pot adds the neck pickup. Position 2: neck. Position 3: neck with a dark, bassy preset tone (0.05 µF capacitor to ground).\n\nOriginal values: pots 250 kΩ, resistor 15 kΩ, capacitor 0.05 µF.",

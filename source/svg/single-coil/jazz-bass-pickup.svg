@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="560" viewBox="0 0 210 560">
+  <defs>
+    <linearGradient id="jbCover" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3a3839"/><stop offset=".18" stop-color="#262425"/><stop offset=".8" stop-color="#1c1a1b"/><stop offset="1" stop-color="#0e0d0d"/></linearGradient>
+    <radialGradient id="jbPole" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".55" stop-color="#b9b9b9"/><stop offset="1" stop-color="#777"/></radialGradient>
+  </defs>
+  <g transform="translate(5 0)">
+  <g id="ears" fill="#1f1d1e" stroke="#0b0a0a" stroke-width="2">
+    <path d="M50 81 C40 91 38 95 30 98 A30 27 0 0 0 30 152 C38 155 40 159 50 169 Z"/>
+    <path d="M150 81 C160 91 162 95 170 98 A30 27 0 0 1 170 152 C162 155 160 159 150 169 Z"/>
+    <path d="M50 381 C40 391 38 395 30 398 A30 27 0 0 0 30 452 C38 455 40 459 50 469 Z"/>
+    <path d="M150 381 C160 391 162 395 170 398 A30 27 0 0 1 170 452 C162 455 160 459 150 469 Z"/>
+  </g>
+  <rect id="cover" x="44" y="4" width="112" height="552" rx="24" fill="url(#jbCover)" stroke="#0b0a0a" stroke-width="2"/>
+  <path d="M63 40 V520" stroke="#fff" stroke-opacity=".12" stroke-width="4" stroke-linecap="round"/>
+  <g id="screws">
+    <circle cx="23" cy="125" r="8" fill="#d0d0d0" stroke="#555" stroke-width="1.5"/><path d="M18.5 125H27.5M23 120.5V129.5" stroke="#555" stroke-width="2"/>
+    <circle cx="177" cy="125" r="8" fill="#d0d0d0" stroke="#555" stroke-width="1.5"/><path d="M172.5 125H181.5M177 120.5V129.5" stroke="#555" stroke-width="2"/>
+    <circle cx="23" cy="425" r="8" fill="#d0d0d0" stroke="#555" stroke-width="1.5"/><path d="M18.5 425H27.5M23 420.5V429.5" stroke="#555" stroke-width="2"/>
+    <circle cx="177" cy="425" r="8" fill="#d0d0d0" stroke="#555" stroke-width="1.5"/><path d="M172.5 425H181.5M177 420.5V429.5" stroke="#555" stroke-width="2"/>
+  </g>
+  <g id="poles" fill="url(#jbPole)" stroke="#555" stroke-width="1.5">
+    <circle cx="100" cy="61" r="13"/><circle cx="100" cy="103" r="13"/><circle cx="100" cy="181" r="13"/><circle cx="100" cy="223" r="13"/><circle cx="100" cy="301" r="13"/><circle cx="100" cy="343" r="13"/><circle cx="100" cy="421" r="13"/><circle cx="100" cy="463" r="13"/>
+  </g>
+  <g id="solder-points" stroke-width="4"><circle cx="76" cy="530" r="9" fill="#d9b777" stroke="#b8934d"/><circle cx="124" cy="530" r="9" fill="#555" stroke="#000"/></g>
+  <circle id="pin-Source" cx="76" cy="530" r="6" opacity="0"/><circle id="pin-Ground" cx="124" cy="530" r="6" opacity="0"/>
+  </g>
+</svg>
