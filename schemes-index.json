@@ -51,6 +51,22 @@
     ]
   },
   {
+    "file": "jazz-bass-series-parallel-wiring--2-volume--1-tone.scheme.json",
+    "name": "Jazz Bass series-parallel wiring, 2 volume, 1 tone",
+    "description": "Jazz Bass wiring with a series/parallel switch on the neck volume, which is a push-pull potentiometer.\n\nPushed: both pickups in parallel, the standard Jazz Bass wiring. Each pickup has its own volume, and the tone works for both.\nPulled: both pickups in series, louder and fuller, like a humbucker. The neck volume is the master volume and the bridge volume is bypassed.\n\nOriginal values: pots 250 kΩ, capacitor 0.047 µF.",
+    "tags": [
+      "single coil",
+      "fender",
+      "vintage",
+      "mod",
+      "serial",
+      "parallel",
+      "push pull pot",
+      "bass",
+      "jazz bass"
+    ]
+  },
+  {
     "file": "jazz-bass-vintage-wiring--2-volume--1-tone.scheme.json",
     "name": "Jazz Bass vintage wiring, 2 volume, 1 tone",
     "description": "Vintage Jazz Bass wiring: two single coil pickups, a volume for each pickup, and a master tone. There is no pickup switch; blend the pickups with the two volume controls.\n\nOriginal values: pots 250 kΩ, capacitor 0.047 µF.",
