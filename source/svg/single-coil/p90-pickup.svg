@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="490" viewBox="0 0 260 490">
+  <defs>
+    <linearGradient id="p90Cover" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#d9c993"/><stop offset=".12" stop-color="#f3e8c4"/><stop offset=".75" stop-color="#eadcae"/><stop offset="1" stop-color="#c9b67a"/></linearGradient>
+    <radialGradient id="p90Pole" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#fafafa"/><stop offset=".55" stop-color="#bdbdbd"/><stop offset="1" stop-color="#777"/></radialGradient>
+  </defs>
+  <rect id="cover" x="4" y="4" width="252" height="482" rx="30" fill="url(#p90Cover)" stroke="#8d7c45" stroke-width="3"/>
+  <rect id="edge" x="14" y="14" width="232" height="462" rx="22" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3"/>
+  <g id="poles" fill="url(#p90Pole)" stroke="#555" stroke-width="1.5"><circle cx="130" cy="105" r="13"/><circle cx="130" cy="161" r="13"/><circle cx="130" cy="217" r="13"/><circle cx="130" cy="273" r="13"/><circle cx="130" cy="329" r="13"/><circle cx="130" cy="385" r="13"/></g>
+  <path id="slots" d="M122 110L138 100M122 166L138 156M122 222L138 212M122 278L138 268M122 334L138 324M122 390L138 380" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+  <g id="mounting-screws" stroke="#555"><g fill="#d8d8d8" stroke-width="1.5"><circle cx="130" cy="189" r="8"/><circle cx="130" cy="301" r="8"/></g><path d="M125.5 189H134.5M130 184.5V193.5M125.5 301H134.5M130 296.5V305.5" stroke-width="2"/></g>
+  <g id="solder-points" stroke-width="4"><circle cx="222" cy="217" r="9" fill="#f1ede0" stroke="#b9b29a"/><circle cx="222" cy="273" r="9" fill="#555" stroke="#000"/></g>
+  <g id="pins" opacity="0"><circle id="pin-Source" cx="222" cy="217" r="6"/><circle id="pin-Ground" cx="222" cy="273" r="6"/></g>
+</svg>

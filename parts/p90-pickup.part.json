@@ -1,0 +1,109 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": []
+        },
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "coil",
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "North",
+        "resistance": 8000,
+        "inductance": 7,
+        "point1": {
+          "$id": "7",
+          "label": "Source",
+          "localPosition": {
+            "x": 222,
+            "y": 217
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "9",
+          "label": "Ground",
+          "localPosition": {
+            "x": 222,
+            "y": 273
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "name": "Coil",
+        "showValue": false,
+        "valuePosition": {
+          "x": 222,
+          "y": 245
+        }
+      }
+    ]
+  },
+  "width": 260,
+  "height": 490,
+  "tags": {
+    "$id": "11",
+    "$values": [
+      "single coil",
+      "pickup",
+      "2 cable",
+      "p90",
+      "gibson",
+      "vintage"
+    ]
+  },
+  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022260\u0022 height=\u0022490\u0022 viewBox=\u00220 0 260 490\u0022\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022p90Cover\u0022 x1=\u00220\u0022 x2=\u00221\u0022 y1=\u00220\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#d9c993\u0022/\u003E\u003Cstop offset=\u0022.12\u0022 stop-color=\u0022#f3e8c4\u0022/\u003E\u003Cstop offset=\u0022.75\u0022 stop-color=\u0022#eadcae\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#c9b67a\u0022/\u003E\u003C/linearGradient\u003E\n    \u003CradialGradient id=\u0022p90Pole\u0022 cx=\u0022.38\u0022 cy=\u0022.35\u0022 r=\u0022.75\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#fafafa\u0022/\u003E\u003Cstop offset=\u0022.55\u0022 stop-color=\u0022#bdbdbd\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#777\u0022/\u003E\u003C/radialGradient\u003E\n  \u003C/defs\u003E\n  \u003Crect id=\u0022cover\u0022 x=\u00224\u0022 y=\u00224\u0022 width=\u0022252\u0022 height=\u0022482\u0022 rx=\u002230\u0022 fill=\u0022url(#p90Cover)\u0022 stroke=\u0022#8d7c45\u0022 stroke-width=\u00223\u0022/\u003E\n  \u003Crect id=\u0022edge\u0022 x=\u002214\u0022 y=\u002214\u0022 width=\u0022232\u0022 height=\u0022462\u0022 rx=\u002222\u0022 fill=\u0022none\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.45\u0022 stroke-width=\u00223\u0022/\u003E\n  \u003Cg id=\u0022poles\u0022 fill=\u0022url(#p90Pole)\u0022 stroke=\u0022#555\u0022 stroke-width=\u00221.5\u0022\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022105\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022161\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022217\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022273\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022329\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022385\u0022 r=\u002213\u0022/\u003E\u003C/g\u003E\n  \u003Cpath id=\u0022slots\u0022 d=\u0022M122 110L138 100M122 166L138 156M122 222L138 212M122 278L138 268M122 334L138 324M122 390L138 380\u0022 stroke=\u0022#555\u0022 stroke-width=\u00223\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003Cg id=\u0022mounting-screws\u0022 stroke=\u0022#555\u0022\u003E\u003Cg fill=\u0022#d8d8d8\u0022 stroke-width=\u00221.5\u0022\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022189\u0022 r=\u00228\u0022/\u003E\u003Ccircle cx=\u0022130\u0022 cy=\u0022301\u0022 r=\u00228\u0022/\u003E\u003C/g\u003E\u003Cpath d=\u0022M125.5 189H134.5M130 184.5V193.5M125.5 301H134.5M130 296.5V305.5\u0022 stroke-width=\u00222\u0022/\u003E\u003C/g\u003E\n  \u003Cg id=\u0022solder-points\u0022 stroke-width=\u00224\u0022\u003E\u003Ccircle cx=\u0022222\u0022 cy=\u0022217\u0022 r=\u00229\u0022 fill=\u0022#f1ede0\u0022 stroke=\u0022#b9b29a\u0022/\u003E\u003Ccircle cx=\u0022222\u0022 cy=\u0022273\u0022 r=\u00229\u0022 fill=\u0022#555\u0022 stroke=\u0022#000\u0022/\u003E\u003C/g\u003E\n  \u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-Source\u0022 cx=\u0022222\u0022 cy=\u0022217\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Ground\u0022 cx=\u0022222\u0022 cy=\u0022273\u0022 r=\u00226\u0022/\u003E\u003C/g\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 130,
+    "y": 60
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "P90 pickup",
+  "description": "P90 soapbar single coil pickup with two wires: Source and Ground. Typical vintage values: 8 k\u03A9, 7 H.",
+  "points": {
+    "$id": "12",
+    "$values": [
+      {
+        "$ref": "7"
+      },
+      {
+        "$ref": "9"
+      }
+    ]
+  }
+}

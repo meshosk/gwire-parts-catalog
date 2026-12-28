@@ -94,6 +94,18 @@
     ]
   },
   {
+    "file": "p90-x2--3-way-toggle--2-volume--2-tone.scheme.json",
+    "name": "P90 x2, 3-way toggle, 2 volume, 2 tone",
+    "description": "Two P90 pickups with a volume and a tone for each pickup and a 3-way toggle switch: neck, both pickups in parallel, or bridge.\n\nEach tone control is connected to the input of its volume control. With the toggle in the middle, turning one volume to 0 mutes both pickups.\n\nValues: pots 500 kΩ, tone capacitors 22 nF, pickups 8 kΩ.",
+    "tags": [
+      "p90",
+      "gibson",
+      "3 way",
+      "toggle switch",
+      "vintage"
+    ]
+  },
+  {
     "file": "pj-bass-classic-wiring--2-volume--1-tone.scheme.json",
     "name": "PJ Bass classic wiring, 2 volume, 1 tone",
     "description": "Classic PJ bass wiring: a Precision Bass split coil in the middle position and a Jazz Bass pickup at the bridge, a volume for each pickup, and a master tone. There is no pickup switch; blend the pickups with the two volume controls.\n\nThe two halves of the split coil are wired in series and cancel hum on their own. The Jazz Bass pickup is a single coil, so it can hum. All coils are in phase.\n\nValues: pots 250 kΩ, tone capacitor 47 nF, Precision pickup 10.5 kΩ in total (5.25 kΩ for each half), Jazz pickup 7.5 kΩ.",
