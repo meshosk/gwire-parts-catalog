@@ -1,0 +1,109 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": []
+        },
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "coil",
+        "color": "#e63946",
+        "winding": "CCW",
+        "polarity": "North",
+        "resistance": 5250,
+        "inductance": 2.95,
+        "point1": {
+          "$id": "7",
+          "label": "Source",
+          "localPosition": {
+            "x": 34,
+            "y": 310
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "point2": {
+          "$id": "9",
+          "label": "Ground",
+          "localPosition": {
+            "x": 120,
+            "y": 310
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "name": "Coil",
+        "showValue": false,
+        "valuePosition": {
+          "x": 77,
+          "y": 310
+        }
+      }
+    ]
+  },
+  "width": 154,
+  "height": 380,
+  "tags": {
+    "$id": "11",
+    "$values": [
+      "pickup",
+      "2 cable",
+      "fender",
+      "vintage",
+      "bass",
+      "precision bass"
+    ]
+  },
+  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022154\u0022 height=\u0022380\u0022 viewBox=\u00220 0 154 380\u0022\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022pbCover\u0022 x1=\u00220\u0022 x2=\u00221\u0022 y1=\u00220\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#3a3839\u0022/\u003E\u003Cstop offset=\u0022.18\u0022 stop-color=\u0022#262425\u0022/\u003E\u003Cstop offset=\u0022.8\u0022 stop-color=\u0022#1c1a1b\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#0e0d0d\u0022/\u003E\u003C/linearGradient\u003E\n    \u003CradialGradient id=\u0022pbPole\u0022 cx=\u0022.38\u0022 cy=\u0022.35\u0022 r=\u0022.75\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#f4f4f4\u0022/\u003E\u003Cstop offset=\u0022.55\u0022 stop-color=\u0022#b9b9b9\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#777\u0022/\u003E\u003C/radialGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg id=\u0022ears\u0022 fill=\u0022#1f1d1e\u0022 stroke=\u0022#0b0a0a\u0022 stroke-width=\u00222\u0022\u003E\u003Cpath d=\u0022M33 50C43 40 47 38 50 30A27 26 0 0 1 104 30C107 38 111 40 121 50Z\u0022/\u003E\u003Cpath d=\u0022M33 330C43 340 47 342 50 350A27 26 0 0 0 104 350C107 342 111 340 121 330Z\u0022/\u003E\u003C/g\u003E\n  \u003Crect id=\u0022cover\u0022 x=\u00226\u0022 y=\u002244\u0022 width=\u0022142\u0022 height=\u0022292\u0022 rx=\u002220\u0022 fill=\u0022url(#pbCover)\u0022 stroke=\u0022#0b0a0a\u0022 stroke-width=\u00222\u0022/\u003E\n  \u003Cpath d=\u0022M22 72V280\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.12\u0022 stroke-width=\u00224\u0022 stroke-linecap=\u0022round\u0022/\u003E\n  \u003Cg id=\u0022screws\u0022 stroke=\u0022#555\u0022\u003E\u003Cg fill=\u0022#d0d0d0\u0022 stroke-width=\u00221.5\u0022\u003E\u003Ccircle cx=\u002277\u0022 cy=\u002226\u0022 r=\u00228\u0022/\u003E\u003Ccircle cx=\u002277\u0022 cy=\u0022354\u0022 r=\u00228\u0022/\u003E\u003C/g\u003E\u003Cpath d=\u0022M72.5 26H81.5M77 21.5V30.5M72.5 354H81.5M77 349.5V358.5\u0022 stroke-width=\u00222\u0022/\u003E\u003C/g\u003E\n  \u003Cg id=\u0022poles\u0022 fill=\u0022url(#pbPole)\u0022 stroke=\u0022#555\u0022 stroke-width=\u00221.5\u0022\u003E\u003Ccircle cx=\u002277\u0022 cy=\u0022122\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u002277\u0022 cy=\u0022158\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u002277\u0022 cy=\u0022222\u0022 r=\u002213\u0022/\u003E\u003Ccircle cx=\u002277\u0022 cy=\u0022258\u0022 r=\u002213\u0022/\u003E\u003C/g\u003E\n  \u003Cg id=\u0022solder-points\u0022 stroke-width=\u00224\u0022\u003E\u003Ccircle cx=\u002234\u0022 cy=\u0022310\u0022 r=\u00229\u0022 fill=\u0022#f1ede0\u0022 stroke=\u0022#b9b29a\u0022/\u003E\u003Ccircle cx=\u0022120\u0022 cy=\u0022310\u0022 r=\u00229\u0022 fill=\u0022#555\u0022 stroke=\u0022#000\u0022/\u003E\u003C/g\u003E\n  \u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-Source\u0022 cx=\u002234\u0022 cy=\u0022310\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Ground\u0022 cx=\u0022120\u0022 cy=\u0022310\u0022 r=\u00226\u0022/\u003E\u003C/g\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 77,
+    "y": 80
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "Precision bass pickup",
+  "description": "One half of the Precision Bass split coil pickup, for two strings, with two wires: Source and Ground. Use two of them in series: Ground of the first to Source of the second. Values follow the Fender Pure Vintage \u002762 set: 5.25 k\u03A9, 2.95 H for one half, 10.5 k\u03A9, 5.9 H together.",
+  "points": {
+    "$id": "12",
+    "$values": [
+      {
+        "$ref": "7"
+      },
+      {
+        "$ref": "9"
+      }
+    ]
+  }
+}

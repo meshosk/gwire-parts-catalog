@@ -94,6 +94,18 @@
     ]
   },
   {
+    "file": "precision-bass-classic-wiring--1-volume--1-tone.scheme.json",
+    "name": "Precision Bass classic wiring, 1 volume, 1 tone",
+    "description": "Classic Precision Bass wiring: one split coil pickup, one volume, and one tone.\n\nThe pickup has two halves, each for two strings, wired in series. They have opposite winding and polarity, so together they are in phase and cancel hum.\n\nValues: pots 250 kΩ, tone capacitor 47 nF, pickup 10.5 kΩ in total (5.25 kΩ for each half).",
+    "tags": [
+      "fender",
+      "vintage",
+      "classic",
+      "bass",
+      "precision bass"
+    ]
+  },
+  {
     "file": "ss-broadcaster-blend-wiring--1-volume--1-blend.scheme.json",
     "name": "SS Broadcaster blend wiring, 1 volume, 1 blend",
     "description": "The original Broadcaster / Nocaster circuit from 1950-1951: two single coils, a 3-way switch, a master volume and a blend pot instead of a tone control.\n\nPosition 1: bridge, the blend pot adds the neck pickup. Position 2: neck. Position 3: neck with a dark, bassy preset tone (0.05 µF capacitor to ground).\n\nOriginal values: pots 250 kΩ, resistor 15 kΩ, capacitor 0.05 µF.",
