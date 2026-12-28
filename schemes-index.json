@@ -94,6 +94,18 @@
     ]
   },
   {
+    "file": "pj-bass-classic-wiring--2-volume--1-tone.scheme.json",
+    "name": "PJ Bass classic wiring, 2 volume, 1 tone",
+    "description": "Classic PJ bass wiring: a Precision Bass split coil in the middle position and a Jazz Bass pickup at the bridge, a volume for each pickup, and a master tone. There is no pickup switch; blend the pickups with the two volume controls.\n\nThe two halves of the split coil are wired in series and cancel hum on their own. The Jazz Bass pickup is a single coil, so it can hum. All coils are in phase.\n\nValues: pots 250 kΩ, tone capacitor 47 nF, Precision pickup 10.5 kΩ in total (5.25 kΩ for each half), Jazz pickup 7.5 kΩ.",
+    "tags": [
+      "fender",
+      "classic",
+      "bass",
+      "jazz bass",
+      "precision bass"
+    ]
+  },
+  {
     "file": "precision-bass-classic-wiring--1-volume--1-tone.scheme.json",
     "name": "Precision Bass classic wiring, 1 volume, 1 tone",
     "description": "Classic Precision Bass wiring: one split coil pickup, one volume, and one tone.\n\nThe pickup has two halves, each for two strings, wired in series. They have opposite winding and polarity, so together they are in phase and cancel hum.\n\nValues: pots 250 kΩ, tone capacitor 47 nF, pickup 10.5 kΩ in total (5.25 kΩ for each half).",
@@ -281,6 +293,20 @@
       "stratocaster",
       "fender",
       "treble bleed"
+    ]
+  },
+  {
+    "file": "stacked-jazz-bass-knobs-with-series_parallel-switch--2-volume--2-tone.scheme.json",
+    "name": "Stacked Jazz Bass knobs with series/parallel switch, 2 volume, 2 tone",
+    "description": "Early 60's style Jazz Bass wiring with two stacked (dual concentric) potentiometers, a volume and a tone for each pickup, and a series/parallel switch.\n\nSwitch Off: parallel, the standard Jazz Bass sound. Each pickup has its own volume and tone. Switch On: series, louder and with more mids. Both pickups go through the bridge volume and tone; the neck volume has no pickup, so use the bridge controls and keep the neck tone at 100.\n\nValues: volume 250 kΩ, tone 500 kΩ, tone capacitors 47 nF.",
+    "tags": [
+      "fender",
+      "vintage",
+      "bass",
+      "jazz bass",
+      "serial",
+      "parallel",
+      "stacked pot"
     ]
   }
 ]

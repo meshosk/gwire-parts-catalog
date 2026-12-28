@@ -1,0 +1,205 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": []
+        },
+        "activeState": null
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "5",
+    "$values": [
+      {
+        "$id": "6",
+        "$type": "potentiometer",
+        "resistance": 250000,
+        "position": 100,
+        "a": {
+          "$id": "7",
+          "label": "Volume-Left",
+          "localPosition": {
+            "x": 29.4,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "8",
+            "$values": []
+          }
+        },
+        "w": {
+          "$id": "9",
+          "label": "Volume-Out",
+          "localPosition": {
+            "x": 61.5,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "10",
+            "$values": []
+          }
+        },
+        "b": {
+          "$id": "11",
+          "label": "Volume-Right",
+          "localPosition": {
+            "x": 93.6,
+            "y": 54.5
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "12",
+            "$values": []
+          }
+        },
+        "name": "Volume",
+        "showValue": false,
+        "valuePosition": {
+          "x": 61.5,
+          "y": 54.5
+        }
+      },
+      {
+        "$id": "13",
+        "$type": "potentiometer",
+        "resistance": 500000,
+        "position": 100,
+        "a": {
+          "$id": "14",
+          "label": "Tone-Left",
+          "localPosition": {
+            "x": 29.4,
+            "y": 110
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "15",
+            "$values": []
+          }
+        },
+        "w": {
+          "$id": "16",
+          "label": "Tone-Out",
+          "localPosition": {
+            "x": 61.5,
+            "y": 110
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "17",
+            "$values": []
+          }
+        },
+        "b": {
+          "$id": "18",
+          "label": "Tone-Right",
+          "localPosition": {
+            "x": 93.6,
+            "y": 110
+          },
+          "owner": {
+            "$ref": "1"
+          },
+          "connectionPoints": {
+            "$id": "19",
+            "$values": []
+          }
+        },
+        "name": "Tone",
+        "showValue": false,
+        "valuePosition": {
+          "x": 61.5,
+          "y": 110
+        }
+      }
+    ]
+  },
+  "width": 123,
+  "height": 209,
+  "tags": {
+    "$id": "20",
+    "$values": [
+      "potentiometer",
+      "pot",
+      "volume",
+      "tone",
+      "jazz bass",
+      "stacked"
+    ]
+  },
+  "svgMarkup": "\u003Csvg xmlns=\u0022http://www.w3.org/2000/svg\u0022 width=\u0022123\u0022 height=\u0022209\u0022 viewBox=\u00220 0 184 312\u0022\u003E\n  \u003Ctitle\u003EStacked potentiometer\u003C/title\u003E\n  \u003Cdefs\u003E\n    \u003ClinearGradient id=\u0022spDome\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#8f99a1\u0022/\u003E\u003Cstop offset=\u0022.3\u0022 stop-color=\u0022#f1f3f4\u0022/\u003E\u003Cstop offset=\u0022.65\u0022 stop-color=\u0022#c2c9ce\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#818b94\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022spBody\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#a7afb5\u0022/\u003E\u003Cstop offset=\u0022.28\u0022 stop-color=\u0022#e6e9eb\u0022/\u003E\u003Cstop offset=\u0022.7\u0022 stop-color=\u0022#cdd2d6\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#98a1a9\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022spLug\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#a8afb3\u0022/\u003E\u003Cstop offset=\u0022.45\u0022 stop-color=\u0022#fbfbf8\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#929b9f\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022spDark\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#4b5359\u0022/\u003E\u003Cstop offset=\u0022.35\u0022 stop-color=\u0022#b9c0c5\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#3f474d\u0022/\u003E\u003C/linearGradient\u003E\n    \u003ClinearGradient id=\u0022spShaft\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 stop-color=\u0022#23282c\u0022/\u003E\u003Cstop offset=\u0022.4\u0022 stop-color=\u0022#7d868d\u0022/\u003E\u003Cstop offset=\u00221\u0022 stop-color=\u0022#23282c\u0022/\u003E\u003C/linearGradient\u003E\n  \u003C/defs\u003E\n  \u003Cg stroke=\u0022rgb(52,59,65)\u0022 stroke-width=\u00222\u0022 stroke-linejoin=\u0022round\u0022\u003E\n    \u003Cpath id=\u0022dome\u0022 d=\u0022M12 46C20 18 55 5 92 5C129 5 164 18 172 46Z\u0022 fill=\u0022url(#spDome)\u0022/\u003E\n    \u003Cpath d=\u0022M34 33C48 19 70 13 92 12.5\u0022 fill=\u0022none\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.8\u0022 stroke-linecap=\u0022round\u0022/\u003E\n    \u003Cg id=\u0022shaft\u0022\u003E\u003Crect x=\u002280\u0022 y=\u0022262\u0022 width=\u002224\u0022 height=\u002244\u0022 rx=\u00223\u0022 fill=\u0022url(#spShaft)\u0022/\u003E\u003Crect x=\u002266\u0022 y=\u0022232\u0022 width=\u002252\u0022 height=\u002234\u0022 rx=\u00223\u0022 fill=\u0022url(#spBody)\u0022/\u003E\u003Crect x=\u002258\u0022 y=\u0022212\u0022 width=\u002268\u0022 height=\u002222\u0022 fill=\u0022url(#spDark)\u0022/\u003E\u003Cpath d=\u0022M58 217.5H126M58 223H126M58 228.5H126\u0022 stroke-width=\u00221.3\u0022 stroke-opacity=\u0022.75\u0022/\u003E\u003Crect x=\u002249\u0022 y=\u0022200\u0022 width=\u002286\u0022 height=\u002213\u0022 rx=\u00222\u0022 fill=\u0022url(#spDark)\u0022/\u003E\u003C/g\u003E\n    \u003Crect id=\u0022spacer\u0022 x=\u002222\u0022 y=\u0022116\u0022 width=\u0022140\u0022 height=\u002214\u0022 fill=\u0022url(#spDark)\u0022/\u003E\n    \u003Cg id=\u0022gang-Volume\u0022\u003E\u003Crect x=\u002211\u0022 y=\u002245\u0022 width=\u0022162\u0022 height=\u002273\u0022 rx=\u00224\u0022 fill=\u0022url(#spBody)\u0022/\u003E\u003Cpath d=\u0022M15 49H169\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.7\u0022 stroke-width=\u00221.5\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022gang-Tone\u0022\u003E\u003Crect x=\u002211\u0022 y=\u0022128\u0022 width=\u0022162\u0022 height=\u002273\u0022 rx=\u00224\u0022 fill=\u0022url(#spBody)\u0022/\u003E\u003Cpath d=\u0022M15 132H169\u0022 stroke=\u0022#fff\u0022 stroke-opacity=\u0022.7\u0022 stroke-width=\u00221.5\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022lugs\u0022 fill=\u0022url(#spLug)\u0022 stroke-width=\u00221.8\u0022\u003E\u003Crect x=\u002233\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002281\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u0022129\u0022 y=\u002261\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002233\u0022 y=\u0022144\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u002281\u0022 y=\u0022144\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003Crect x=\u0022129\u0022 y=\u0022144\u0022 width=\u002222\u0022 height=\u002241\u0022 rx=\u00223\u0022/\u003E\u003C/g\u003E\n    \u003Cg id=\u0022holes\u0022 fill=\u0022#4a5157\u0022 stroke-width=\u00221\u0022\u003E\u003Crect x=\u002240\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002288\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u0022136\u0022 y=\u002269\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002240\u0022 y=\u0022152\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002288\u0022 y=\u0022152\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u0022136\u0022 y=\u0022152\u0022 width=\u00228\u0022 height=\u002225\u0022 rx=\u00224\u0022/\u003E\u003C/g\u003E\n  \u003C/g\u003E\n  \u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-Volume-Left\u0022 cx=\u002244\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Volume-Out\u0022 cx=\u002292\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Volume-Right\u0022 cx=\u0022140\u0022 cy=\u002281.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Tone-Left\u0022 cx=\u002244\u0022 cy=\u0022164.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Tone-Out\u0022 cx=\u002292\u0022 cy=\u0022164.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Tone-Right\u0022 cx=\u0022140\u0022 cy=\u0022164.5\u0022 r=\u00226\u0022/\u003E\u003Ccircle id=\u0022pin-Ground\u0022 cx=\u0022140\u0022 cy=\u002228\u0022 r=\u00226\u0022/\u003E\u003C/g\u003E\n\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 61.5,
+    "y": 223
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "classType": "CircuitPart",
+  "name": "Stacked potentiometer",
+  "description": "Stacked (dual concentric) potentiometer: two independent potentiometers, volume and tone, on concentric shafts, as used in the early 60\u0027s Jazz Bass. The upper row of lugs is the volume section, 250 k\u03A9, the lower row is the tone section, 500 k\u03A9. Ground is the metal casing. At position 100 the wiper (Out) of each section is at its Left lug.",
+  "points": {
+    "$id": "21",
+    "$values": [
+      {
+        "$ref": "7"
+      },
+      {
+        "$ref": "9"
+      },
+      {
+        "$ref": "11"
+      },
+      {
+        "$ref": "14"
+      },
+      {
+        "$ref": "16"
+      },
+      {
+        "$ref": "18"
+      },
+      {
+        "$id": "22",
+        "label": "Ground",
+        "localPosition": {
+          "x": 93.6,
+          "y": 18.7
+        },
+        "owner": {
+          "$ref": "1"
+        },
+        "connectionPoints": {
+          "$id": "23",
+          "$values": []
+        }
+      }
+    ]
+  }
+}
