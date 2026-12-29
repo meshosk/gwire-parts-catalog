@@ -11,7 +11,7 @@
           "$values": [
             {
               "$id": "5",
-              "label": "Rythm - neck",
+              "label": "Rhythm - neck",
               "connectionGroups": {
                 "$id": "6",
                 "$values": [
@@ -22,7 +22,7 @@
                       "$values": [
                         {
                           "$id": "9",
-                          "label": "out",
+                          "label": "Out",
                           "localPosition": {
                             "x": 63.859375,
                             "y": 195.96185
@@ -37,7 +37,7 @@
                         },
                         {
                           "$id": "11",
-                          "label": "neck",
+                          "label": "Neck",
                           "localPosition": {
                             "x": 104.27173,
                             "y": 194.25366
@@ -75,7 +75,7 @@
                         },
                         {
                           "$id": "17",
-                          "label": "bidge",
+                          "label": "Bridge",
                           "localPosition": {
                             "x": 20.546875,
                             "y": 195.71875
@@ -96,7 +96,7 @@
             },
             {
               "$id": "19",
-              "label": "Trebble - bridge",
+              "label": "Treble - bridge",
               "connectionGroups": {
                 "$id": "20",
                 "$values": [
@@ -167,7 +167,7 @@
       },
       {
         "$id": "25",
-        "label": "groud",
+        "label": "Ground",
         "localPosition": {
           "x": 65.671875,
           "y": 16.816406

@@ -91,7 +91,7 @@
                 },
                 "point2": {
                   "$id": "15",
-                  "label": "South  finish",
+                  "label": "South finish",
                   "localPosition": {
                     "x": 437.34375,
                     "y": 264.60547
@@ -245,7 +245,7 @@
                 },
                 "point2": {
                   "$id": "29",
-                  "label": "South  finish",
+                  "label": "South finish",
                   "localPosition": {
                     "x": 437.34375,
                     "y": 264.60547
@@ -609,7 +609,7 @@
                               "$values": [
                                 {
                                   "$id": "74",
-                                  "label": "a-center",
+                                  "label": "A-center",
                                   "localPosition": {
                                     "x": 44.53,
                                     "y": 56.01
@@ -620,7 +620,7 @@
                                 },
                                 {
                                   "$id": "75",
-                                  "label": "a-off",
+                                  "label": "A-off",
                                   "localPosition": {
                                     "x": 44.59,
                                     "y": 21.76
@@ -639,7 +639,7 @@
                               "$values": [
                                 {
                                   "$id": "78",
-                                  "label": "b-center",
+                                  "label": "B-center",
                                   "localPosition": {
                                     "x": 78.92,
                                     "y": 56.08
@@ -650,7 +650,7 @@
                                 },
                                 {
                                   "$id": "79",
-                                  "label": "b-off",
+                                  "label": "B-off",
                                   "localPosition": {
                                     "x": 78.31,
                                     "y": 21.42
@@ -681,7 +681,7 @@
                                 },
                                 {
                                   "$id": "84",
-                                  "label": "a-on",
+                                  "label": "A-on",
                                   "localPosition": {
                                     "x": 45.68,
                                     "y": 90.14
@@ -703,7 +703,7 @@
                                 },
                                 {
                                   "$id": "87",
-                                  "label": "b-on",
+                                  "label": "B-on",
                                   "localPosition": {
                                     "x": 79.39,
                                     "y": 89.86
@@ -878,7 +878,7 @@
                               "$values": [
                                 {
                                   "$id": "104",
-                                  "label": "a-center",
+                                  "label": "A-center",
                                   "localPosition": {
                                     "x": 44.53,
                                     "y": 56.01
@@ -889,7 +889,7 @@
                                 },
                                 {
                                   "$id": "105",
-                                  "label": "a-off",
+                                  "label": "A-off",
                                   "localPosition": {
                                     "x": 44.59,
                                     "y": 21.76
@@ -908,7 +908,7 @@
                               "$values": [
                                 {
                                   "$id": "108",
-                                  "label": "b-center",
+                                  "label": "B-center",
                                   "localPosition": {
                                     "x": 78.92,
                                     "y": 56.08
@@ -919,7 +919,7 @@
                                 },
                                 {
                                   "$id": "109",
-                                  "label": "b-off",
+                                  "label": "B-off",
                                   "localPosition": {
                                     "x": 78.31,
                                     "y": 21.42
@@ -950,7 +950,7 @@
                                 },
                                 {
                                   "$id": "114",
-                                  "label": "a-on",
+                                  "label": "A-on",
                                   "localPosition": {
                                     "x": 45.68,
                                     "y": 90.14
@@ -972,7 +972,7 @@
                                 },
                                 {
                                   "$id": "117",
-                                  "label": "b-on",
+                                  "label": "B-on",
                                   "localPosition": {
                                     "x": 79.39,
                                     "y": 89.86

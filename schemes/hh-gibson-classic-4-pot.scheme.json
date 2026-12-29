@@ -90,7 +90,7 @@
                 },
                 "point2": {
                   "$id": "15",
-                  "label": "South  finish",
+                  "label": "South finish",
                   "localPosition": {
                     "x": 437.34375,
                     "y": 264.60547
@@ -244,7 +244,7 @@
                 },
                 "point2": {
                   "$id": "29",
-                  "label": "South  finish",
+                  "label": "South finish",
                   "localPosition": {
                     "x": 437.34375,
                     "y": 264.60547
@@ -339,7 +339,7 @@
                   "$values": [
                     {
                       "$id": "37",
-                      "label": "Rythm - neck",
+                      "label": "Rhythm - neck",
                       "connectionGroups": {
                         "$id": "38",
                         "$values": [
@@ -350,7 +350,7 @@
                               "$values": [
                                 {
                                   "$id": "41",
-                                  "label": "out",
+                                  "label": "Out",
                                   "localPosition": {
                                     "x": 63.859375,
                                     "y": 195.96185
@@ -361,7 +361,7 @@
                                 },
                                 {
                                   "$id": "42",
-                                  "label": "neck",
+                                  "label": "Neck",
                                   "localPosition": {
                                     "x": 104.27173,
                                     "y": 194.25366
@@ -395,7 +395,7 @@
                                 },
                                 {
                                   "$id": "47",
-                                  "label": "bidge",
+                                  "label": "Bridge",
                                   "localPosition": {
                                     "x": 20.546875,
                                     "y": 195.71875
@@ -412,7 +412,7 @@
                     },
                     {
                       "$id": "48",
-                      "label": "Trebble - bridge",
+                      "label": "Treble - bridge",
                       "connectionGroups": {
                         "$id": "49",
                         "$values": [
@@ -487,7 +487,7 @@
               },
               {
                 "$id": "55",
-                "label": "groud",
+                "label": "Ground",
                 "localPosition": {
                   "x": 65.671875,
                   "y": 16.816406
@@ -645,7 +645,7 @@
                 },
                 "b": {
                   "$id": "74",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914
@@ -767,7 +767,7 @@
                 },
                 "b": {
                   "$id": "86",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914
@@ -889,7 +889,7 @@
                 },
                 "b": {
                   "$id": "98",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914
@@ -1011,7 +1011,7 @@
                 },
                 "b": {
                   "$id": "110",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914

@@ -375,7 +375,7 @@
                 },
                 "b": {
                   "$id": "43",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914
@@ -497,7 +497,7 @@
                 },
                 "b": {
                   "$id": "55",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914
@@ -619,7 +619,7 @@
                 },
                 "b": {
                   "$id": "67",
-                  "label": "Rignt",
+                  "label": "Right",
                   "localPosition": {
                     "x": 104.83984,
                     "y": 156.6914

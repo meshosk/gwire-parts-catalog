@@ -22,7 +22,7 @@
                       "$values": [
                         {
                           "$id": "9",
-                          "label": "a-center",
+                          "label": "A-center",
                           "localPosition": {
                             "x": 24.58,
                             "y": 55.16
@@ -37,7 +37,7 @@
                         },
                         {
                           "$id": "11",
-                          "label": "a-off",
+                          "label": "A-off",
                           "localPosition": {
                             "x": 24.64,
                             "y": 22.22
@@ -60,7 +60,7 @@
                       "$values": [
                         {
                           "$id": "15",
-                          "label": "b-center",
+                          "label": "B-center",
                           "localPosition": {
                             "x": 57.58,
                             "y": 55.22
@@ -75,7 +75,7 @@
                         },
                         {
                           "$id": "17",
-                          "label": "b-off",
+                          "label": "B-off",
                           "localPosition": {
                             "x": 57.06,
                             "y": 21.96
@@ -110,7 +110,7 @@
                         },
                         {
                           "$id": "23",
-                          "label": "a-on",
+                          "label": "A-on",
                           "localPosition": {
                             "x": 25.68,
                             "y": 87.9
@@ -136,7 +136,7 @@
                         },
                         {
                           "$id": "27",
-                          "label": "b-on",
+                          "label": "B-on",
                           "localPosition": {
                             "x": 58.04,
                             "y": 87.58

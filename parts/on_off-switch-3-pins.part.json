@@ -22,7 +22,7 @@
                       "$values": [
                         {
                           "$id": "9",
-                          "label": "a-center",
+                          "label": "A-center",
                           "localPosition": {
                             "x": 24.61,
                             "y": 55.16
@@ -37,7 +37,7 @@
                         },
                         {
                           "$id": "11",
-                          "label": "a-off",
+                          "label": "A-off",
                           "localPosition": {
                             "x": 24.68,
                             "y": 22.17
@@ -72,7 +72,7 @@
                         },
                         {
                           "$id": "17",
-                          "label": "a-on",
+                          "label": "A-on",
                           "localPosition": {
                             "x": 25.71,
                             "y": 87.95

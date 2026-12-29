@@ -82,7 +82,7 @@
         },
         "point2": {
           "$id": "14",
-          "label": "South  finish",
+          "label": "South finish",
           "localPosition": {
             "x": 437.34375,
             "y": 264.60547
