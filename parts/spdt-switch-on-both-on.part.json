@@ -11,7 +11,7 @@
           "$values": [
             {
               "$id": "5",
-              "label": "Off",
+              "label": "Position 1",
               "connectionGroups": {
                 "$id": "6",
                 "$values": [
@@ -58,7 +58,7 @@
             },
             {
               "$id": "13",
-              "label": "On",
+              "label": "Middle",
               "connectionGroups": {
                 "$id": "14",
                 "$values": [
@@ -69,6 +69,9 @@
                       "$values": [
                         {
                           "$ref": "9"
+                        },
+                        {
+                          "$ref": "11"
                         },
                         {
                           "$id": "17",
@@ -90,6 +93,29 @@
                   }
                 ]
               }
+            },
+            {
+              "$id": "19",
+              "label": "Position 2",
+              "connectionGroups": {
+                "$id": "20",
+                "$values": [
+                  {
+                    "$id": "21",
+                    "connectedPints": {
+                      "$id": "22",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$ref": "17"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
             }
           ]
         },
@@ -100,19 +126,19 @@
     ]
   },
   "connectionPairs": {
-    "$id": "19",
+    "$id": "23",
     "$values": []
   },
   "width": 50,
   "height": 112,
   "tags": {
-    "$id": "20",
+    "$id": "24",
     "$values": [
       "switch",
       "toggle switch",
       "simple",
       "on/off",
-      "2 way",
+      "3 way",
       "spdt",
       "3 pin"
     ]
@@ -132,11 +158,12 @@
     "x": 0,
     "y": 0
   },
+  "schemeRotation": 0,
   "classType": "CircuitPart",
-  "name": "On/off switch 3 pins",
-  "description": "Two-position switch (SPDT, on-on). The center pin connects to the off pin in the Off position and to the on pin in the On position. For simple on/off switching leave the off pin unconnected.",
+  "name": "SPDT switch on-both-on",
+  "description": "Three-position switch with one pole (SPDT, on-both-on). In position 1 the center pin connects to the off pin and in position 2 to the on pin. In the middle both outer pins connect to the center pin, like in a Gibson style pickup selector (neck / both / bridge).",
   "points": {
-    "$id": "21",
+    "$id": "25",
     "$values": [
       {
         "$ref": "11"

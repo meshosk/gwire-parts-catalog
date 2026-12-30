@@ -197,7 +197,7 @@
     "y": 0
   },
   "classType": "CircuitPart",
-  "name": "On/off switch 6 pins",
+  "name": "DPDT switch on-on",
   "description": "Two-position switch with two separate poles, a and b, switched together (DPDT, on-on). Each center pin connects to its off pin in the Off position and to its on pin in the On position. For simple on/off switching leave the off pins unconnected.",
   "points": {
     "$id": "31",

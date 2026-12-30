@@ -1,0 +1,121 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": [
+            {
+              "$id": "5",
+              "label": "Released",
+              "connectionGroups": {
+                "$id": "6",
+                "$values": []
+              }
+            },
+            {
+              "$id": "7",
+              "label": "Pressed",
+              "connectionGroups": {
+                "$id": "8",
+                "$values": [
+                  {
+                    "$id": "9",
+                    "connectedPints": {
+                      "$id": "10",
+                      "$values": [
+                        {
+                          "$id": "11",
+                          "label": "1",
+                          "localPosition": {
+                            "x": 27.56,
+                            "y": 42
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "12",
+                            "$values": []
+                          }
+                        },
+                        {
+                          "$id": "13",
+                          "label": "2",
+                          "localPosition": {
+                            "x": 56.44,
+                            "y": 42
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "14",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "activeState": {
+          "$ref": "5"
+        }
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "15",
+    "$values": []
+  },
+  "width": 84,
+  "height": 84,
+  "tags": {
+    "$id": "16",
+    "$values": [
+      "switch",
+      "button",
+      "simple",
+      "2 way",
+      "on/off"
+    ]
+  },
+  "svgMarkup": "\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 128 128\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022\u003E\u003Cdefs\u003E\u003ClinearGradient id=\u0022ksNut\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00221\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(232,234,234)\u0022/\u003E\u003Cstop offset=\u00220.5\u0022 style=\u0022stop-color:rgb(178,182,184)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(140,144,147)\u0022/\u003E\u003C/linearGradient\u003E\u003CradialGradient id=\u0022ksBody\u0022 cx=\u00220.4\u0022 cy=\u00220.35\u0022 r=\u00220.75\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(92,94,100)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(38,40,46)\u0022/\u003E\u003C/radialGradient\u003E\u003ClinearGradient id=\u0022ksLug\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00220\u0022 y2=\u00221\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(246,222,150)\u0022/\u003E\u003Cstop offset=\u00220.5\u0022 style=\u0022stop-color:rgb(218,184,96)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(180,142,62)\u0022/\u003E\u003C/linearGradient\u003E\u003C/defs\u003E\u003Cpath id=\u0022nut\u0022 d=\u0022M34,8L94,8L124,64L94,120L34,120L4,64Z\u0022 style=\u0022fill:url(#ksNut);stroke:rgb(48,50,56);stroke-width:2.4px;stroke-linejoin:round;\u0022/\u003E\u003Ccircle id=\u0022body\u0022 cx=\u002264\u0022 cy=\u002264\u0022 r=\u002247\u0022 style=\u0022fill:url(#ksBody);stroke:rgb(24,26,30);stroke-width:2.4px;\u0022/\u003E\u003Ccircle cx=\u002264\u0022 cy=\u002264\u0022 r=\u002239\u0022 style=\u0022fill:none;stroke:rgb(120,122,128);stroke-width:1.4px;\u0022/\u003E\u003Cg id=\u0022lugs\u0022 style=\u0022fill:url(#ksLug);stroke:rgb(48,50,56);stroke-width:1.8px;\u0022\u003E\u003Crect x=\u002233\u0022 y=\u002246\u0022 width=\u002218\u0022 height=\u002236\u0022 rx=\u00224\u0022/\u003E\u003Crect x=\u002277\u0022 y=\u002246\u0022 width=\u002218\u0022 height=\u002236\u0022 rx=\u00224\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-holes\u0022 style=\u0022fill:rgb(38,40,46);stroke:rgb(48,50,56);stroke-width:1.2px;\u0022\u003E\u003Ccircle cx=\u002242\u0022 cy=\u002264\u0022 r=\u00225\u0022/\u003E\u003Ccircle cx=\u002286\u0022 cy=\u002264\u0022 r=\u00225\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-1\u0022 cx=\u002242\u0022 cy=\u002264\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-2\u0022 cx=\u002286\u0022 cy=\u002264\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003C/g\u003E\u003C/svg\u003E\n",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 120,
+    "y": 80
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemeRotation": 0,
+  "classType": "CircuitPart",
+  "name": "Killswitch button",
+  "description": "Momentary push button, normally open (NO). The two pins are connected only while the button is pressed. Usually wired between hot and ground at the output jack, so pressing it mutes the guitar. In the app it stays pressed until it is switched back.",
+  "points": {
+    "$id": "17",
+    "$values": [
+      {
+        "$ref": "11"
+      },
+      {
+        "$ref": "13"
+      }
+    ]
+  }
+}
