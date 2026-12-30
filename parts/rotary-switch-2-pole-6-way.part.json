@@ -1,0 +1,491 @@
+{
+  "$id": "1",
+  "stateGroups": {
+    "$id": "2",
+    "$values": [
+      {
+        "$id": "3",
+        "label": "State",
+        "states": {
+          "$id": "4",
+          "$values": [
+            {
+              "$id": "5",
+              "label": "Position 1",
+              "connectionGroups": {
+                "$id": "6",
+                "$values": [
+                  {
+                    "$id": "7",
+                    "connectedPints": {
+                      "$id": "8",
+                      "$values": [
+                        {
+                          "$id": "9",
+                          "label": "A",
+                          "localPosition": {
+                            "x": 107.63,
+                            "y": 114.5
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "10",
+                            "$values": []
+                          }
+                        },
+                        {
+                          "$id": "11",
+                          "label": "A1",
+                          "localPosition": {
+                            "x": 96.41,
+                            "y": 62.57
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "12",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "13",
+                    "connectedPints": {
+                      "$id": "14",
+                      "$values": [
+                        {
+                          "$id": "15",
+                          "label": "B",
+                          "localPosition": {
+                            "x": 57.37,
+                            "y": 114.5
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "16",
+                            "$values": []
+                          }
+                        },
+                        {
+                          "$id": "17",
+                          "label": "B1",
+                          "localPosition": {
+                            "x": 68.59,
+                            "y": 166.43
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "18",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "19",
+              "label": "Position 2",
+              "connectionGroups": {
+                "$id": "20",
+                "$values": [
+                  {
+                    "$id": "21",
+                    "connectedPints": {
+                      "$id": "22",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "23",
+                          "label": "A2",
+                          "localPosition": {
+                            "x": 120.52,
+                            "y": 76.48
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "24",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "25",
+                    "connectedPints": {
+                      "$id": "26",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "27",
+                          "label": "B2",
+                          "localPosition": {
+                            "x": 44.48,
+                            "y": 152.52
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "28",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "29",
+              "label": "Position 3",
+              "connectionGroups": {
+                "$id": "30",
+                "$values": [
+                  {
+                    "$id": "31",
+                    "connectedPints": {
+                      "$id": "32",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "33",
+                          "label": "A3",
+                          "localPosition": {
+                            "x": 134.43,
+                            "y": 100.59
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "34",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "35",
+                    "connectedPints": {
+                      "$id": "36",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "37",
+                          "label": "B3",
+                          "localPosition": {
+                            "x": 30.57,
+                            "y": 128.41
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "38",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "39",
+              "label": "Position 4",
+              "connectionGroups": {
+                "$id": "40",
+                "$values": [
+                  {
+                    "$id": "41",
+                    "connectedPints": {
+                      "$id": "42",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "43",
+                          "label": "A4",
+                          "localPosition": {
+                            "x": 134.43,
+                            "y": 128.41
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "44",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "45",
+                    "connectedPints": {
+                      "$id": "46",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "47",
+                          "label": "B4",
+                          "localPosition": {
+                            "x": 30.57,
+                            "y": 100.59
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "48",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "49",
+              "label": "Position 5",
+              "connectionGroups": {
+                "$id": "50",
+                "$values": [
+                  {
+                    "$id": "51",
+                    "connectedPints": {
+                      "$id": "52",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "53",
+                          "label": "A5",
+                          "localPosition": {
+                            "x": 120.52,
+                            "y": 152.52
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "54",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "55",
+                    "connectedPints": {
+                      "$id": "56",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "57",
+                          "label": "B5",
+                          "localPosition": {
+                            "x": 44.48,
+                            "y": 76.48
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "58",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "$id": "59",
+              "label": "Position 6",
+              "connectionGroups": {
+                "$id": "60",
+                "$values": [
+                  {
+                    "$id": "61",
+                    "connectedPints": {
+                      "$id": "62",
+                      "$values": [
+                        {
+                          "$ref": "9"
+                        },
+                        {
+                          "$id": "63",
+                          "label": "A6",
+                          "localPosition": {
+                            "x": 96.41,
+                            "y": 166.43
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "64",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "$id": "65",
+                    "connectedPints": {
+                      "$id": "66",
+                      "$values": [
+                        {
+                          "$ref": "15"
+                        },
+                        {
+                          "$id": "67",
+                          "label": "B6",
+                          "localPosition": {
+                            "x": 68.59,
+                            "y": 62.57
+                          },
+                          "owner": {
+                            "$ref": "1"
+                          },
+                          "connectionPoints": {
+                            "$id": "68",
+                            "$values": []
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "activeState": {
+          "$ref": "5"
+        }
+      }
+    ]
+  },
+  "connectionPairs": {
+    "$id": "69",
+    "$values": []
+  },
+  "width": 165,
+  "height": 229,
+  "tags": {
+    "$id": "70",
+    "$values": [
+      "switch",
+      "6 way",
+      "rotary",
+      "varitone"
+    ]
+  },
+  "svgMarkup": "\u003Csvg width=\u0022100%\u0022 height=\u0022100%\u0022 viewBox=\u00220 0 236 328\u0022 version=\u00221.1\u0022 xmlns=\u0022http://www.w3.org/2000/svg\u0022 xml:space=\u0022preserve\u0022 style=\u0022fill-rule:evenodd;clip-rule:evenodd;\u0022\u003E\n\u003Cdefs\u003E\n\u003ClinearGradient id=\u0022rsBoard\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00221\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(250,132,58)\u0022/\u003E\u003Cstop offset=\u00220.5\u0022 style=\u0022stop-color:rgb(236,104,30)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(208,82,18)\u0022/\u003E\u003C/linearGradient\u003E\n\u003ClinearGradient id=\u0022rsLug\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(244,245,244)\u0022/\u003E\u003Cstop offset=\u00220.5\u0022 style=\u0022stop-color:rgb(204,207,208)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(150,154,157)\u0022/\u003E\u003C/linearGradient\u003E\n\u003ClinearGradient id=\u0022rsCommon\u0022 x1=\u00220\u0022 y1=\u00220\u0022 x2=\u00221\u0022 y2=\u00220\u0022\u003E\u003Cstop offset=\u00220\u0022 style=\u0022stop-color:rgb(252,234,176)\u0022/\u003E\u003Cstop offset=\u00221\u0022 style=\u0022stop-color:rgb(196,154,70)\u0022/\u003E\u003C/linearGradient\u003E\n\u003C/defs\u003E\n\u003Cpath id=\u0022board\u0022 d=\u0022M30.39,94.23L89.84,19.57A36,36 0 0 1 146.16,19.57L205.61,94.23A112,112 0 0 1 205.61,233.77L146.16,308.43A36,36 0 0 1 89.84,308.43L30.39,233.77A112,112 0 0 1 30.39,94.23Z\u0022 style=\u0022fill:url(#rsBoard);stroke:rgb(48,50,56);stroke-width:2.6px;stroke-linejoin:round;\u0022/\u003E\n\u003Ccircle cx=\u0022118\u0022 cy=\u0022164\u0022 r=\u0022104\u0022 style=\u0022fill:none;stroke:rgb(184,70,14);stroke-width:1.2px;opacity:0.55;\u0022/\u003E\n\u003Cg id=\u0022frame-tabs\u0022 style=\u0022fill:url(#rsLug);stroke:rgb(48,50,56);stroke-width:1.8px;\u0022\u003E\u003Crect x=\u0022101\u0022 y=\u002233\u0022 width=\u002234\u0022 height=\u002210\u0022 rx=\u00222.5\u0022/\u003E\u003Crect x=\u0022101\u0022 y=\u0022285\u0022 width=\u002234\u0022 height=\u002210\u0022 rx=\u00222.5\u0022/\u003E\u003C/g\u003E\n\u003Ccircle id=\u0022hole\u0022 cx=\u0022118\u0022 cy=\u0022164\u0022 r=\u002220\u0022 style=\u0022fill:rgb(74,36,20);stroke:rgb(48,50,56);stroke-width:2.2px;\u0022/\u003E\u003Cpath d=\u0022M105,175A17,17 0 0 0 133,172\u0022 style=\u0022fill:none;stroke:rgb(196,82,26);stroke-width:3px;stroke-linecap:round;\u0022/\u003E\n\u003Cg id=\u0022rivets\u0022 style=\u0022fill:rgb(240,186,158);stroke:rgb(196,96,50);stroke-width:1.2px;\u0022\u003E\u003Ccircle cx=\u0022118.00\u0022 cy=\u0022108.00\u0022 r=\u00226.5\u0022/\u003E\u003Ccircle cx=\u0022157.60\u0022 cy=\u0022124.40\u0022 r=\u00226.5\u0022/\u003E\u003Ccircle cx=\u0022157.60\u0022 cy=\u0022203.60\u0022 r=\u00226.5\u0022/\u003E\u003Ccircle cx=\u0022118.00\u0022 cy=\u0022220.00\u0022 r=\u00226.5\u0022/\u003E\u003Ccircle cx=\u002278.40\u0022 cy=\u0022203.60\u0022 r=\u00226.5\u0022/\u003E\u003Ccircle cx=\u002278.40\u0022 cy=\u0022124.40\u0022 r=\u00226.5\u0022/\u003E\u003C/g\u003E\n\u003Cg id=\u0022lugs\u0022 style=\u0022stroke:rgb(48,50,56);stroke-width:1.6px;\u0022\u003E\u003Cg id=\u0022lug-A1\u0022 transform=\u0022translate(137.93,89.62) rotate(-75)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A2\u0022 transform=\u0022translate(172.45,109.55) rotate(-45)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A3\u0022 transform=\u0022translate(192.38,144.07) rotate(-15)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A4\u0022 transform=\u0022translate(192.38,183.93) rotate(15)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A5\u0022 transform=\u0022translate(172.45,218.45) rotate(45)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A6\u0022 transform=\u0022translate(137.93,238.38) rotate(75)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B1\u0022 transform=\u0022translate(98.07,238.38) rotate(105)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B2\u0022 transform=\u0022translate(63.55,218.45) rotate(135)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B3\u0022 transform=\u0022translate(43.62,183.93) rotate(165)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B4\u0022 transform=\u0022translate(43.62,144.07) rotate(195)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B5\u0022 transform=\u0022translate(63.55,109.55) rotate(225)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B6\u0022 transform=\u0022translate(98.07,89.62) rotate(255)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsLug);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-A\u0022 transform=\u0022translate(154.00,164.00) rotate(0)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsCommon);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003Cg id=\u0022lug-B\u0022 transform=\u0022translate(82.00,164.00) rotate(180)\u0022\u003E\u003Crect x=\u0022-4\u0022 y=\u0022-17\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-4\u0022 y=\u002212\u0022 width=\u00228\u0022 height=\u00225\u0022 rx=\u00222\u0022 style=\u0022fill:rgb(214,184,112);stroke-width:1.1px;\u0022/\u003E\u003Crect x=\u0022-6\u0022 y=\u0022-13\u0022 width=\u002212\u0022 height=\u002226\u0022 rx=\u00222.5\u0022 style=\u0022fill:url(#rsCommon);\u0022/\u003E\u003Crect x=\u0022-2\u0022 y=\u0022-7\u0022 width=\u00224\u0022 height=\u002214\u0022 rx=\u00221.5\u0022 style=\u0022fill:rgb(74,60,52);stroke:none;\u0022/\u003E\u003C/g\u003E\u003C/g\u003E\n\u003Cg id=\u0022labels\u0022 style=\u0022font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;fill:rgb(46,24,12);\u0022\u003E\u003Ctext x=\u0022143.11\u0022 y=\u002275.31\u0022 text-anchor=\u0022middle\u0022\u003EA1\u003C/text\u003E\u003Ctext x=\u0022186.59\u0022 y=\u0022100.41\u0022 text-anchor=\u0022middle\u0022\u003EA2\u003C/text\u003E\u003Ctext x=\u0022211.69\u0022 y=\u0022143.89\u0022 text-anchor=\u0022middle\u0022\u003EA3\u003C/text\u003E\u003Ctext x=\u0022211.69\u0022 y=\u0022194.11\u0022 text-anchor=\u0022middle\u0022\u003EA4\u003C/text\u003E\u003Ctext x=\u0022186.59\u0022 y=\u0022237.59\u0022 text-anchor=\u0022middle\u0022\u003EA5\u003C/text\u003E\u003Ctext x=\u0022143.11\u0022 y=\u0022262.69\u0022 text-anchor=\u0022middle\u0022\u003EA6\u003C/text\u003E\u003Ctext x=\u002292.89\u0022 y=\u0022262.69\u0022 text-anchor=\u0022middle\u0022\u003EB1\u003C/text\u003E\u003Ctext x=\u002249.41\u0022 y=\u0022237.59\u0022 text-anchor=\u0022middle\u0022\u003EB2\u003C/text\u003E\u003Ctext x=\u002224.31\u0022 y=\u0022194.11\u0022 text-anchor=\u0022middle\u0022\u003EB3\u003C/text\u003E\u003Ctext x=\u002224.31\u0022 y=\u0022143.89\u0022 text-anchor=\u0022middle\u0022\u003EB4\u003C/text\u003E\u003Ctext x=\u002249.41\u0022 y=\u0022100.41\u0022 text-anchor=\u0022middle\u0022\u003EB5\u003C/text\u003E\u003Ctext x=\u002292.89\u0022 y=\u002275.31\u0022 text-anchor=\u0022middle\u0022\u003EB6\u003C/text\u003E\u003Ctext x=\u0022154.00\u0022 y=\u0022142.00\u0022 text-anchor=\u0022middle\u0022\u003EA\u003C/text\u003E\u003Ctext x=\u002282.00\u0022 y=\u0022142.00\u0022 text-anchor=\u0022middle\u0022\u003EB\u003C/text\u003E\u003C/g\u003E\n\u003Cg id=\u0022pins\u0022 opacity=\u00220\u0022\u003E\u003Ccircle id=\u0022pin-A1\u0022 cx=\u0022137.93\u0022 cy=\u002289.62\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A2\u0022 cx=\u0022172.45\u0022 cy=\u0022109.55\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A3\u0022 cx=\u0022192.38\u0022 cy=\u0022144.07\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A4\u0022 cx=\u0022192.38\u0022 cy=\u0022183.93\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A5\u0022 cx=\u0022172.45\u0022 cy=\u0022218.45\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A6\u0022 cx=\u0022137.93\u0022 cy=\u0022238.38\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B1\u0022 cx=\u002298.07\u0022 cy=\u0022238.38\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B2\u0022 cx=\u002263.55\u0022 cy=\u0022218.45\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B3\u0022 cx=\u002243.62\u0022 cy=\u0022183.93\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B4\u0022 cx=\u002243.62\u0022 cy=\u0022144.07\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B5\u0022 cx=\u002263.55\u0022 cy=\u0022109.55\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B6\u0022 cx=\u002298.07\u0022 cy=\u002289.62\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-A\u0022 cx=\u0022154.00\u0022 cy=\u0022164.00\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003Ccircle id=\u0022pin-B\u0022 cx=\u002282.00\u0022 cy=\u0022164.00\u0022 r=\u00226.5\u0022 style=\u0022fill:rgb(24,7,213);\u0022/\u003E\u003C/g\u003E\u003C/svg\u003E",
+  "customTextValue": null,
+  "valuePosition": {
+    "x": 120,
+    "y": 80
+  },
+  "svgRotation": 0,
+  "svgLocalPosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemePosition": {
+    "x": 0,
+    "y": 0
+  },
+  "schemeRotation": 0,
+  "classType": "CircuitPart",
+  "name": "Rotary switch 2 pole 6 way",
+  "description": "Two-pole 6-position rotary switch with 14 pins, drawn from below, used for Varitone style circuits. As in the original Gibson Varitone, position 1 is a bypass and positions 2 to 6 select a different filter capacitor. In each position the common pin A connects to A1, A2, A3, A4, A5, or A6 and the common pin B to B1, B2, B3, B4, B5, or B6. The pin numbering and which pins are the commons vary by manufacturer, so check them with a multimeter.",
+  "points": {
+    "$id": "71",
+    "$values": [
+      {
+        "$ref": "9"
+      },
+      {
+        "$ref": "11"
+      },
+      {
+        "$ref": "23"
+      },
+      {
+        "$ref": "33"
+      },
+      {
+        "$ref": "43"
+      },
+      {
+        "$ref": "53"
+      },
+      {
+        "$ref": "63"
+      },
+      {
+        "$ref": "15"
+      },
+      {
+        "$ref": "17"
+      },
+      {
+        "$ref": "27"
+      },
+      {
+        "$ref": "37"
+      },
+      {
+        "$ref": "47"
+      },
+      {
+        "$ref": "57"
+      },
+      {
+        "$ref": "67"
+      }
+    ]
+  }
+}

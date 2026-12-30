@@ -8,6 +8,7 @@
   "5 cable",
   "5 way",
   "6 pin",
+  "6 way",
   "7 way",
   "balance",
   "bass",
@@ -59,6 +60,7 @@
   "push pull switch",
   "quacky",
   "resistor",
+  "rotary",
   "s1",
   "serial",
   "simple",
@@ -78,6 +80,7 @@
   "toggle switch",
   "tone",
   "treble bleed",
+  "varitone",
   "vintage",
   "volume"
 ]
