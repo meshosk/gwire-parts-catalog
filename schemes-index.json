@@ -267,6 +267,19 @@
     ]
   },
   {
+    "file": "sss-red-special--series--on_off-and-phase-switches--1-volume--1-tone.scheme.json",
+    "name": "SSS Red Special, series, on/off and phase switches, 1 volume, 1 tone",
+    "description": "Brian May's Red Special: three single coils in series, each with its own on/off and phase switch, a master volume, and a master tone. A switched off pickup is bypassed, so the rest of the chain keeps working. Phase is only audible with two or more pickups on.\n\nPhase switch: off normal, on reversed. On/off switch: off pickup out, on pickup in.\n\nValues: pots 220 kΩ, tone capacitor 22 nF.",
+    "tags": [
+      "sss",
+      "single coil",
+      "serial",
+      "dpdt",
+      "on/off",
+      "custom"
+    ]
+  },
+  {
     "file": "sss-strat-o-tele-v1--2-tone--1-volume.scheme.json",
     "name": "SSS Strat-O-Tele v1, 2 tone, 1 volume",
     "description": "Simple Strat-O-Tele: a Stratocaster with a 5-way super switch that plays neck + bridge in parallel in position 2, like a Telecaster. Bridge and middle share one tone, the neck has its own.\n\nPosition 1: bridge, bridge/middle tone. Position 2: neck + bridge, both tones. Position 3: middle, bridge/middle tone. Position 4: middle + neck, both tones. Position 5: neck, neck tone.",
