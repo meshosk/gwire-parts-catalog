@@ -1,7 +1,9 @@
 [
   "3-way-blade-switch.part.json",
   "3-way-gibson-switch.part.json",
+  "3-way-switch-ym-30.part.json",
   "4-way-blade-switch.part.json",
+  "5-way-switch-ym-50.part.json",
   "5way-superswitch.part.json",
   "5way-switch.part.json",
   "balance-potentiometer.part.json",
