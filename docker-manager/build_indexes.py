@@ -2,6 +2,7 @@
 """Rebuild catalog indexes using local files and index.json configuration."""
 
 import argparse
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
@@ -139,6 +140,12 @@ def build_indexes(root):
             json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
+    # GWire compares this time to find out that the catalog has newer data.
+    config["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    (root / "index.json").write_text(
+        json.dumps(config, ensure_ascii=False, indent=4) + "\n",
+        encoding="utf-8",
+    )
     return {"parts": len(parts), "schemes": len(schemes)}
 
 
